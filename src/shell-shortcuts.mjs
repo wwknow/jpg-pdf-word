@@ -103,7 +103,6 @@ document.addEventListener('keydown',e=>{
  if(editable && key!=='Ctrl+K' && key!=='Meta+K')return;
  if(key===bindings.search){
   const search=q('search');
-  if(search && !q('tool-interface')?.hidden)return;
   if(search){e.preventDefault();e.stopImmediatePropagation();search.focus();search.select()}return;
  }
  if(key===bindings.settings){

@@ -294,18 +294,6 @@ def decorate(doc, slug, t, href, base):
                 )
                 assert n == 1
 
-        panel = (
-            '<section id="tool-interface" class="tool-interface" hidden>'
-            '<button type="button" id="back-to-grid" '
-            'class="control back-to-grid">' +
-            icon("back") +
-            '<span>' + esc(t("All tools", "全部工具")) +
-            '</span></button>'
-            '<h2 id="active-tool-title" tabindex="-1"></h2>'
-            '<div id="tool-content">'
-            '<iframe id="tool-frame" title="PDF tool"></iframe>'
-            '</div></section>'
-        )
 
         faq = ''
         if slug == "":
@@ -347,7 +335,7 @@ def decorate(doc, slug, t, href, base):
 
         doc = doc.replace(
             '</main><footer>',
-            faq + '</section>' + panel + '</main><footer>',
+            faq + '</section>' + '</main><footer>',
             1
         )
 

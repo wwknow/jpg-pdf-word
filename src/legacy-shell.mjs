@@ -118,111 +118,14 @@ if (openSettings && dialog) {
   });
 }
 
-// Legacy in-page tool interaction. The independent tool pages remain
-// operational for SEO, direct links, and all existing PDF engines.
-const gridView = $('grid-view');
-const toolPanel = $('tool-interface');
-const frame = $('tool-frame');
-const back = $('back-to-grid');
-const title = $('active-tool-title');
-const hero = $('hero-section') ||
-  document.querySelector('main > .hero');
-const features = $('features-section');
-
-function openTool(card) {
-  if (!gridView || !toolPanel || !frame || !card) return;
-
-  const target = new URL(card.href, location.href);
-  if (target.origin !== location.origin) return;
-
-  target.searchParams.set('embedded', '1');
-  gridView.hidden = true;
-  if (hero) hero.hidden = true;
-  if (features) features.hidden = true;
-
-  toolPanel.hidden = false;
-  document.body.classList.add('tool-is-open');
-
-  const name = card.querySelector('h2')?.textContent ||
-    card.textContent.trim();
-  title.textContent = name;
-  frame.title = name;
-  frame.src = target.href;
-
-  toolPanel.scrollIntoView({block: 'start', behavior: 'instant'});
-  title.focus({preventScroll: true});
-}
-
-function closeTool() {
-  if (!toolPanel || toolPanel.hidden) return;
-
-  toolPanel.hidden = true;
-  gridView.hidden = false;
-  if (hero) hero.hidden = false;
-  if (features) features.hidden = false;
-
-  document.body.classList.remove('tool-is-open');
-  if (frame) frame.removeAttribute('src');
-
-  gridView.scrollIntoView({block: 'start', behavior: 'instant'});
-}
-
-document.querySelectorAll('#tool-grid a.card').forEach(card => {
-  card.addEventListener('click', event => {
-    if (event.defaultPrevented ||
-        event.button !== 0 ||
-        event.metaKey || event.ctrlKey ||
-        event.shiftKey || event.altKey) return;
-
-    event.preventDefault();
-    openTool(card);
-  });
-});
-
-back?.addEventListener('click', closeTool);
-document.querySelectorAll(
-  '#desktop-nav a, #mobile-menu a, .hero-cta'
-).forEach(a=>{
-  if(a.hash==='#tools-header' && a.pathname===location.pathname){
-    a.addEventListener('click',()=>{
-      closeTool();
-      closeMenu();
-    });
-  }
-});
-
-
-// Keep the iframe large enough for the actual tool form.
-let resizeObserver;
-
-frame?.addEventListener('load', () => {
-  try {
-    resizeObserver?.disconnect();
-    const doc = frame.contentDocument;
-    if (!doc || !doc.body) return;
-
-    const resize = () => {
-      const height = Math.max(
-        540,
-        doc.documentElement.scrollHeight,
-        doc.body.scrollHeight
-      );
-      frame.style.height = Math.min(height + 16, 60000) + 'px';
-    };
-
-    resizeObserver = new ResizeObserver(resize);
-    resizeObserver.observe(doc.body);
-    resize();
-  } catch {}
-});
-
+// Native links keep the actual tool URL, history and reload behavior.
 // Old-site-style basic keyboard interactions.
 document.addEventListener('keydown', event => {
   const key = event.key.toLowerCase();
 
   if ((event.ctrlKey || event.metaKey) && key === 'k') {
     const search = $('search');
-    if (search && toolPanel?.hidden !== false) {
+    if (search) {
       event.preventDefault();
       search.focus();
       search.select();
@@ -234,8 +137,6 @@ document.addEventListener('keydown', event => {
       closeSettings();
     } else if (menu && !menu.hidden) {
       closeMenu();
-    } else {
-      closeTool();
     }
   }
 });

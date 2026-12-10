@@ -1,2 +1,17 @@
 
 .wb-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.wb-toolbar label{display:flex;flex-direction:column;gap:4px;font-size:.85rem}.wb-toolbar input{max-width:180px;min-width:0}.wb-layout{display:grid;grid-template-columns:minmax(160px,230px) minmax(0,1fr);gap:16px;min-height:320px}.wb-pages{max-height:680px;overflow:auto}.wb-page{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:8px;border:1px solid currentColor;border-radius:7px;margin:5px 0}.wb-page[aria-current=true]{outline:2px solid #1768dd}.wb-page canvas{display:block;margin:auto;max-width:100%;height:auto;cursor:pointer}.wb-preview{overflow:auto;min-width:0;display:grid;place-items:center;background:rgba(128,128,128,.08)}.wb-preview canvas{max-width:100%;height:auto;box-shadow:0 1px 8px #0003}.wb-edit{margin-top:12px}.wb-edit input[type=color]{width:58px}@media(max-width:700px){.wb-layout{grid-template-columns:1fr}.wb-pages{display:flex;max-height:260px;overflow:auto;gap:8px}.wb-page{min-width:155px}.wb-preview{min-height:200px}}
+
+.wb-layout:has(.wb-pages:empty){grid-template-columns:minmax(0,1fr)}
+.wb-pages:empty{display:none}
+.wb-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
+.wb-fields label{min-width:0}
+.wb-fields input:not([type=file]){width:100%;max-width:none;box-sizing:border-box}
+.wb-fields input[type=color]{height:42px;width:100%}
+.wb-fields .wb-file-field{grid-column:span 2}
+.wb-file-wrap{display:block;position:relative;overflow:hidden;min-width:0}
+.wb-file-wrap .wb-file-button{display:block;text-align:center}
+.wb-file-wrap input[type=file]{position:absolute;inset:0;opacity:0;width:100%;height:100%;max-width:none;cursor:pointer}
+.wb-file-wrap:focus-within{outline:2px solid var(--accent);border-radius:8px}
+.wb-file-name{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.wb-fields button{white-space:normal}
+@media(max-width:700px){.wb-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.wb-fields .wb-file-field{grid-column:span 2}}
