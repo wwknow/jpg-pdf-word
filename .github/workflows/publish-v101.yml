@@ -1,0 +1,58 @@
+name: Publish verified v1.0.1 containers
+on:
+  push:
+    branches: [distribution-v1.0.1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'wwknow/jpg-pdf-word' && github.ref == 'refs/heads/distribution-v1.0.1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      packages: write
+    steps:
+      - name: Retrieve audited source and publication adapter
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch distribution-v1.0.1 https://github.com/wwknow/jpg-pdf-word.git adapter
+          test "$(git -C adapter rev-parse HEAD)" = "$GITHUB_SHA"
+          git clone --depth 1 --branch v1.0.1 https://github.com/wwknow/jpg-pdf-word.git app
+          test "$(git -C app rev-parse HEAD)" = 4f59ce093aca2827e30f46b798b1a594c801b0d7
+          cd app
+          docker compose build frontend advanced
+      - name: Verify audited package and runtime versions and source archives
+        run: |
+          set -euo pipefail
+          python3 adapter/distribution/verify.py
+          for role in frontend advanced; do
+            docker build --pull=false -t "jpg-pdf-word-$role:release-v1.0.1" "adapter/distribution/image-$role"
+          done
+          docker compose -f adapter/distribution/compose.ghcr.yaml config --quiet
+      - name: Publish release notes and versioned images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo=wwknow/jpg-pdf-word
+          if ! gh release view v1.0.1 --repo "$repo" >/dev/null 2>&1; then
+            gh release create v1.0.1 --verify-tag --repo "$repo" --title "JPG PDF Word v1.0.1" --notes-file adapter/distribution/release-notes.md --latest
+          fi
+          gh release upload v1.0.1 adapter/distribution/compose.ghcr.yaml adapter/distribution/binary-manifest.json --repo "$repo"
+          printf '%s\n' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          for role in frontend advanced; do
+            ref="ghcr.io/wwknow/jpg-pdf-word-$role:v1.0.1"
+            docker tag "jpg-pdf-word-$role:release-v1.0.1" "$ref"
+            docker push "$ref"
+            docker buildx imagetools inspect "$ref"
+          done
+          for role in frontend advanced; do
+            ref="ghcr.io/wwknow/jpg-pdf-word-$role"
+            docker tag "$ref:v1.0.1" "$ref:latest"
+            docker push "$ref:latest"
+          done
+          docker logout ghcr.io

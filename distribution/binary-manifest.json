@@ -1,0 +1,2994 @@
+{
+  "advanced_packages": [
+    {
+      "binary": "adduser",
+      "source": "adduser",
+      "source_version": "3.134",
+      "version": "3.134"
+    },
+    {
+      "binary": "apt",
+      "source": "apt",
+      "source_version": "2.6.1",
+      "version": "2.6.1"
+    },
+    {
+      "binary": "base-files",
+      "source": "base-files",
+      "source_version": "12.4+deb12u15",
+      "version": "12.4+deb12u15"
+    },
+    {
+      "binary": "base-passwd",
+      "source": "base-passwd",
+      "source_version": "3.6.1",
+      "version": "3.6.1"
+    },
+    {
+      "binary": "bash",
+      "source": "bash",
+      "source_version": "5.2.15-2",
+      "version": "5.2.15-2+b13"
+    },
+    {
+      "binary": "bsdutils",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "ca-certificates",
+      "source": "ca-certificates",
+      "source_version": "20250419~deb12u2",
+      "version": "20250419~deb12u2"
+    },
+    {
+      "binary": "calibre",
+      "source": "calibre",
+      "source_version": "6.13.0+repack-2+deb12u10",
+      "version": "6.13.0+repack-2+deb12u10"
+    },
+    {
+      "binary": "calibre-bin",
+      "source": "calibre",
+      "source_version": "6.13.0+repack-2+deb12u10",
+      "version": "6.13.0+repack-2+deb12u10"
+    },
+    {
+      "binary": "coreutils",
+      "source": "coreutils",
+      "source_version": "9.1-1",
+      "version": "9.1-1"
+    },
+    {
+      "binary": "dash",
+      "source": "dash",
+      "source_version": "0.5.12-2",
+      "version": "0.5.12-2"
+    },
+    {
+      "binary": "debconf",
+      "source": "debconf",
+      "source_version": "1.5.82",
+      "version": "1.5.82"
+    },
+    {
+      "binary": "debian-archive-keyring",
+      "source": "debian-archive-keyring",
+      "source_version": "2023.3+deb12u2",
+      "version": "2023.3+deb12u2"
+    },
+    {
+      "binary": "debianutils",
+      "source": "debianutils",
+      "source_version": "5.7-0.5~deb12u1",
+      "version": "5.7-0.5~deb12u1"
+    },
+    {
+      "binary": "diffutils",
+      "source": "diffutils",
+      "source_version": "1:3.8-4",
+      "version": "1:3.8-4"
+    },
+    {
+      "binary": "dpkg",
+      "source": "dpkg",
+      "source_version": "1.21.23",
+      "version": "1.21.23"
+    },
+    {
+      "binary": "e2fsprogs",
+      "source": "e2fsprogs",
+      "source_version": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "binary": "findutils",
+      "source": "findutils",
+      "source_version": "4.9.0-4",
+      "version": "4.9.0-4"
+    },
+    {
+      "binary": "fontconfig",
+      "source": "fontconfig",
+      "source_version": "2.14.1-4",
+      "version": "2.14.1-4"
+    },
+    {
+      "binary": "fontconfig-config",
+      "source": "fontconfig",
+      "source_version": "2.14.1-4",
+      "version": "2.14.1-4"
+    },
+    {
+      "binary": "fonts-dejavu-core",
+      "source": "fonts-dejavu",
+      "source_version": "2.37-6",
+      "version": "2.37-6"
+    },
+    {
+      "binary": "fonts-liberation2",
+      "source": "fonts-liberation2",
+      "source_version": "2.1.5-1",
+      "version": "2.1.5-1"
+    },
+    {
+      "binary": "fonts-noto-cjk",
+      "source": "fonts-noto-cjk",
+      "source_version": "1:20220127+repack1-1",
+      "version": "1:20220127+repack1-1"
+    },
+    {
+      "binary": "gcc-12-base:amd64",
+      "source": "gcc-12",
+      "source_version": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "binary": "gpgv",
+      "source": "gnupg2",
+      "source_version": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "binary": "grep",
+      "source": "grep",
+      "source_version": "3.8-5",
+      "version": "3.8-5"
+    },
+    {
+      "binary": "gzip",
+      "source": "gzip",
+      "source_version": "1.12-1",
+      "version": "1.12-1"
+    },
+    {
+      "binary": "hostname",
+      "source": "hostname",
+      "source_version": "3.23+nmu1",
+      "version": "3.23+nmu1"
+    },
+    {
+      "binary": "init-system-helpers",
+      "source": "init-system-helpers",
+      "source_version": "1.65.2+deb12u1",
+      "version": "1.65.2+deb12u1"
+    },
+    {
+      "binary": "isa-support:amd64",
+      "source": "isa-support",
+      "source_version": "15.1",
+      "version": "15.1"
+    },
+    {
+      "binary": "libacl1:amd64",
+      "source": "acl",
+      "source_version": "2.3.1-3",
+      "version": "2.3.1-3"
+    },
+    {
+      "binary": "libaom3:amd64",
+      "source": "aom",
+      "source_version": "3.6.0-1+deb12u3",
+      "version": "3.6.0-1+deb12u3"
+    },
+    {
+      "binary": "libapt-pkg6.0:amd64",
+      "source": "apt",
+      "source_version": "2.6.1",
+      "version": "2.6.1"
+    },
+    {
+      "binary": "libarchive13:amd64",
+      "source": "libarchive",
+      "source_version": "3.6.2-1+deb12u5",
+      "version": "3.6.2-1+deb12u5"
+    },
+    {
+      "binary": "libattr1:amd64",
+      "source": "attr",
+      "source_version": "1:2.5.1-4",
+      "version": "1:2.5.1-4"
+    },
+    {
+      "binary": "libaudit-common",
+      "source": "audit",
+      "source_version": "1:3.0.9-1",
+      "version": "1:3.0.9-1"
+    },
+    {
+      "binary": "libaudit1:amd64",
+      "source": "audit",
+      "source_version": "1:3.0.9-1",
+      "version": "1:3.0.9-1"
+    },
+    {
+      "binary": "libavahi-client3:amd64",
+      "source": "avahi",
+      "source_version": "0.8-10+deb12u1",
+      "version": "0.8-10+deb12u1"
+    },
+    {
+      "binary": "libavahi-common-data:amd64",
+      "source": "avahi",
+      "source_version": "0.8-10+deb12u1",
+      "version": "0.8-10+deb12u1"
+    },
+    {
+      "binary": "libavahi-common3:amd64",
+      "source": "avahi",
+      "source_version": "0.8-10+deb12u1",
+      "version": "0.8-10+deb12u1"
+    },
+    {
+      "binary": "libb2-1:amd64",
+      "source": "libb2",
+      "source_version": "0.98.1-1.1",
+      "version": "0.98.1-1.1"
+    },
+    {
+      "binary": "libblkid1:amd64",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "libbrotli1:amd64",
+      "source": "brotli",
+      "source_version": "1.0.9-2+deb12u1",
+      "version": "1.0.9-2+deb12u1"
+    },
+    {
+      "binary": "libbsd0:amd64",
+      "source": "libbsd",
+      "source_version": "0.11.7-2",
+      "version": "0.11.7-2"
+    },
+    {
+      "binary": "libbz2-1.0:amd64",
+      "source": "bzip2",
+      "source_version": "1.0.8-5",
+      "version": "1.0.8-5+b1"
+    },
+    {
+      "binary": "libc-bin",
+      "source": "glibc",
+      "source_version": "2.36-9+deb12u14",
+      "version": "2.36-9+deb12u14"
+    },
+    {
+      "binary": "libc6:amd64",
+      "source": "glibc",
+      "source_version": "2.36-9+deb12u14",
+      "version": "2.36-9+deb12u14"
+    },
+    {
+      "binary": "libcairo-gobject2:amd64",
+      "source": "cairo",
+      "source_version": "1.16.0-7",
+      "version": "1.16.0-7"
+    },
+    {
+      "binary": "libcairo2:amd64",
+      "source": "cairo",
+      "source_version": "1.16.0-7",
+      "version": "1.16.0-7"
+    },
+    {
+      "binary": "libcap-ng0:amd64",
+      "source": "libcap-ng",
+      "source_version": "0.8.3-1",
+      "version": "0.8.3-1+b3"
+    },
+    {
+      "binary": "libcap2:amd64",
+      "source": "libcap2",
+      "source_version": "1:2.66-4+deb12u3",
+      "version": "1:2.66-4+deb12u3+b1"
+    },
+    {
+      "binary": "libchm1",
+      "source": "chmlib",
+      "source_version": "2:0.40a-8",
+      "version": "2:0.40a-8"
+    },
+    {
+      "binary": "libcom-err2:amd64",
+      "source": "e2fsprogs",
+      "source_version": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "binary": "libcrypt1:amd64",
+      "source": "libxcrypt",
+      "source_version": "1:4.4.33-2",
+      "version": "1:4.4.33-2"
+    },
+    {
+      "binary": "libcups2:amd64",
+      "source": "cups",
+      "source_version": "2.4.2-3+deb12u11",
+      "version": "2.4.2-3+deb12u11"
+    },
+    {
+      "binary": "libdatrie1:amd64",
+      "source": "libdatrie",
+      "source_version": "0.2.13-2",
+      "version": "0.2.13-2+b1"
+    },
+    {
+      "binary": "libdav1d6:amd64",
+      "source": "dav1d",
+      "source_version": "1.0.0-2+deb12u1",
+      "version": "1.0.0-2+deb12u1"
+    },
+    {
+      "binary": "libdb5.3:amd64",
+      "source": "db5.3",
+      "source_version": "5.3.28+dfsg2-1",
+      "version": "5.3.28+dfsg2-1"
+    },
+    {
+      "binary": "libdbus-1-3:amd64",
+      "source": "dbus",
+      "source_version": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "binary": "libde265-0:amd64",
+      "source": "libde265",
+      "source_version": "1.0.11-1+deb12u4",
+      "version": "1.0.11-1+deb12u4"
+    },
+    {
+      "binary": "libdebconfclient0:amd64",
+      "source": "cdebconf",
+      "source_version": "0.270",
+      "version": "0.270"
+    },
+    {
+      "binary": "libdeflate0:amd64",
+      "source": "libdeflate",
+      "source_version": "1.14-1",
+      "version": "1.14-1"
+    },
+    {
+      "binary": "libdouble-conversion3:amd64",
+      "source": "double-conversion",
+      "source_version": "3.2.1-1",
+      "version": "3.2.1-1"
+    },
+    {
+      "binary": "libdrm-amdgpu1:amd64",
+      "source": "libdrm",
+      "source_version": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "binary": "libdrm-common",
+      "source": "libdrm",
+      "source_version": "2.4.114-1",
+      "version": "2.4.114-1"
+    },
+    {
+      "binary": "libdrm-intel1:amd64",
+      "source": "libdrm",
+      "source_version": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "binary": "libdrm-nouveau2:amd64",
+      "source": "libdrm",
+      "source_version": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "binary": "libdrm-radeon1:amd64",
+      "source": "libdrm",
+      "source_version": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "binary": "libdrm2:amd64",
+      "source": "libdrm",
+      "source_version": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "binary": "libedit2:amd64",
+      "source": "libedit",
+      "source_version": "3.1-20221030-2",
+      "version": "3.1-20221030-2"
+    },
+    {
+      "binary": "libegl-mesa0:amd64",
+      "source": "mesa",
+      "source_version": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "binary": "libegl1:amd64",
+      "source": "libglvnd",
+      "source_version": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "binary": "libelf1:amd64",
+      "source": "elfutils",
+      "source_version": "0.188-2.1",
+      "version": "0.188-2.1"
+    },
+    {
+      "binary": "libevdev2:amd64",
+      "source": "libevdev",
+      "source_version": "1.13.0+dfsg-1",
+      "version": "1.13.0+dfsg-1"
+    },
+    {
+      "binary": "libevent-2.1-7:amd64",
+      "source": "libevent",
+      "source_version": "2.1.12-stable-8+deb12u1",
+      "version": "2.1.12-stable-8+deb12u1"
+    },
+    {
+      "binary": "libexpat1:amd64",
+      "source": "expat",
+      "source_version": "2.5.0-1+deb12u5",
+      "version": "2.5.0-1+deb12u5"
+    },
+    {
+      "binary": "libext2fs2:amd64",
+      "source": "e2fsprogs",
+      "source_version": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "binary": "libffi8:amd64",
+      "source": "libffi",
+      "source_version": "3.4.4-1",
+      "version": "3.4.4-1"
+    },
+    {
+      "binary": "libfontconfig1:amd64",
+      "source": "fontconfig",
+      "source_version": "2.14.1-4",
+      "version": "2.14.1-4"
+    },
+    {
+      "binary": "libfreetype6:amd64",
+      "source": "freetype",
+      "source_version": "2.12.1+dfsg-5+deb12u4",
+      "version": "2.12.1+dfsg-5+deb12u4"
+    },
+    {
+      "binary": "libfribidi0:amd64",
+      "source": "fribidi",
+      "source_version": "1.0.8-2.1",
+      "version": "1.0.8-2.1"
+    },
+    {
+      "binary": "libgbm1:amd64",
+      "source": "mesa",
+      "source_version": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "binary": "libgcc-s1:amd64",
+      "source": "gcc-12",
+      "source_version": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "binary": "libgcrypt20:amd64",
+      "source": "libgcrypt20",
+      "source_version": "1.10.1-3+deb12u1",
+      "version": "1.10.1-3+deb12u1"
+    },
+    {
+      "binary": "libgdbm-compat4:amd64",
+      "source": "gdbm",
+      "source_version": "1.23-3",
+      "version": "1.23-3"
+    },
+    {
+      "binary": "libgdbm6:amd64",
+      "source": "gdbm",
+      "source_version": "1.23-3",
+      "version": "1.23-3"
+    },
+    {
+      "binary": "libgdk-pixbuf-2.0-0:amd64",
+      "source": "gdk-pixbuf",
+      "source_version": "2.42.10+dfsg-1+deb12u4",
+      "version": "2.42.10+dfsg-1+deb12u4"
+    },
+    {
+      "binary": "libgdk-pixbuf2.0-common",
+      "source": "gdk-pixbuf",
+      "source_version": "2.42.10+dfsg-1+deb12u4",
+      "version": "2.42.10+dfsg-1+deb12u4"
+    },
+    {
+      "binary": "libgl1-mesa-dri:amd64",
+      "source": "mesa",
+      "source_version": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "binary": "libglapi-mesa:amd64",
+      "source": "mesa",
+      "source_version": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "binary": "libglib2.0-0:amd64",
+      "source": "glib2.0",
+      "source_version": "2.74.6-2+deb12u9",
+      "version": "2.74.6-2+deb12u9"
+    },
+    {
+      "binary": "libglvnd0:amd64",
+      "source": "libglvnd",
+      "source_version": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "binary": "libglx-mesa0:amd64",
+      "source": "mesa",
+      "source_version": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "binary": "libglx0:amd64",
+      "source": "libglvnd",
+      "source_version": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "binary": "libgmp10:amd64",
+      "source": "gmp",
+      "source_version": "2:6.2.1+dfsg1-1.1",
+      "version": "2:6.2.1+dfsg1-1.1"
+    },
+    {
+      "binary": "libgnutls30:amd64",
+      "source": "gnutls28",
+      "source_version": "3.7.9-2+deb12u7",
+      "version": "3.7.9-2+deb12u7"
+    },
+    {
+      "binary": "libgomp1:amd64",
+      "source": "gcc-12",
+      "source_version": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "binary": "libgpg-error0:amd64",
+      "source": "libgpg-error",
+      "source_version": "1.46-1",
+      "version": "1.46-1"
+    },
+    {
+      "binary": "libgraphite2-3:amd64",
+      "source": "graphite2",
+      "source_version": "1.3.14-1+deb12u1",
+      "version": "1.3.14-1+deb12u1"
+    },
+    {
+      "binary": "libgssapi-krb5-2:amd64",
+      "source": "krb5",
+      "source_version": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "binary": "libgudev-1.0-0:amd64",
+      "source": "libgudev",
+      "source_version": "237-2",
+      "version": "237-2"
+    },
+    {
+      "binary": "libgxps-utils",
+      "source": "libgxps",
+      "source_version": "0.3.2-2",
+      "version": "0.3.2-2+b1"
+    },
+    {
+      "binary": "libgxps2:amd64",
+      "source": "libgxps",
+      "source_version": "0.3.2-2",
+      "version": "0.3.2-2+b1"
+    },
+    {
+      "binary": "libharfbuzz-subset0:amd64",
+      "source": "harfbuzz",
+      "source_version": "6.0.0+dfsg-3",
+      "version": "6.0.0+dfsg-3"
+    },
+    {
+      "binary": "libharfbuzz0b:amd64",
+      "source": "harfbuzz",
+      "source_version": "6.0.0+dfsg-3",
+      "version": "6.0.0+dfsg-3"
+    },
+    {
+      "binary": "libheif-examples",
+      "source": "libheif",
+      "source_version": "1.15.1-1+deb12u3",
+      "version": "1.15.1-1+deb12u3"
+    },
+    {
+      "binary": "libheif1:amd64",
+      "source": "libheif",
+      "source_version": "1.15.1-1+deb12u3",
+      "version": "1.15.1-1+deb12u3"
+    },
+    {
+      "binary": "libhogweed6:amd64",
+      "source": "nettle",
+      "source_version": "3.8.1-2",
+      "version": "3.8.1-2"
+    },
+    {
+      "binary": "libhunspell-1.7-0:amd64",
+      "source": "hunspell",
+      "source_version": "1.7.1-1",
+      "version": "1.7.1-1"
+    },
+    {
+      "binary": "libhyphen0:amd64",
+      "source": "hyphen",
+      "source_version": "2.8.8-7",
+      "version": "2.8.8-7"
+    },
+    {
+      "binary": "libice6:amd64",
+      "source": "libice",
+      "source_version": "2:1.0.10-1",
+      "version": "2:1.0.10-1"
+    },
+    {
+      "binary": "libicu72:amd64",
+      "source": "icu",
+      "source_version": "72.1-3+deb12u1",
+      "version": "72.1-3+deb12u1"
+    },
+    {
+      "binary": "libidn12:amd64",
+      "source": "libidn",
+      "source_version": "1.41-1",
+      "version": "1.41-1"
+    },
+    {
+      "binary": "libidn2-0:amd64",
+      "source": "libidn2",
+      "source_version": "2.3.3-1",
+      "version": "2.3.3-1+b1"
+    },
+    {
+      "binary": "libimagequant0:amd64",
+      "source": "libimagequant",
+      "source_version": "2.17.0-1",
+      "version": "2.17.0-1"
+    },
+    {
+      "binary": "libinput-bin",
+      "source": "libinput",
+      "source_version": "1.22.1-1+deb12u1",
+      "version": "1.22.1-1+deb12u1"
+    },
+    {
+      "binary": "libinput10:amd64",
+      "source": "libinput",
+      "source_version": "1.22.1-1+deb12u1",
+      "version": "1.22.1-1+deb12u1"
+    },
+    {
+      "binary": "libjbig0:amd64",
+      "source": "jbigkit",
+      "source_version": "2.1-6.1",
+      "version": "2.1-6.1"
+    },
+    {
+      "binary": "libjpeg-turbo-progs",
+      "source": "libjpeg-turbo",
+      "source_version": "1:2.1.5-2",
+      "version": "1:2.1.5-2"
+    },
+    {
+      "binary": "libjpeg62-turbo:amd64",
+      "source": "libjpeg-turbo",
+      "source_version": "1:2.1.5-2",
+      "version": "1:2.1.5-2"
+    },
+    {
+      "binary": "libjs-jquery",
+      "source": "node-jquery",
+      "source_version": "3.6.1+dfsg+~3.5.14-1",
+      "version": "3.6.1+dfsg+~3.5.14-1"
+    },
+    {
+      "binary": "libjs-sphinxdoc",
+      "source": "sphinx",
+      "source_version": "5.3.0-4",
+      "version": "5.3.0-4"
+    },
+    {
+      "binary": "libjs-underscore",
+      "source": "underscore",
+      "source_version": "1.13.4~dfsg+~1.11.4-3",
+      "version": "1.13.4~dfsg+~1.11.4-3"
+    },
+    {
+      "binary": "libjxr-tools",
+      "source": "jxrlib",
+      "source_version": "1.2~git20170615.f752187-5",
+      "version": "1.2~git20170615.f752187-5"
+    },
+    {
+      "binary": "libjxr0:amd64",
+      "source": "jxrlib",
+      "source_version": "1.2~git20170615.f752187-5",
+      "version": "1.2~git20170615.f752187-5"
+    },
+    {
+      "binary": "libk5crypto3:amd64",
+      "source": "krb5",
+      "source_version": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "binary": "libkeyutils1:amd64",
+      "source": "keyutils",
+      "source_version": "1.6.3-2",
+      "version": "1.6.3-2"
+    },
+    {
+      "binary": "libkrb5-3:amd64",
+      "source": "krb5",
+      "source_version": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "binary": "libkrb5support0:amd64",
+      "source": "krb5",
+      "source_version": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "binary": "liblcms2-2:amd64",
+      "source": "lcms2",
+      "source_version": "2.14-2+deb12u1",
+      "version": "2.14-2+deb12u1"
+    },
+    {
+      "binary": "liblerc4:amd64",
+      "source": "lerc",
+      "source_version": "4.0.0+ds-2",
+      "version": "4.0.0+ds-2"
+    },
+    {
+      "binary": "libllvm15:amd64",
+      "source": "llvm-toolchain-15",
+      "source_version": "1:15.0.6-4",
+      "version": "1:15.0.6-4+b1"
+    },
+    {
+      "binary": "liblz4-1:amd64",
+      "source": "lz4",
+      "source_version": "1.9.4-1",
+      "version": "1.9.4-1"
+    },
+    {
+      "binary": "liblzma5:amd64",
+      "source": "xz-utils",
+      "source_version": "5.4.1-1+deb12u1",
+      "version": "5.4.1-1+deb12u1"
+    },
+    {
+      "binary": "libmd0:amd64",
+      "source": "libmd",
+      "source_version": "1.0.4-2",
+      "version": "1.0.4-2"
+    },
+    {
+      "binary": "libmd4c0:amd64",
+      "source": "md4c",
+      "source_version": "0.4.8-1",
+      "version": "0.4.8-1"
+    },
+    {
+      "binary": "libminizip1:amd64",
+      "source": "minizip",
+      "source_version": "1.1-8+deb12u1",
+      "version": "1.1-8+deb12u1"
+    },
+    {
+      "binary": "libmount1:amd64",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "libmtdev1:amd64",
+      "source": "mtdev",
+      "source_version": "1.1.6-1",
+      "version": "1.1.6-1"
+    },
+    {
+      "binary": "libmtp-common",
+      "source": "libmtp",
+      "source_version": "1.1.20-1",
+      "version": "1.1.20-1"
+    },
+    {
+      "binary": "libmtp9:amd64",
+      "source": "libmtp",
+      "source_version": "1.1.20-1",
+      "version": "1.1.20-1"
+    },
+    {
+      "binary": "libncursesw6:amd64",
+      "source": "ncurses",
+      "source_version": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "binary": "libnettle8:amd64",
+      "source": "nettle",
+      "source_version": "3.8.1-2",
+      "version": "3.8.1-2"
+    },
+    {
+      "binary": "libnsl2:amd64",
+      "source": "libnsl",
+      "source_version": "1.3.0-2",
+      "version": "1.3.0-2"
+    },
+    {
+      "binary": "libnspr4:amd64",
+      "source": "nspr",
+      "source_version": "2:4.35-1",
+      "version": "2:4.35-1"
+    },
+    {
+      "binary": "libnss3:amd64",
+      "source": "nss",
+      "source_version": "2:3.87.1-1+deb12u4",
+      "version": "2:3.87.1-1+deb12u4"
+    },
+    {
+      "binary": "libnuma1:amd64",
+      "source": "numactl",
+      "source_version": "2.0.16-1",
+      "version": "2.0.16-1"
+    },
+    {
+      "binary": "libopengl0:amd64",
+      "source": "libglvnd",
+      "source_version": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "binary": "libopenjp2-7:amd64",
+      "source": "openjpeg2",
+      "source_version": "2.5.0-2+deb12u3",
+      "version": "2.5.0-2+deb12u3"
+    },
+    {
+      "binary": "libopus0:amd64",
+      "source": "opus",
+      "source_version": "1.3.1-3",
+      "version": "1.3.1-3"
+    },
+    {
+      "binary": "libp11-kit0:amd64",
+      "source": "p11-kit",
+      "source_version": "0.24.1-2",
+      "version": "0.24.1-2"
+    },
+    {
+      "binary": "libpam-modules:amd64",
+      "source": "pam",
+      "source_version": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "binary": "libpam-modules-bin",
+      "source": "pam",
+      "source_version": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "binary": "libpam-runtime",
+      "source": "pam",
+      "source_version": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "binary": "libpam0g:amd64",
+      "source": "pam",
+      "source_version": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "binary": "libpango-1.0-0:amd64",
+      "source": "pango1.0",
+      "source_version": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "binary": "libpangocairo-1.0-0:amd64",
+      "source": "pango1.0",
+      "source_version": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "binary": "libpangoft2-1.0-0:amd64",
+      "source": "pango1.0",
+      "source_version": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "binary": "libpciaccess0:amd64",
+      "source": "libpciaccess",
+      "source_version": "0.17-2",
+      "version": "0.17-2"
+    },
+    {
+      "binary": "libpcre2-16-0:amd64",
+      "source": "pcre2",
+      "source_version": "10.42-1+deb12u2",
+      "version": "10.42-1+deb12u2"
+    },
+    {
+      "binary": "libpcre2-8-0:amd64",
+      "source": "pcre2",
+      "source_version": "10.42-1+deb12u2",
+      "version": "10.42-1+deb12u2"
+    },
+    {
+      "binary": "libperl5.36:amd64",
+      "source": "perl",
+      "source_version": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "binary": "libpixman-1-0:amd64",
+      "source": "pixman",
+      "source_version": "0.42.2-1",
+      "version": "0.42.2-1"
+    },
+    {
+      "binary": "libpng16-16:amd64",
+      "source": "libpng1.6",
+      "source_version": "1.6.39-2+deb12u6",
+      "version": "1.6.39-2+deb12u6"
+    },
+    {
+      "binary": "libpodofo0.9.8",
+      "source": "libpodofo",
+      "source_version": "0.9.8+dfsg-3",
+      "version": "0.9.8+dfsg-3+b1"
+    },
+    {
+      "binary": "libpoppler126:amd64",
+      "source": "poppler",
+      "source_version": "22.12.0-2+deb12u3",
+      "version": "22.12.0-2+deb12u3"
+    },
+    {
+      "binary": "libproxy1v5:amd64",
+      "source": "libproxy",
+      "source_version": "0.4.18-1.2",
+      "version": "0.4.18-1.2"
+    },
+    {
+      "binary": "libpython3-stdlib:amd64",
+      "source": "python3-defaults",
+      "source_version": "3.11.2-1",
+      "version": "3.11.2-1+b1"
+    },
+    {
+      "binary": "libpython3.11:amd64",
+      "source": "python3.11",
+      "source_version": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "binary": "libpython3.11-minimal:amd64",
+      "source": "python3.11",
+      "source_version": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "binary": "libpython3.11-stdlib:amd64",
+      "source": "python3.11",
+      "source_version": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "binary": "libqt6core6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6dbus6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6gui6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6network6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6opengl6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6openglwidgets6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6positioning6:amd64",
+      "source": "qt6-positioning",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "libqt6printsupport6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6qml6:amd64",
+      "source": "qt6-declarative",
+      "source_version": "6.4.2+dfsg-1",
+      "version": "6.4.2+dfsg-1"
+    },
+    {
+      "binary": "libqt6qmlmodels6:amd64",
+      "source": "qt6-declarative",
+      "source_version": "6.4.2+dfsg-1",
+      "version": "6.4.2+dfsg-1"
+    },
+    {
+      "binary": "libqt6quick6:amd64",
+      "source": "qt6-declarative",
+      "source_version": "6.4.2+dfsg-1",
+      "version": "6.4.2+dfsg-1"
+    },
+    {
+      "binary": "libqt6quickwidgets6:amd64",
+      "source": "qt6-declarative",
+      "source_version": "6.4.2+dfsg-1",
+      "version": "6.4.2+dfsg-1"
+    },
+    {
+      "binary": "libqt6sql6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6svg6:amd64",
+      "source": "qt6-svg",
+      "source_version": "6.4.2-2",
+      "version": "6.4.2-2"
+    },
+    {
+      "binary": "libqt6svgwidgets6:amd64",
+      "source": "qt6-svg",
+      "source_version": "6.4.2-2",
+      "version": "6.4.2-2"
+    },
+    {
+      "binary": "libqt6test6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6webchannel6:amd64",
+      "source": "qt6-webchannel",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "libqt6webengine6-data",
+      "source": "qt6-webengine",
+      "source_version": "6.4.2-final+dfsg-1",
+      "version": "6.4.2-final+dfsg-1"
+    },
+    {
+      "binary": "libqt6webenginecore6:amd64",
+      "source": "qt6-webengine",
+      "source_version": "6.4.2-final+dfsg-1",
+      "version": "6.4.2-final+dfsg-1"
+    },
+    {
+      "binary": "libqt6webenginecore6-bin",
+      "source": "qt6-webengine",
+      "source_version": "6.4.2-final+dfsg-1",
+      "version": "6.4.2-final+dfsg-1"
+    },
+    {
+      "binary": "libqt6webenginequick6:amd64",
+      "source": "qt6-webengine",
+      "source_version": "6.4.2-final+dfsg-1",
+      "version": "6.4.2-final+dfsg-1"
+    },
+    {
+      "binary": "libqt6webenginewidgets6:amd64",
+      "source": "qt6-webengine",
+      "source_version": "6.4.2-final+dfsg-1",
+      "version": "6.4.2-final+dfsg-1"
+    },
+    {
+      "binary": "libqt6widgets6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libqt6xml6:amd64",
+      "source": "qt6-base",
+      "source_version": "6.4.2+dfsg-10",
+      "version": "6.4.2+dfsg-10"
+    },
+    {
+      "binary": "libraqm0:amd64",
+      "source": "raqm",
+      "source_version": "0.7.0-4.1",
+      "version": "0.7.0-4.1"
+    },
+    {
+      "binary": "libre2-9:amd64",
+      "source": "re2",
+      "source_version": "20220601+dfsg-1",
+      "version": "20220601+dfsg-1+b1"
+    },
+    {
+      "binary": "libreadline8:amd64",
+      "source": "readline",
+      "source_version": "8.2-1.3",
+      "version": "8.2-1.3"
+    },
+    {
+      "binary": "librsvg2-2:amd64",
+      "source": "librsvg",
+      "source_version": "2.54.7+dfsg-1~deb12u2",
+      "version": "2.54.7+dfsg-1~deb12u2"
+    },
+    {
+      "binary": "librsvg2-bin",
+      "source": "librsvg",
+      "source_version": "2.54.7+dfsg-1~deb12u2",
+      "version": "2.54.7+dfsg-1~deb12u2"
+    },
+    {
+      "binary": "libseccomp2:amd64",
+      "source": "libseccomp",
+      "source_version": "2.5.4-1+deb12u1",
+      "version": "2.5.4-1+deb12u1"
+    },
+    {
+      "binary": "libselinux1:amd64",
+      "source": "libselinux",
+      "source_version": "3.4-1",
+      "version": "3.4-1+b6"
+    },
+    {
+      "binary": "libsemanage-common",
+      "source": "libsemanage",
+      "source_version": "3.4-1",
+      "version": "3.4-1"
+    },
+    {
+      "binary": "libsemanage2:amd64",
+      "source": "libsemanage",
+      "source_version": "3.4-1",
+      "version": "3.4-1+b5"
+    },
+    {
+      "binary": "libsensors-config",
+      "source": "lm-sensors",
+      "source_version": "1:3.6.0-7.1",
+      "version": "1:3.6.0-7.1"
+    },
+    {
+      "binary": "libsensors5:amd64",
+      "source": "lm-sensors",
+      "source_version": "1:3.6.0-7.1",
+      "version": "1:3.6.0-7.1"
+    },
+    {
+      "binary": "libsepol2:amd64",
+      "source": "libsepol",
+      "source_version": "3.4-2.1",
+      "version": "3.4-2.1"
+    },
+    {
+      "binary": "libsm6:amd64",
+      "source": "libsm",
+      "source_version": "2:1.2.3-1",
+      "version": "2:1.2.3-1"
+    },
+    {
+      "binary": "libsmartcols1:amd64",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "libsnappy1v5:amd64",
+      "source": "snappy",
+      "source_version": "1.1.9-3",
+      "version": "1.1.9-3"
+    },
+    {
+      "binary": "libsqlite3-0:amd64",
+      "source": "sqlite3",
+      "source_version": "3.40.1-2+deb12u2",
+      "version": "3.40.1-2+deb12u2"
+    },
+    {
+      "binary": "libss2:amd64",
+      "source": "e2fsprogs",
+      "source_version": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "binary": "libssl3:amd64",
+      "source": "openssl",
+      "source_version": "3.0.22-1~deb12u2",
+      "version": "3.0.22-1~deb12u2"
+    },
+    {
+      "binary": "libstdc++6:amd64",
+      "source": "gcc-12",
+      "source_version": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "binary": "libstemmer0d:amd64",
+      "source": "snowball",
+      "source_version": "2.2.0-2",
+      "version": "2.2.0-2"
+    },
+    {
+      "binary": "libsystemd0:amd64",
+      "source": "systemd",
+      "source_version": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "binary": "libtasn1-6:amd64",
+      "source": "libtasn1-6",
+      "source_version": "4.19.0-2+deb12u1",
+      "version": "4.19.0-2+deb12u1"
+    },
+    {
+      "binary": "libthai-data",
+      "source": "libthai",
+      "source_version": "0.1.29-1",
+      "version": "0.1.29-1"
+    },
+    {
+      "binary": "libthai0:amd64",
+      "source": "libthai",
+      "source_version": "0.1.29-1",
+      "version": "0.1.29-1"
+    },
+    {
+      "binary": "libtiff6:amd64",
+      "source": "tiff",
+      "source_version": "4.5.0-6+deb12u5",
+      "version": "4.5.0-6+deb12u5"
+    },
+    {
+      "binary": "libtinfo6:amd64",
+      "source": "ncurses",
+      "source_version": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "binary": "libtirpc-common",
+      "source": "libtirpc",
+      "source_version": "1.3.3+ds-1",
+      "version": "1.3.3+ds-1"
+    },
+    {
+      "binary": "libtirpc3:amd64",
+      "source": "libtirpc",
+      "source_version": "1.3.3+ds-1",
+      "version": "1.3.3+ds-1"
+    },
+    {
+      "binary": "libts0:amd64",
+      "source": "tslib",
+      "source_version": "1.22-1",
+      "version": "1.22-1+b1"
+    },
+    {
+      "binary": "libturbojpeg0:amd64",
+      "source": "libjpeg-turbo",
+      "source_version": "1:2.1.5-2",
+      "version": "1:2.1.5-2"
+    },
+    {
+      "binary": "libuchardet0:amd64",
+      "source": "uchardet",
+      "source_version": "0.0.7-1",
+      "version": "0.0.7-1"
+    },
+    {
+      "binary": "libudev1:amd64",
+      "source": "systemd",
+      "source_version": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "binary": "libunistring2:amd64",
+      "source": "libunistring",
+      "source_version": "1.0-2",
+      "version": "1.0-2"
+    },
+    {
+      "binary": "libusb-1.0-0:amd64",
+      "source": "libusb-1.0",
+      "source_version": "2:1.0.26-1",
+      "version": "2:1.0.26-1"
+    },
+    {
+      "binary": "libuuid1:amd64",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "libvpx7:amd64",
+      "source": "libvpx",
+      "source_version": "1.12.0-1+deb12u5",
+      "version": "1.12.0-1+deb12u5"
+    },
+    {
+      "binary": "libwacom-common",
+      "source": "libwacom",
+      "source_version": "2.6.0-1",
+      "version": "2.6.0-1"
+    },
+    {
+      "binary": "libwacom9:amd64",
+      "source": "libwacom",
+      "source_version": "2.6.0-1",
+      "version": "2.6.0-1"
+    },
+    {
+      "binary": "libwayland-client0:amd64",
+      "source": "wayland",
+      "source_version": "1.21.0-1",
+      "version": "1.21.0-1"
+    },
+    {
+      "binary": "libwayland-server0:amd64",
+      "source": "wayland",
+      "source_version": "1.21.0-1",
+      "version": "1.21.0-1"
+    },
+    {
+      "binary": "libwebp7:amd64",
+      "source": "libwebp",
+      "source_version": "1.2.4-0.2+deb12u1",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    {
+      "binary": "libwebpdemux2:amd64",
+      "source": "libwebp",
+      "source_version": "1.2.4-0.2+deb12u1",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    {
+      "binary": "libwebpmux3:amd64",
+      "source": "libwebp",
+      "source_version": "1.2.4-0.2+deb12u1",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    {
+      "binary": "libx11-6:amd64",
+      "source": "libx11",
+      "source_version": "2:1.8.4-2+deb12u2",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    {
+      "binary": "libx11-data",
+      "source": "libx11",
+      "source_version": "2:1.8.4-2+deb12u2",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    {
+      "binary": "libx11-xcb1:amd64",
+      "source": "libx11",
+      "source_version": "2:1.8.4-2+deb12u2",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    {
+      "binary": "libx265-199:amd64",
+      "source": "x265",
+      "source_version": "3.5-2",
+      "version": "3.5-2+b1"
+    },
+    {
+      "binary": "libxau6:amd64",
+      "source": "libxau",
+      "source_version": "1:1.0.9-1",
+      "version": "1:1.0.9-1"
+    },
+    {
+      "binary": "libxcb-dri2-0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-dri3-0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-glx0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-icccm4:amd64",
+      "source": "xcb-util-wm",
+      "source_version": "0.4.1-1.1",
+      "version": "0.4.1-1.1"
+    },
+    {
+      "binary": "libxcb-image0:amd64",
+      "source": "xcb-util-image",
+      "source_version": "0.4.0-2",
+      "version": "0.4.0-2"
+    },
+    {
+      "binary": "libxcb-keysyms1:amd64",
+      "source": "xcb-util-keysyms",
+      "source_version": "0.4.0-1",
+      "version": "0.4.0-1+b2"
+    },
+    {
+      "binary": "libxcb-present0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-randr0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-render-util0:amd64",
+      "source": "xcb-util-renderutil",
+      "source_version": "0.3.9-1",
+      "version": "0.3.9-1+b1"
+    },
+    {
+      "binary": "libxcb-render0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-shape0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-shm0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-sync1:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-util1:amd64",
+      "source": "xcb-util",
+      "source_version": "0.4.0-1",
+      "version": "0.4.0-1+b1"
+    },
+    {
+      "binary": "libxcb-xfixes0:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb-xkb1:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcb1:amd64",
+      "source": "libxcb",
+      "source_version": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "binary": "libxcomposite1:amd64",
+      "source": "libxcomposite",
+      "source_version": "1:0.4.5-1",
+      "version": "1:0.4.5-1"
+    },
+    {
+      "binary": "libxdamage1:amd64",
+      "source": "libxdamage",
+      "source_version": "1:1.1.6-1",
+      "version": "1:1.1.6-1"
+    },
+    {
+      "binary": "libxdmcp6:amd64",
+      "source": "libxdmcp",
+      "source_version": "1:1.1.2-3",
+      "version": "1:1.1.2-3"
+    },
+    {
+      "binary": "libxext6:amd64",
+      "source": "libxext",
+      "source_version": "2:1.3.4-1",
+      "version": "2:1.3.4-1+b1"
+    },
+    {
+      "binary": "libxfixes3:amd64",
+      "source": "libxfixes",
+      "source_version": "1:6.0.0-2",
+      "version": "1:6.0.0-2"
+    },
+    {
+      "binary": "libxkbcommon-x11-0:amd64",
+      "source": "libxkbcommon",
+      "source_version": "1.5.0-1",
+      "version": "1.5.0-1"
+    },
+    {
+      "binary": "libxkbcommon0:amd64",
+      "source": "libxkbcommon",
+      "source_version": "1.5.0-1",
+      "version": "1.5.0-1"
+    },
+    {
+      "binary": "libxkbfile1:amd64",
+      "source": "libxkbfile",
+      "source_version": "1:1.1.0-1",
+      "version": "1:1.1.0-1"
+    },
+    {
+      "binary": "libxml2:amd64",
+      "source": "libxml2",
+      "source_version": "2.9.14+dfsg-1.3~deb12u6",
+      "version": "2.9.14+dfsg-1.3~deb12u6"
+    },
+    {
+      "binary": "libxrandr2:amd64",
+      "source": "libxrandr",
+      "source_version": "2:1.5.2-2",
+      "version": "2:1.5.2-2+b1"
+    },
+    {
+      "binary": "libxrender1:amd64",
+      "source": "libxrender",
+      "source_version": "1:0.9.10-1.1",
+      "version": "1:0.9.10-1.1"
+    },
+    {
+      "binary": "libxshmfence1:amd64",
+      "source": "libxshmfence",
+      "source_version": "1.3-1",
+      "version": "1.3-1"
+    },
+    {
+      "binary": "libxslt1.1:amd64",
+      "source": "libxslt",
+      "source_version": "1.1.35-1+deb12u4",
+      "version": "1.1.35-1+deb12u4"
+    },
+    {
+      "binary": "libxtst6:amd64",
+      "source": "libxtst",
+      "source_version": "2:1.2.3-1.1",
+      "version": "2:1.2.3-1.1"
+    },
+    {
+      "binary": "libxxf86vm1:amd64",
+      "source": "libxxf86vm",
+      "source_version": "1:1.1.4-1",
+      "version": "1:1.1.4-1+b2"
+    },
+    {
+      "binary": "libxxhash0:amd64",
+      "source": "xxhash",
+      "source_version": "0.8.1-1",
+      "version": "0.8.1-1"
+    },
+    {
+      "binary": "libz3-4:amd64",
+      "source": "z3",
+      "source_version": "4.8.12-3.1",
+      "version": "4.8.12-3.1"
+    },
+    {
+      "binary": "libzstd1:amd64",
+      "source": "libzstd",
+      "source_version": "1.5.4+dfsg2-5",
+      "version": "1.5.4+dfsg2-5"
+    },
+    {
+      "binary": "login",
+      "source": "shadow",
+      "source_version": "1:4.13+dfsg1-1+deb12u2",
+      "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+      "binary": "logsave",
+      "source": "e2fsprogs",
+      "source_version": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "binary": "mailcap",
+      "source": "mailcap",
+      "source_version": "3.70+nmu1",
+      "version": "3.70+nmu1"
+    },
+    {
+      "binary": "mawk",
+      "source": "mawk",
+      "source_version": "1.3.4.20200120-3.1",
+      "version": "1.3.4.20200120-3.1"
+    },
+    {
+      "binary": "media-types",
+      "source": "media-types",
+      "source_version": "10.0.0",
+      "version": "10.0.0"
+    },
+    {
+      "binary": "mime-support",
+      "source": "mime-support",
+      "source_version": "3.66",
+      "version": "3.66"
+    },
+    {
+      "binary": "mount",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "ncurses-base",
+      "source": "ncurses",
+      "source_version": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "binary": "ncurses-bin",
+      "source": "ncurses",
+      "source_version": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "binary": "openssl",
+      "source": "openssl",
+      "source_version": "3.0.22-1~deb12u2",
+      "version": "3.0.22-1~deb12u2"
+    },
+    {
+      "binary": "optipng",
+      "source": "optipng",
+      "source_version": "0.7.7-2",
+      "version": "0.7.7-2+b1"
+    },
+    {
+      "binary": "passwd",
+      "source": "shadow",
+      "source_version": "1:4.13+dfsg1-1+deb12u2",
+      "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+      "binary": "perl",
+      "source": "perl",
+      "source_version": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "binary": "perl-base",
+      "source": "perl",
+      "source_version": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "binary": "perl-modules-5.36",
+      "source": "perl",
+      "source_version": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "binary": "poppler-utils",
+      "source": "poppler",
+      "source_version": "22.12.0-2+deb12u3",
+      "version": "22.12.0-2+deb12u3"
+    },
+    {
+      "binary": "pyqt6-dev-tools",
+      "source": "pyqt6",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "python3",
+      "source": "python3-defaults",
+      "source_version": "3.11.2-1",
+      "version": "3.11.2-1+b1"
+    },
+    {
+      "binary": "python3-apsw",
+      "source": "python-apsw",
+      "source_version": "3.40.0.0-2",
+      "version": "3.40.0.0-2+b1"
+    },
+    {
+      "binary": "python3-async-timeout",
+      "source": "python-async-timeout",
+      "source_version": "4.0.2-1",
+      "version": "4.0.2-1"
+    },
+    {
+      "binary": "python3-bleach",
+      "source": "python-bleach",
+      "source_version": "5.0.1-2",
+      "version": "5.0.1-2"
+    },
+    {
+      "binary": "python3-bs4",
+      "source": "beautifulsoup4",
+      "source_version": "4.11.2-2",
+      "version": "4.11.2-2"
+    },
+    {
+      "binary": "python3-chardet",
+      "source": "chardet",
+      "source_version": "5.1.0+dfsg-2",
+      "version": "5.1.0+dfsg-2"
+    },
+    {
+      "binary": "python3-chm",
+      "source": "pychm",
+      "source_version": "0.8.6-3",
+      "version": "0.8.6-3+b4"
+    },
+    {
+      "binary": "python3-css-parser",
+      "source": "python-css-parser",
+      "source_version": "1.0.8-1",
+      "version": "1.0.8-1"
+    },
+    {
+      "binary": "python3-cssselect",
+      "source": "python-cssselect",
+      "source_version": "1.2.0-2",
+      "version": "1.2.0-2"
+    },
+    {
+      "binary": "python3-dateutil",
+      "source": "python-dateutil",
+      "source_version": "2.8.2-2",
+      "version": "2.8.2-2"
+    },
+    {
+      "binary": "python3-feedparser",
+      "source": "feedparser",
+      "source_version": "6.0.10-1",
+      "version": "6.0.10-1"
+    },
+    {
+      "binary": "python3-html2text",
+      "source": "python-html2text",
+      "source_version": "2020.1.16-2",
+      "version": "2020.1.16-2"
+    },
+    {
+      "binary": "python3-html5-parser",
+      "source": "html5-parser",
+      "source_version": "0.4.10-8",
+      "version": "0.4.10-8+b1"
+    },
+    {
+      "binary": "python3-html5lib",
+      "source": "html5lib",
+      "source_version": "1.1-3",
+      "version": "1.1-3"
+    },
+    {
+      "binary": "python3-ifaddr",
+      "source": "python-ifaddr",
+      "source_version": "0.1.7-2",
+      "version": "0.1.7-2"
+    },
+    {
+      "binary": "python3-jeepney",
+      "source": "jeepney",
+      "source_version": "0.8.0-3",
+      "version": "0.8.0-3"
+    },
+    {
+      "binary": "python3-lxml:amd64",
+      "source": "lxml",
+      "source_version": "4.9.2-1+deb12u1",
+      "version": "4.9.2-1+deb12u1"
+    },
+    {
+      "binary": "python3-markdown",
+      "source": "python-markdown",
+      "source_version": "3.4.1-2+deb12u1",
+      "version": "3.4.1-2+deb12u1"
+    },
+    {
+      "binary": "python3-mechanize",
+      "source": "python-mechanize",
+      "source_version": "1:0.4.8+pypi-5",
+      "version": "1:0.4.8+pypi-5"
+    },
+    {
+      "binary": "python3-minimal",
+      "source": "python3-defaults",
+      "source_version": "3.11.2-1",
+      "version": "3.11.2-1+b1"
+    },
+    {
+      "binary": "python3-msgpack",
+      "source": "python-msgpack",
+      "source_version": "1.0.3-2",
+      "version": "1.0.3-2+b1"
+    },
+    {
+      "binary": "python3-netifaces:amd64",
+      "source": "netifaces",
+      "source_version": "0.11.0-2",
+      "version": "0.11.0-2+b1"
+    },
+    {
+      "binary": "python3-olefile",
+      "source": "olefile",
+      "source_version": "0.46-3",
+      "version": "0.46-3"
+    },
+    {
+      "binary": "python3-pil:amd64",
+      "source": "pillow",
+      "source_version": "9.4.0-1.1+deb12u1",
+      "version": "9.4.0-1.1+deb12u1"
+    },
+    {
+      "binary": "python3-pkg-resources",
+      "source": "setuptools",
+      "source_version": "66.1.1-1+deb12u2",
+      "version": "66.1.1-1+deb12u2"
+    },
+    {
+      "binary": "python3-py7zr",
+      "source": "py7zr",
+      "source_version": "0.11.3+dfsg-5",
+      "version": "0.11.3+dfsg-5"
+    },
+    {
+      "binary": "python3-pycryptodome",
+      "source": "pycryptodome",
+      "source_version": "3.11.0+dfsg1-4",
+      "version": "3.11.0+dfsg1-4"
+    },
+    {
+      "binary": "python3-pygments",
+      "source": "pygments",
+      "source_version": "2.14.0+dfsg-1",
+      "version": "2.14.0+dfsg-1"
+    },
+    {
+      "binary": "python3-pyparsing",
+      "source": "pyparsing",
+      "source_version": "3.0.9-1",
+      "version": "3.0.9-1"
+    },
+    {
+      "binary": "python3-pyqt6",
+      "source": "pyqt6",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "python3-pyqt6.qtqml",
+      "source": "pyqt6",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "python3-pyqt6.qtquick",
+      "source": "pyqt6",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "python3-pyqt6.qtsvg",
+      "source": "pyqt6",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "python3-pyqt6.qtwebchannel",
+      "source": "pyqt6",
+      "source_version": "6.4.2-1",
+      "version": "6.4.2-1"
+    },
+    {
+      "binary": "python3-pyqt6.qtwebengine",
+      "source": "pyqt6-webengine",
+      "source_version": "6.4.0-1",
+      "version": "6.4.0-1"
+    },
+    {
+      "binary": "python3-pyqt6.sip",
+      "source": "pyqt6-sip",
+      "source_version": "13.4.1-1",
+      "version": "13.4.1-1"
+    },
+    {
+      "binary": "python3-regex",
+      "source": "python-regex",
+      "source_version": "0.1.20221031-1",
+      "version": "0.1.20221031-1+b1"
+    },
+    {
+      "binary": "python3-repoze.lru",
+      "source": "python-repoze.lru",
+      "source_version": "0.7-3",
+      "version": "0.7-3"
+    },
+    {
+      "binary": "python3-routes",
+      "source": "routes",
+      "source_version": "2.5.1-3",
+      "version": "2.5.1-3"
+    },
+    {
+      "binary": "python3-sgmllib3k",
+      "source": "sgmllib3k",
+      "source_version": "1.0.0-4",
+      "version": "1.0.0-4"
+    },
+    {
+      "binary": "python3-six",
+      "source": "six",
+      "source_version": "1.16.0-4",
+      "version": "1.16.0-4"
+    },
+    {
+      "binary": "python3-soupsieve",
+      "source": "soupsieve",
+      "source_version": "2.3.2-1",
+      "version": "2.3.2-1"
+    },
+    {
+      "binary": "python3-speechd",
+      "source": "speech-dispatcher",
+      "source_version": "0.11.4-2",
+      "version": "0.11.4-2"
+    },
+    {
+      "binary": "python3-texttable",
+      "source": "texttable",
+      "source_version": "1.6.7-1",
+      "version": "1.6.7-1"
+    },
+    {
+      "binary": "python3-webencodings",
+      "source": "python-webencodings",
+      "source_version": "0.5.1-5",
+      "version": "0.5.1-5"
+    },
+    {
+      "binary": "python3-xdg",
+      "source": "pyxdg",
+      "source_version": "0.28-2",
+      "version": "0.28-2"
+    },
+    {
+      "binary": "python3-zeroconf",
+      "source": "python-zeroconf",
+      "source_version": "0.47.3-1",
+      "version": "0.47.3-1"
+    },
+    {
+      "binary": "python3.11",
+      "source": "python3.11",
+      "source_version": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "binary": "python3.11-minimal",
+      "source": "python3.11",
+      "source_version": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "binary": "readline-common",
+      "source": "readline",
+      "source_version": "8.2-1.3",
+      "version": "8.2-1.3"
+    },
+    {
+      "binary": "sed",
+      "source": "sed",
+      "source_version": "4.9-1+deb12u1",
+      "version": "4.9-1+deb12u1"
+    },
+    {
+      "binary": "shared-mime-info",
+      "source": "shared-mime-info",
+      "source_version": "2.2-1",
+      "version": "2.2-1"
+    },
+    {
+      "binary": "sse3-support",
+      "source": "isa-support",
+      "source_version": "15.1",
+      "version": "15.1"
+    },
+    {
+      "binary": "sysvinit-utils",
+      "source": "sysvinit",
+      "source_version": "3.06-4",
+      "version": "3.06-4"
+    },
+    {
+      "binary": "tar",
+      "source": "tar",
+      "source_version": "1.34+dfsg-1.2+deb12u1",
+      "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+      "binary": "tzdata",
+      "source": "tzdata",
+      "source_version": "2026b-0+deb12u1",
+      "version": "2026b-0+deb12u1"
+    },
+    {
+      "binary": "usr-is-merged",
+      "source": "usrmerge",
+      "source_version": "37~deb12u1",
+      "version": "37~deb12u1"
+    },
+    {
+      "binary": "util-linux",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "util-linux-extra",
+      "source": "util-linux",
+      "source_version": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "binary": "x11-common",
+      "source": "xorg",
+      "source_version": "1:7.7+23",
+      "version": "1:7.7+23"
+    },
+    {
+      "binary": "xdg-utils",
+      "source": "xdg-utils",
+      "source_version": "1.1.3-4.1",
+      "version": "1.1.3-4.1"
+    },
+    {
+      "binary": "xkb-data",
+      "source": "xkeyboard-config",
+      "source_version": "2.35.1-1",
+      "version": "2.35.1-1"
+    },
+    {
+      "binary": "zlib1g:amd64",
+      "source": "zlib",
+      "source_version": "1:1.2.13.dfsg-1",
+      "version": "1:1.2.13.dfsg-1"
+    }
+  ],
+  "frontend_packages": [
+    {
+      "commit": "15b3b78187b3808104f98f765e9632e0b09281a7",
+      "license": "GPL-2.0-only",
+      "name": "alpine-baselayout",
+      "origin": "alpine-baselayout",
+      "version": "3.7.2-r0"
+    },
+    {
+      "commit": "15b3b78187b3808104f98f765e9632e0b09281a7",
+      "license": "GPL-2.0-only",
+      "name": "alpine-baselayout-data",
+      "origin": "alpine-baselayout",
+      "version": "3.7.2-r0"
+    },
+    {
+      "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+      "license": "MIT",
+      "name": "alpine-keys",
+      "origin": "alpine-keys",
+      "version": "2.6-r0"
+    },
+    {
+      "commit": "80547603fef905175bab0134ca7bbee7150d1417",
+      "license": "MIT",
+      "name": "alpine-release",
+      "origin": "alpine-base",
+      "version": "3.23.4-r0"
+    },
+    {
+      "commit": "d56317c7cb714f6117d429f8e9fc8338ffb1e127",
+      "license": "BSD-2-Clause AND custom",
+      "name": "aom-libs",
+      "origin": "aom",
+      "version": "3.13.1-r1"
+    },
+    {
+      "commit": "3812c9da974bef8b28f995490ca8233f1472ccc4",
+      "license": "GPL-2.0-only",
+      "name": "apk-tools",
+      "origin": "apk-tools",
+      "version": "3.0.6-r0"
+    },
+    {
+      "commit": "e1a74d1bc0c4e0308990de2e9ec9d82529fcac8f",
+      "license": "MIT",
+      "name": "brotli-libs",
+      "origin": "brotli",
+      "version": "1.2.0-r0"
+    },
+    {
+      "commit": "1e823a60eb85606954b3a5af5f8e5bbd1ea680cf",
+      "license": "GPL-2.0-only",
+      "name": "busybox",
+      "origin": "busybox",
+      "version": "1.37.0-r30"
+    },
+    {
+      "commit": "1e823a60eb85606954b3a5af5f8e5bbd1ea680cf",
+      "license": "GPL-2.0-only",
+      "name": "busybox-binsh",
+      "origin": "busybox",
+      "version": "1.37.0-r30"
+    },
+    {
+      "commit": "121b2aa90d4cdc8c976c36291af9ad83d16c20a9",
+      "license": "MIT",
+      "name": "c-ares",
+      "origin": "c-ares",
+      "version": "1.34.6-r0"
+    },
+    {
+      "commit": "45fc64457600f914b3c60bc4c02ed99c1b55cadb",
+      "license": "MPL-2.0 AND MIT",
+      "name": "ca-certificates",
+      "origin": "ca-certificates",
+      "version": "20260413-r0"
+    },
+    {
+      "commit": "45fc64457600f914b3c60bc4c02ed99c1b55cadb",
+      "license": "MPL-2.0 AND MIT",
+      "name": "ca-certificates-bundle",
+      "origin": "ca-certificates",
+      "version": "20260413-r0"
+    },
+    {
+      "commit": "975ba2d125291cfbe7b6eafbafaa0ca8e33b133c",
+      "license": "curl",
+      "name": "curl",
+      "origin": "curl",
+      "version": "8.19.0-r0"
+    },
+    {
+      "commit": "a4cef7ffeb3d7da066e5e50737a9320d1af7d583",
+      "license": "MIT",
+      "name": "fontconfig",
+      "origin": "fontconfig",
+      "version": "2.17.1-r0"
+    },
+    {
+      "commit": "021d4507b09a735dfe85e4b4b2b60e90bb5de30a",
+      "license": "FTL OR GPL-2.0-or-later",
+      "name": "freetype",
+      "origin": "freetype",
+      "version": "2.14.1-r0"
+    },
+    {
+      "commit": "6db81e6559d66572861f28962c24459c4a583da1",
+      "license": "LGPL-2.1-or-later",
+      "name": "geoip",
+      "origin": "geoip",
+      "version": "1.6.12-r6"
+    },
+    {
+      "commit": "c82bd9e35f215c0e39ee43d1aa8c55c230bfbeec",
+      "license": "GPL-3.0-or-later AND LGPL-2.1-or-later AND MIT",
+      "name": "gettext-envsubst",
+      "origin": "gettext",
+      "version": "0.24.1-r1"
+    },
+    {
+      "commit": "3812c9da974bef8b28f995490ca8233f1472ccc4",
+      "license": "GPL-2.0-only",
+      "name": "libapk",
+      "origin": "apk-tools",
+      "version": "3.0.6-r0"
+    },
+    {
+      "commit": "23cba16117c09dd58b76272a2a83108ce68a357c",
+      "license": "BSD-2-Clause",
+      "name": "libavif",
+      "origin": "libavif",
+      "version": "1.3.0-r0"
+    },
+    {
+      "commit": "02365e78d654a7beb23fd35d7d69f4a649009ede",
+      "license": "BSD-3-Clause",
+      "name": "libbsd",
+      "origin": "libbsd",
+      "version": "0.12.2-r0"
+    },
+    {
+      "commit": "33283848034c9885d984c8e8697c645c57324938",
+      "license": "bzip2-1.0.6",
+      "name": "libbz2",
+      "origin": "bzip2",
+      "version": "1.0.8-r6"
+    },
+    {
+      "commit": "c630cf83bed943e4e671f1ea54f907d299a958e7",
+      "license": "Apache-2.0",
+      "name": "libcrypto3",
+      "origin": "openssl",
+      "version": "3.5.6-r0"
+    },
+    {
+      "commit": "975ba2d125291cfbe7b6eafbafaa0ca8e33b133c",
+      "license": "curl",
+      "name": "libcurl",
+      "origin": "curl",
+      "version": "8.19.0-r0"
+    },
+    {
+      "commit": "0567d6a87dfd9cd8b674749b073cae7cbeef550e",
+      "license": "BSD-2-Clause",
+      "name": "libdav1d",
+      "origin": "dav1d",
+      "version": "1.5.2-r0"
+    },
+    {
+      "commit": "211d61660b4b7daefe3bb0fff0e99264234c63fe",
+      "license": "BSD-3-Clause",
+      "name": "libedit",
+      "origin": "libedit",
+      "version": "20251016.3.1-r0"
+    },
+    {
+      "commit": "97a106c89c281978af56aab7a2521c3853967ad0",
+      "license": "MIT",
+      "name": "libexpat",
+      "origin": "expat",
+      "version": "2.7.5-r0"
+    },
+    {
+      "commit": "7fa6e7fd3465c5ff89cc33a56d20bf4d59105aaf",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "name": "libgcc",
+      "origin": "gcc",
+      "version": "15.2.0-r2"
+    },
+    {
+      "commit": "bf4ebac970366eda6cc26aa61c8dddae0d6916ee",
+      "license": "GD",
+      "name": "libgd",
+      "origin": "gd",
+      "version": "2.3.3-r10"
+    },
+    {
+      "commit": "d4941e833167c30aa1172e6d8420d084698254ab",
+      "license": "X11",
+      "name": "libice",
+      "origin": "libice",
+      "version": "1.1.2-r0"
+    },
+    {
+      "commit": "8240e09aa2fdd8f9979b2016be082273965aff0c",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "name": "libidn2",
+      "origin": "libidn2",
+      "version": "2.3.8-r0"
+    },
+    {
+      "commit": "c82bd9e35f215c0e39ee43d1aa8c55c230bfbeec",
+      "license": "LGPL-2.1-or-later",
+      "name": "libintl",
+      "origin": "gettext",
+      "version": "0.24.1-r1"
+    },
+    {
+      "commit": "2398baae02b58ff3a036914305607a6c573fba68",
+      "license": "BSD-3-Clause AND IJG AND Zlib",
+      "name": "libjpeg-turbo",
+      "origin": "libjpeg-turbo",
+      "version": "3.1.2-r0"
+    },
+    {
+      "commit": "73e716067b9edc32c4cc7818cb7d206e57fdde15",
+      "license": "BSD-3-Clause AND BSD-2-Clause AND ISC AND Beerware AND Public Domain",
+      "name": "libmd",
+      "origin": "libmd",
+      "version": "1.1.0-r0"
+    },
+    {
+      "commit": "f7479f62dcb52ace52d99650c80de275010ec3ac",
+      "license": "X11",
+      "name": "libncursesw",
+      "origin": "ncurses",
+      "version": "6.5_p20251123-r0"
+    },
+    {
+      "commit": "23b84d36214713e01f775ba3cfdd3fa683dc189c",
+      "license": "Libpng",
+      "name": "libpng",
+      "origin": "libpng",
+      "version": "1.6.58-r1"
+    },
+    {
+      "commit": "6bd45b53fb316dc01bda59f5feaf1e127eb64f22",
+      "license": "MIT",
+      "name": "libpsl",
+      "origin": "libpsl",
+      "version": "0.21.5-r3"
+    },
+    {
+      "commit": "af8b48fabd19b69b00f5efe192f461896a38cf74",
+      "license": "BSD-3-Clause",
+      "name": "libsharpyuv",
+      "origin": "libwebp",
+      "version": "1.6.0-r0"
+    },
+    {
+      "commit": "4eaa957537767ad0344894ad0e609068b26bf85d",
+      "license": "MIT",
+      "name": "libsm",
+      "origin": "libsm",
+      "version": "1.2.6-r0"
+    },
+    {
+      "commit": "c630cf83bed943e4e671f1ea54f907d299a958e7",
+      "license": "Apache-2.0",
+      "name": "libssl3",
+      "origin": "openssl",
+      "version": "3.5.6-r0"
+    },
+    {
+      "commit": "7fa6e7fd3465c5ff89cc33a56d20bf4d59105aaf",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "name": "libstdc++",
+      "origin": "gcc",
+      "version": "15.2.0-r2"
+    },
+    {
+      "commit": "cd5407e1341869af38d836fe83f9dbc98799f43a",
+      "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+      "name": "libunistring",
+      "origin": "libunistring",
+      "version": "1.4.1-r0"
+    },
+    {
+      "commit": "72faf2158c94887ddc5acb476cd0fd33f185253a",
+      "license": "BSD-3-Clause",
+      "name": "libuuid",
+      "origin": "util-linux",
+      "version": "2.41.4-r0"
+    },
+    {
+      "commit": "af8b48fabd19b69b00f5efe192f461896a38cf74",
+      "license": "BSD-3-Clause",
+      "name": "libwebp",
+      "origin": "libwebp",
+      "version": "1.6.0-r0"
+    },
+    {
+      "commit": "052db120ba31c42adbabf71c79f7192b769afc87",
+      "license": "X11",
+      "name": "libx11",
+      "origin": "libx11",
+      "version": "1.8.12-r1"
+    },
+    {
+      "commit": "6bd45b53fb316dc01bda59f5feaf1e127eb64f22",
+      "license": "MIT",
+      "name": "libxau",
+      "origin": "libxau",
+      "version": "1.0.12-r0"
+    },
+    {
+      "commit": "31f4b3d77ed540ea6a73d15be18002af5552010c",
+      "license": "MIT",
+      "name": "libxcb",
+      "origin": "libxcb",
+      "version": "1.17.0-r1"
+    },
+    {
+      "commit": "614e9166706cec427fc3d907b8d981390a42e088",
+      "license": "MIT",
+      "name": "libxdmcp",
+      "origin": "libxdmcp",
+      "version": "1.1.5-r1"
+    },
+    {
+      "commit": "614e9166706cec427fc3d907b8d981390a42e088",
+      "license": "MIT",
+      "name": "libxext",
+      "origin": "libxext",
+      "version": "1.3.6-r2"
+    },
+    {
+      "commit": "56c3dff2709503e52f64876440272098c07e8adb",
+      "license": "MIT",
+      "name": "libxml2",
+      "origin": "libxml2",
+      "version": "2.13.9-r0"
+    },
+    {
+      "commit": "d6f442e3c00ca4c16b383d7fad5fa5cb78704a78",
+      "license": "X11",
+      "name": "libxpm",
+      "origin": "libxpm",
+      "version": "3.5.19-r0"
+    },
+    {
+      "commit": "730f2f5bdc97be98b2beee33f55134c622e6189c",
+      "license": "X11",
+      "name": "libxslt",
+      "origin": "libxslt",
+      "version": "1.1.43-r3"
+    },
+    {
+      "commit": "60222ebeadec75e483e49194130c6963d0fcbf75",
+      "license": "MIT",
+      "name": "libxt",
+      "origin": "libxt",
+      "version": "1.3.1-r0"
+    },
+    {
+      "commit": "c0f43e91e43d9f3bc044680db6e90771107ec0d4",
+      "license": "BSD-3-Clause",
+      "name": "libyuv",
+      "origin": "libyuv",
+      "version": "0.0.1887.20251502-r1"
+    },
+    {
+      "commit": "8aef0c37b0ad23dc4137f0e4755b97a59dc698b8",
+      "license": "MIT",
+      "name": "musl",
+      "origin": "musl",
+      "version": "1.2.5-r23"
+    },
+    {
+      "commit": "8aef0c37b0ad23dc4137f0e4755b97a59dc698b8",
+      "license": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+      "name": "musl-utils",
+      "origin": "musl",
+      "version": "1.2.5-r23"
+    },
+    {
+      "commit": "f7479f62dcb52ace52d99650c80de275010ec3ac",
+      "license": "X11",
+      "name": "ncurses-terminfo-base",
+      "origin": "ncurses",
+      "version": "6.5_p20251123-r0"
+    },
+    {
+      "commit": "40d265063c14143f5ef8a35c216b9e6392d120a7",
+      "license": "MIT",
+      "name": "nghttp2-libs",
+      "origin": "nghttp2",
+      "version": "1.69.0-r0"
+    },
+    {
+      "commit": null,
+      "license": "2-clause BSD-like license",
+      "name": "nginx",
+      "origin": "nginx",
+      "version": "1.31.1-r1"
+    },
+    {
+      "commit": null,
+      "license": "2-clause BSD-like license",
+      "name": "nginx-module-acme",
+      "origin": "nginx-module-acme",
+      "version": "1.31.1.0.4.1-r1"
+    },
+    {
+      "commit": null,
+      "license": "2-clause BSD-like license",
+      "name": "nginx-module-geoip",
+      "origin": "nginx-module-geoip",
+      "version": "1.31.1-r1"
+    },
+    {
+      "commit": null,
+      "license": "2-clause BSD-like license",
+      "name": "nginx-module-image-filter",
+      "origin": "nginx-module-image-filter",
+      "version": "1.31.1-r1"
+    },
+    {
+      "commit": null,
+      "license": "2-clause BSD-like license",
+      "name": "nginx-module-njs",
+      "origin": "nginx-module-njs",
+      "version": "1.31.1.0.9.9-r1"
+    },
+    {
+      "commit": null,
+      "license": "2-clause BSD-like license",
+      "name": "nginx-module-xslt",
+      "origin": "nginx-module-xslt",
+      "version": "1.31.1-r1"
+    },
+    {
+      "commit": "91bb31c9d95cf6addc2fb2454bc484f7d3a27ec7",
+      "license": "BSD-3-Clause",
+      "name": "pcre2",
+      "origin": "pcre2",
+      "version": "10.47-r0"
+    },
+    {
+      "commit": "3912b4fa83437852312ad3c37a00229ff59fab1c",
+      "license": "GPL-2.0-only",
+      "name": "scanelf",
+      "origin": "pax-utils",
+      "version": "1.3.8-r2"
+    },
+    {
+      "commit": "1e823a60eb85606954b3a5af5f8e5bbd1ea680cf",
+      "license": "GPL-2.0-only",
+      "name": "ssl_client",
+      "origin": "busybox",
+      "version": "1.37.0-r30"
+    },
+    {
+      "commit": "259914876552dabe6576835e874adc99129b58ae",
+      "license": "libtiff",
+      "name": "tiff",
+      "origin": "tiff",
+      "version": "4.7.1-r0"
+    },
+    {
+      "commit": "34152ede16276edfc511056b542a768679e485a9",
+      "license": "Public-Domain",
+      "name": "tzdata",
+      "origin": "tzdata",
+      "version": "2026b-r0"
+    },
+    {
+      "commit": "98143392db0a1030bbb505e5e5a9c06b6c2883e5",
+      "license": "GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later",
+      "name": "xz-libs",
+      "origin": "xz",
+      "version": "5.8.3-r0"
+    },
+    {
+      "commit": "f8c94d2e1d318ab29eb4ac5f00225341c877ed65",
+      "license": "Zlib",
+      "name": "zlib",
+      "origin": "zlib",
+      "version": "1.3.2-r0"
+    },
+    {
+      "commit": "3c6e2ee2b16f403d53eab39c4426eb61f003c322",
+      "license": "BSD-3-Clause OR GPL-2.0-or-later",
+      "name": "zstd-libs",
+      "origin": "zstd",
+      "version": "1.5.7-r2"
+    }
+  ],
+  "node_version": "v22.23.2",
+  "prior_source_assets": {
+    "binary-source-SHA256SUMS.txt": {
+      "bytes": 240,
+      "sha256": "3f89778efe94998ec70bec8cdb9fbbd13ed04bfd6b20e42c239f636577f32b8d"
+    },
+    "jpg-pdf-word-v1.0.0-advanced-corresponding-source.tar": {
+      "bytes": 1802352640,
+      "sha256": "5b035cc71bc5044ee9397849134818f1d5997a047116bd9a79468ce9840e62af"
+    },
+    "jpg-pdf-word-v1.0.0-frontend-corresponding-source.tar": {
+      "bytes": 275916800,
+      "sha256": "ab8120c0058f10567898eddfdf49ee2eea4cb99915073a87c9137d61839f3fde"
+    }
+  },
+  "runtime_sha256": {
+    "advanced": {
+      "/mail/mail-parse.mjs": "48fa2c22d12d38177bad5ee5b21aab5850338d6f29b0c3226383d06d5f03007f",
+      "/mail/package-lock.json": "6413bbfa1a86146747e56899a869dbb13856d49642ae377a1d77209285aeef75",
+      "/mail/package.json": "eef2a5f8560a9a8151b9dc562afc1b669c5a869ef9223f40940859785c9d4830",
+      "/start.py": "641200add13e0e1605b001fd3ed4f1d1d380218e000b722278b0e28e3f6604c7",
+      "/usr/local/LICENSE": "c738ae413cf561f174e34f6961f8ca458aae2369a73640dda6234c629b98bcc4",
+      "/worker.py": "8fa317e0ce5d172ece15b98766ff7997eaa0d59590a139f1ef93e0339cf3c148"
+    },
+    "frontend": {
+      "/etc/nginx/conf.d/default.conf": "ae690e30c0234c37ffd9d437e4903276556f8e33723662771d3b047201c7bb29",
+      "/usr/share/nginx/html/advanced-ui.js": "bc91145ac57d016d466f839135f830effc9fe7930ea1ebaef40a77dc959887c6",
+      "/usr/share/nginx/html/app.js": "f0ea9cb5e8e1751007f995c4bd966bae162a901eb9987b939cac903690618a22",
+      "/usr/share/nginx/html/certificate-engine.js": "723ee5f36138d0505f171183205f88e44283178dc6aeb151735dd57040698143",
+      "/usr/share/nginx/html/certificate-worker.js": "e326c9b97fdd49d35a589b79e2979402e77030f8414ced526021626c84bad979",
+      "/usr/share/nginx/html/document-check-worker.js": "eb2fc2f1851d5c2cf46d18f262d2afa78a7c6043d5aae5d898a829bbe94dd3d8",
+      "/usr/share/nginx/html/engine-advanced.js": "3457f889fe25bd927551f4a2b9c4067a9c06e643620d4fd545456ec4db0a8697",
+      "/usr/share/nginx/html/engine-extra.js": "23c5ccd00f3fd923102578e169aeba041d8731db78fe95a9e0da24615164068d",
+      "/usr/share/nginx/html/engine-formats.js": "1c72fc281c7a255f7d6a77fc20545c23da4e5d4ccfa3e38191a7ed57e1140510",
+      "/usr/share/nginx/html/engine-imaging.js": "475de69d403f0f1d2d21a6e43597c859e6b6f4f6f8a6293b1595f08f8fb1aa59",
+      "/usr/share/nginx/html/engine-layers.js": "dd606c4cd3a284905e481e7d8d70eedba9c72730bc14d11da19c6b5d2fc0dfce",
+      "/usr/share/nginx/html/engine-layout.js": "2a20946ec49ebecd4a7cd8ab856bb1404037c465d8c8894e17f8a6056f823d09",
+      "/usr/share/nginx/html/engine-ocr.js": "81adc8af1565ce5828bf874a1947a7039b32e6beb89c4074a94253eaa539c400",
+      "/usr/share/nginx/html/engine-office.js": "56280c9f2829a33d0f3dbb4d3bd95b65b5c151bf76be4c3b172a8911b927cebd",
+      "/usr/share/nginx/html/engine-pdfa.js": "7365af908f384a0c88f29cd5dc74d6441c9892562c2b6d943caab6ec854ff3a3",
+      "/usr/share/nginx/html/engine-privacy.js": "cd70034ed5832a298252b0cf4e8a343883ca6dba8c23d59c33de91859738f2b0",
+      "/usr/share/nginx/html/engine-security.js": "0c79ea7c0c48caaf8567129979e9652639c567cd065dfde2e1a44ca60ab9ba60",
+      "/usr/share/nginx/html/engine-tables.js": "cbb8fe434d7df9023ef536ae16cff7ec9a3208fc4bb015954f5889e085d6e785",
+      "/usr/share/nginx/html/engine-v20.mjs": "c7120785a1cf2595f0c940d902c4e0f9484652d53fb94cc2fe995e8052a8f4c7",
+      "/usr/share/nginx/html/engine-word.js": "aabefe2dd417bae8e566dbfccbe38e9eae4552862c6809c6a8e34520c09367c9",
+      "/usr/share/nginx/html/engine-workflow.js": "a7a567cc57afa76d1843183d2ceded0cd8f5c8972b109cf1db69038a5aae15e9",
+      "/usr/share/nginx/html/engine.js": "3595a862efb794b348478531600c08f6682063b298090878f260258d2c4890f2",
+      "/usr/share/nginx/html/layer-ui.js": "92278519798943edecb4062759a77f2067e181380d10d56ae85cc5d79fa7ccd3",
+      "/usr/share/nginx/html/legacy-shell.mjs": "e9cfb39adb09db3165652af78976319ae858d1ca1f824a81f3722cdca9c1aec4",
+      "/usr/share/nginx/html/locale-data.mjs": "02d763b0b82fa8d01f84585a24eff84c07818b0b4ac6ca4703dcf5e6a81ec6c1",
+      "/usr/share/nginx/html/locale-runtime.mjs": "09ce7cb70b7cde9a3539d1626899ff23ed04f212dcafb1dfba3e452cccb789b7",
+      "/usr/share/nginx/html/multi-edit-ui.js": "f02c58d31b12002c9463df8cd1d897d3f51aba1da1b4cbaa744fd33cc50f5933",
+      "/usr/share/nginx/html/native-pdf-core.mjs": "38d8de4a30873db64f828e0e474db68b847a064a1fe865e96e27dcb8ce6cdb35",
+      "/usr/share/nginx/html/native-pdf-worker.mjs": "f9f8beed216aeebb1ca68e7ba08158cbfd87a2cac49c7882e67335316b638384",
+      "/usr/share/nginx/html/notices/README.txt": "2ea70053272ba207d930ab5f86237f1bcf81605c1cdbb53c1de0bc6dbf2436fd",
+      "/usr/share/nginx/html/notices/certificate-engine/inventory.json": "903e7cec98dad7a069f66b3266b34373fbbe21ab657ccf5ac7cc2dd5b460da75",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__@libpdf__core/LICENSE.md": "780f927ddc7dd12f9f2906d0edd26f0474f71d7602d5704c13f1e482b7702821",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__@noble__ciphers/LICENSE": "f36671a5487c9c5050efacb58011c37c24c55a889803cb036cf9d9a6347c1e2d",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__@noble__hashes/LICENSE": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__@scure__base/LICENSE": "3239e134eb6e6d64538ca76498c7fcb08a395249dd9d4af9927bf6d0169ee429",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__asn1js/LICENSE": "ebe5d98519d0dfcbcb80e20b22a56e7321e8557cd14355760434bbd4c1f4f683",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__bytestreamjs/LICENSE": "f0fd6a4bf9bf46cfcea2005f800305fbb72cd0152b3c269cf496388258ee08f9",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__lru-cache/LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__pako/LICENSE": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__pkijs/LICENSE": "d27a2aa238102924ea75da808f79253484347d824b9b7b077837e4232f9493f5",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__pkijs__node_modules__@noble__hashes/LICENSE": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__pvtsutils/LICENSE": "c620c1d08a47c93ce242914a4269b86e41df5a97845325725a5f83d5d6f9d7fd",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__pvutils/LICENSE": "15c88630f1e778db64a446cb31b67362cc9eb7a048fdf5ac7ab51905b74464cd",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__tslib/CopyrightNotice.txt": "da16ddb65f8ca390998fb99223d0112498b56b45784d00afd77ff8ce1ac4de8b",
+      "/usr/share/nginx/html/notices/certificate-engine/node_modules__tslib/LICENSE.txt": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751",
+      "/usr/share/nginx/html/notices/embedpdf/LICENSE": "f5031b66adba8ef5ef57666deff980a7f2ccff5c8a8c22a8117e854d2b8dfcd3",
+      "/usr/share/nginx/html/notices/embedpdf/LICENSE.pdfium": "b033ffb8fc19c23ca81f7e98019ab658cc6f4cf14587c7c6a2a67fb0f6ac0f5a",
+      "/usr/share/nginx/html/notices/fflate/LICENSE": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243",
+      "/usr/share/nginx/html/notices/fflate/package.json": "1f39729fc15f568a3aef326e03b3a2b766ad3b6d43705a11bcb66b2979649c89",
+      "/usr/share/nginx/html/notices/mail/@kenjiuno__decompressrtf/LICENSE": "a1f150386b196a4d9135fbd634c84d2fd1c03eebdb91c0d339d4361a8ab0b25c",
+      "/usr/share/nginx/html/notices/mail/@kenjiuno__msgreader/LICENSE": "db7d2d3a14a26b3bb222e05536e24ec67f812cfde455cda65aa73b7587e6f44a",
+      "/usr/share/nginx/html/notices/mail/iconv-lite/LICENSE": "ac779f7314c74f232ef847ea86e714abe25cf6eeb5cc97b69451b74e2af6492d",
+      "/usr/share/nginx/html/notices/mail/inventory.json": "398cb486d201f682c515e28256f8494c8cd3bacad3e2792339f30a4e9759585b",
+      "/usr/share/nginx/html/notices/mail/postal-mime/LICENSE.txt": "831ad54932cb62a1fe0827ae7218a213875f1ddbd629c6432860928ba1c5234d",
+      "/usr/share/nginx/html/notices/mail/safer-buffer/LICENSE": "4bc935e71be198c67ddf3c2b5fddb195f6edc182bfc155a96a6db61b44b494b9",
+      "/usr/share/nginx/html/notices/ocr/chi_sim.README.md": "4a1d299c5f5713bb5e80159782b63835289ca4ca8adbfaa9164f28945d732dc5",
+      "/usr/share/nginx/html/notices/ocr/chi_sim.package.json": "cc520ba9b3ced7b1fb69d7d4c0cea43b3dc9eb5e0814662e9be028c8a5cc36c6",
+      "/usr/share/nginx/html/notices/ocr/chi_tra.README.md": "997ddbbd2a490f620d6a97c879b25415d83ad3fe138a4b12280684b12075ebad",
+      "/usr/share/nginx/html/notices/ocr/chi_tra.package.json": "d4a5fe6e98ec807f9ae362a314e016f99b181dcbdc846f3c3fa97036b99384b9",
+      "/usr/share/nginx/html/notices/ocr/eng.README.md": "adcb325473fe124291951a0a3d29fcb54b341828881570e45c42dc2a3a61a45d",
+      "/usr/share/nginx/html/notices/ocr/eng.package.json": "b603509212196b5d09e10519bf252c1e344b79704d065e0d62886846f8554c80",
+      "/usr/share/nginx/html/notices/ocr/models.json": "325c53870dec5cd7593da8b7a9d2105d11fe14adec90ab4711f850d991c5f5af",
+      "/usr/share/nginx/html/notices/ocr/tesseract-core.LICENSE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+      "/usr/share/nginx/html/notices/ocr/tesseract.LICENSE.md": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "/usr/share/nginx/html/notices/ocr/tesseract.min.js.LICENSE.txt": "cdf963ced7d25a0f98901a547647b4d6e2dbe0197fd78c87a059a87b0e542fe2",
+      "/usr/share/nginx/html/notices/ocr/worker.min.js.LICENSE.txt": "45f54171aeaa1d10c0c1a66f374b7bba1f02472b1487fbe892eec04f840002ac",
+      "/usr/share/nginx/html/notices/pdf-lib/LICENSE.md": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb",
+      "/usr/share/nginx/html/notices/pdf-lib/package.json": "951726fe11b7376919050c18d2cd9237d6e211d7ee0b01104990cb95105fe182",
+      "/usr/share/nginx/html/notices/pdfjs-dist/LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "/usr/share/nginx/html/notices/pdfjs-dist/package.json": "d6118f647e840de4f40637b1bc205941ddd95f1cafff684ef3f9b712be3f9e9d",
+      "/usr/share/nginx/html/notices/qpdf-wasm/LICENSE": "0372dd504a8adaae7681f3227a1ae780d9991697ef6955c87dbb0c5830740ed2",
+      "/usr/share/nginx/html/notices/qpdf-wasm/THIRD_PARTY_LICENSES": "8edabf0d6d8d2b8fc20a1b13364a4f8e90f85907e5fa2d4c15ab97d875ba84af",
+      "/usr/share/nginx/html/notices/qpdf-wasm/package.json": "da1196980b244f6cc8d6e376c3e275d5dee1d0455b6228a7234ecab59e011578",
+      "/usr/share/nginx/html/owner-restrictions.mjs": "58aaf34a6cb3eca78edd7d487916a4b9d65e08848bf084c5fcc29e63aae8f599",
+      "/usr/share/nginx/html/privacy-worker.js": "326a38a5432219d625dfe272a30a2aaabc9d37b18f06a3f8d8feca0291f2562a",
+      "/usr/share/nginx/html/qpdf-worker.js": "88733ad20f898fce3d8ad97e8c32f9c29a71fc3a0b92bca6f4aefd2dfb343686",
+      "/usr/share/nginx/html/redact-ui.js": "5f63161555b7a882e84868535f375bcbaa4c676afdb4a5f93c462443a09ecf57",
+      "/usr/share/nginx/html/sanitize-core.mjs": "774aa32df960502465c2a7ebdc961db90e8e0274dad12323da5329ab56be3968",
+      "/usr/share/nginx/html/shell-i18n.mjs": "f8360a4e504a75b4f822465149912dfcb3eb283961acda6a035bdf7c94dae7a9",
+      "/usr/share/nginx/html/shell-preview.mjs": "e7886a4823a7c16b0786191dd1f440de9f08b23f1fa2a5921c7b659231f4d39a",
+      "/usr/share/nginx/html/shell-shortcuts.mjs": "29da39d75fb19b4b69ad4575843602b9a37137eb909706e3755ff854b2f9f483",
+      "/usr/share/nginx/html/signature-ui.js": "4680a088fa5b43897b61bdd0723fd14a51ef70a7096eef91cbdc0251c4215d0b",
+      "/usr/share/nginx/html/style-4fcd6892454f.css": "4fcd6892454fd1f9b5e20fe36cca50f6cbc9817f0d6cba3b93fb520f36f758e1",
+      "/usr/share/nginx/html/style.css": "4fcd6892454fd1f9b5e20fe36cca50f6cbc9817f0d6cba3b93fb520f36f758e1",
+      "/usr/share/nginx/html/vendor/certificate-core.mjs": "b084af9513288a1dcc2c5191ec27741c393780a4112458f499640f2e68a980ab",
+      "/usr/share/nginx/html/vendor/cmaps/78-EUC-H.bcmap": "d92a261336dc18b8c03a46eb4d462382d33f4338fa195d303256b2031434c874",
+      "/usr/share/nginx/html/vendor/cmaps/78-EUC-V.bcmap": "61670bebc4e4827b67230c054fd0d820d6e30c3584d02e386804e62bbedc032a",
+      "/usr/share/nginx/html/vendor/cmaps/78-H.bcmap": "ece6415b853d61e1b2560165151407d35cf16e6556932b85a13ea75276b77402",
+      "/usr/share/nginx/html/vendor/cmaps/78-RKSJ-H.bcmap": "696b1f973c97623496703809eaaa5f9b40696c77540057413f4b826a08edfa7b",
+      "/usr/share/nginx/html/vendor/cmaps/78-RKSJ-V.bcmap": "53cb6d560ab377da48cf65d6dcacb0bdb31f13fab7066c580de38c12a73a7ff9",
+      "/usr/share/nginx/html/vendor/cmaps/78-V.bcmap": "289000f02fd34872b6975503217f33abae6bee676e7d28f640473a67c8db1712",
+      "/usr/share/nginx/html/vendor/cmaps/78ms-RKSJ-H.bcmap": "a2442595218f5f8bd8e1b42188e368587d876cfe0cc4cd87196f077c878f72e2",
+      "/usr/share/nginx/html/vendor/cmaps/78ms-RKSJ-V.bcmap": "f8ddceba96bfd9d3740bd1789ee30d1f47c78371520a8084f71f7df58f19be0b",
+      "/usr/share/nginx/html/vendor/cmaps/83pv-RKSJ-H.bcmap": "44040051ec818fe09b9703472bea72efd2759d5eeb5ff0d77c718d6bb5e6d1df",
+      "/usr/share/nginx/html/vendor/cmaps/90ms-RKSJ-H.bcmap": "c13e043e85ff715b75bb03801e8fd0fb8f3a75e4a48496faa6baaf92b5b48ba1",
+      "/usr/share/nginx/html/vendor/cmaps/90ms-RKSJ-V.bcmap": "499bb916ce1adbe4289b6e5811f4dc20eb238cdc2ffad20cf26ae56716885bab",
+      "/usr/share/nginx/html/vendor/cmaps/90msp-RKSJ-H.bcmap": "7b8b3b8bbf821702e9a4df9f3596ce292380c8c1b0925dedadbb4e4b2d80498b",
+      "/usr/share/nginx/html/vendor/cmaps/90msp-RKSJ-V.bcmap": "6296c2b5c07dca8128e96d5296d621a3268803d4fa0e5812a21e52fe2802aacb",
+      "/usr/share/nginx/html/vendor/cmaps/90pv-RKSJ-H.bcmap": "fb5103f03d3a34547e18d316e52b6d9b26e485c662999222f84d2ba54c2e4fa8",
+      "/usr/share/nginx/html/vendor/cmaps/90pv-RKSJ-V.bcmap": "7bcb5ad2ba55b9662ce379e16c2d9cc2b82d621a579807353741172e4af615c2",
+      "/usr/share/nginx/html/vendor/cmaps/Add-H.bcmap": "a2ffab28b990998181bcca9b0e914bb2207820f100ae31d5c469444892e5ad8e",
+      "/usr/share/nginx/html/vendor/cmaps/Add-RKSJ-H.bcmap": "b29f4b52e2465d0485856d5e69f1ba69927deb2848d8fd328c8035583b35bb7e",
+      "/usr/share/nginx/html/vendor/cmaps/Add-RKSJ-V.bcmap": "2aa2232c283a3f5d0997c2834a36cead0b79ce2657944cfeed08140c293460ff",
+      "/usr/share/nginx/html/vendor/cmaps/Add-V.bcmap": "25125d3b1be64e86b2df5b3344170b45a42bcaa0b46e43a34314ef73c166e542",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-0.bcmap": "8c65be9d51a9f269a547dc12460707aaf4031ab67ebe8a2900f4b4cc6b3e450e",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-1.bcmap": "73152bc1a59cc594b414ac6068be48e5512b96ae85920c40e32a99269fdb0c04",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-2.bcmap": "a1b8d353bdef9584c820464e8f1c9e2013d64ebf433cba0aa831dddf515818c2",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-3.bcmap": "2ffc0c75c79fafde506163d3c08c390d183251009f3fbf6ae50d1167d14b9570",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-4.bcmap": "98a1f470c878c6b9691a4d7aef776af8ac9b55f5587c9fafa00547f3bf655716",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-5.bcmap": "ddd6e29955eb8cb545f2ebd09c628c3bbda5023256eda1b728f743c75fb77829",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-6.bcmap": "317bb2db71e0e5b7b0c47b75de1da915c2e22f65f0c0861507f9ca7ba238f8a2",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-CNS1-UCS2.bcmap": "e665837f2197c6bd08cd8955ad4d6932cee2398e2e328b25b00e6bfb3bd72af9",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-0.bcmap": "8b81cce8a11d510e505704953cfa4e4ab080c1a0cab991145a3512ee433946b9",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-1.bcmap": "0426983081788ec7202703e71f1efa4b860f75b936994236010b39d89251a81e",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-2.bcmap": "e67b37a83b160ab3831306a71a605893b24454ee81ac9b6123bf2d3984d268d5",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-3.bcmap": "aa299afc3e12a28726147305f191be28c7498078c8b182ece7886ac79cd99078",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-4.bcmap": "8fbd7d74c2ddb1350c1cecce54a73fde3f5453093d4bed445283ec0033d2097f",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-5.bcmap": "c22cb2fcff24112fa31dab2111bdc51957006576d31aad5a25e67793ac01428c",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-GB1-UCS2.bcmap": "20507620260c0c935c35afc1e70e5888aa7125d5ec7ffc03cef1959feb2c1641",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-0.bcmap": "464f08905236f5703b1f5cf8358767c8b18e6bcc808840d081f1de2c7ab38134",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-1.bcmap": "4c823848722187d1ffe75ae3f5f9126ccd2d7895a05fad14c919fb119e037008",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-2.bcmap": "7810fb808e367e70429e90a9478fe6a3fdc3e214f25c7582ce9c2da6a242315c",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-3.bcmap": "84deb1828711ad3d390c9899c38abce1bf619d65ff7bf1a326ec95acc45f08f8",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-4.bcmap": "3f8a4f974919c2b8bae5d10175ffa2673be140481e00840542c85d48ef184067",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-5.bcmap": "1d3ce4ff28d977f8cf37a912ae4ec811f4175c3167b1ec0b2567feec3e79e1db",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-6.bcmap": "5609797b9401b30be72ef9645da62a87829f058c3be4b5c623383119f584b1d9",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Japan1-UCS2.bcmap": "66c5d0dc4964f4093e77b194023f3a0f689324028ec8330e1e1d0570bcba7c2f",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Korea1-0.bcmap": "dfb8c3874f0e5a8c3acf597d2c12d2b63e90bc5e4f0fce990ec4c56077d80b32",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Korea1-1.bcmap": "62f277b7b1c441c007797ae707d5c37258d029ce4661a2b911e2e1ee35e6adc1",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Korea1-2.bcmap": "1d77068af462f96d7ad28ad7e7d43eef6423c685b479d7dc25ff5df38db0380d",
+      "/usr/share/nginx/html/vendor/cmaps/Adobe-Korea1-UCS2.bcmap": "857b723088be97255053562bfa41bd1075a7f7910d3bab59a0645c8bbc7060ff",
+      "/usr/share/nginx/html/vendor/cmaps/B5-H.bcmap": "718ad0ffbef4c34f8f3f31292c462e519cd567a5511fc8b346c60010d64f4ef9",
+      "/usr/share/nginx/html/vendor/cmaps/B5-V.bcmap": "b5c37383517477620ced927b6b4ffd4f4cc6230d8051b5b46a21d6768e07f7d8",
+      "/usr/share/nginx/html/vendor/cmaps/B5pc-H.bcmap": "bab6028aead1d6149400e904ab10cfd319082d826473ed4c582c8eeed920f17e",
+      "/usr/share/nginx/html/vendor/cmaps/B5pc-V.bcmap": "41543142b9767f3b76133899fc8453282b01ad3c653acaeea42d78c5a7d08c63",
+      "/usr/share/nginx/html/vendor/cmaps/CNS-EUC-H.bcmap": "e8f89cd61e6486b948205da46499d659ed0aed949b7095fd3c8e95ffe2b0e7a9",
+      "/usr/share/nginx/html/vendor/cmaps/CNS-EUC-V.bcmap": "cae422bec2ac6dbe86bf921cec942bacd2d0b733ffcca5f91b3ba14e917025a0",
+      "/usr/share/nginx/html/vendor/cmaps/CNS1-H.bcmap": "e8487971ab20cd16f3de3e8ac56ec994b72b658ad113f2818239dfd5108f501a",
+      "/usr/share/nginx/html/vendor/cmaps/CNS1-V.bcmap": "42df8076aaa7574505e7304af83a3323ec032c4177d64b1309db8c043d594a8a",
+      "/usr/share/nginx/html/vendor/cmaps/CNS2-H.bcmap": "bc6024d274d440f0625c69e25f37036ef6cb6689432ceaa160d3432a2a716ca7",
+      "/usr/share/nginx/html/vendor/cmaps/CNS2-V.bcmap": "2e4f70a8afd23a121030fc2e5b5f3816e903b11e7ba8b8c09654b31c80399c38",
+      "/usr/share/nginx/html/vendor/cmaps/ETHK-B5-H.bcmap": "d2f10fa519336bc4efcc7b6deb9604b75429946b40d82e311cb3a97a1994c89a",
+      "/usr/share/nginx/html/vendor/cmaps/ETHK-B5-V.bcmap": "1fea3fd0d9f0f679f80505800851ef2e4131d81127e18c006938ffa2f4c8b247",
+      "/usr/share/nginx/html/vendor/cmaps/ETen-B5-H.bcmap": "87ee6b3f5bfda5fe26fa35431264c7d73070d10dbbf398a75185d63ae322c18d",
+      "/usr/share/nginx/html/vendor/cmaps/ETen-B5-V.bcmap": "47dc0d2c21e3bde317947aec1675ceabc1d5460a60bf9c24334b8c407a17172c",
+      "/usr/share/nginx/html/vendor/cmaps/ETenms-B5-H.bcmap": "d5f5a73da4173b7da9a3a20e16f26f9cd5d12deb1553409919e0cec6fd37fdee",
+      "/usr/share/nginx/html/vendor/cmaps/ETenms-B5-V.bcmap": "18252fca90f472f479af1bddd60d6ab51c8e1b55dcf6845951426504934543e0",
+      "/usr/share/nginx/html/vendor/cmaps/EUC-H.bcmap": "f9939cd57fccdc65c5d9f4c205fd497ebdbd283643308da5663801a8c1d9c595",
+      "/usr/share/nginx/html/vendor/cmaps/EUC-V.bcmap": "1283a50a706507c4436da83ede9ad7a4440be25378f2e96f6c81a430081426a3",
+      "/usr/share/nginx/html/vendor/cmaps/Ext-H.bcmap": "4000ed4e61a1c668ef453bbd0603cfa383defa793abd46a57ed870d7f527350b",
+      "/usr/share/nginx/html/vendor/cmaps/Ext-RKSJ-H.bcmap": "e0d2f0df337660e73813238dd4a725f11f0621b90f3273857db253d0e7694caa",
+      "/usr/share/nginx/html/vendor/cmaps/Ext-RKSJ-V.bcmap": "f617a22b6d67febb187990952006c91a9f5a4db21155d268c656252d0c21985d",
+      "/usr/share/nginx/html/vendor/cmaps/Ext-V.bcmap": "c2087fb845a9e3acea0c2922cd40e6af67e11957bec74dcd597f1285edd490ce",
+      "/usr/share/nginx/html/vendor/cmaps/GB-EUC-H.bcmap": "928bad06fd84a48f5ba7150d7716609119fb660f2aaa73eccad81ddab9b9d203",
+      "/usr/share/nginx/html/vendor/cmaps/GB-EUC-V.bcmap": "a9ad88ac2479da529b16dc48abc5952332e27bc355335f91df5729a587533324",
+      "/usr/share/nginx/html/vendor/cmaps/GB-H.bcmap": "1018c777a8910b5bb46d7d54a4aee9d51ca5cff8addb2b41c969d9101cb3fd1c",
+      "/usr/share/nginx/html/vendor/cmaps/GB-V.bcmap": "0b96789143c0bbf9f1641ae7165b3456dccd14dabffcbb0bd654d5bf6f94f863",
+      "/usr/share/nginx/html/vendor/cmaps/GBK-EUC-H.bcmap": "2103fed28650ede096a2281104a1a8a4304dae0db414342c636867522307123b",
+      "/usr/share/nginx/html/vendor/cmaps/GBK-EUC-V.bcmap": "a7fd35dd14d9dbdb955f34e6c0630618b6620dfd09d4283b2f65a65ce77fcaea",
+      "/usr/share/nginx/html/vendor/cmaps/GBK2K-H.bcmap": "3d919ae72af16c5cc6846ec87a4326a9f125e493c59d3628429d35c2c95fe8c4",
+      "/usr/share/nginx/html/vendor/cmaps/GBK2K-V.bcmap": "b927fdfd595c07ce9158bf2ec13f4641b2e83b01c70989dadfabd6ed7c6ac2dc",
+      "/usr/share/nginx/html/vendor/cmaps/GBKp-EUC-H.bcmap": "d15ebd8e81fb4fe8a244f1b1e877922e03500ac69eddf5001093e502430451d2",
+      "/usr/share/nginx/html/vendor/cmaps/GBKp-EUC-V.bcmap": "fdc736d46e642625dccc8ad8c59f2c69fc7db7a13f2e799c6c6b779e707bb97a",
+      "/usr/share/nginx/html/vendor/cmaps/GBT-EUC-H.bcmap": "dc5f44e48a39f3367ae28665027d8ab1d8cedb5a9dcc5068a900acd6709f60f9",
+      "/usr/share/nginx/html/vendor/cmaps/GBT-EUC-V.bcmap": "a1ad24e63653b8aa388c18fa5e498f007564e43dde699a9f91ccb4645c999be8",
+      "/usr/share/nginx/html/vendor/cmaps/GBT-H.bcmap": "8afda745a505763f3ff54c8126eeb48ef376ea9ed07d9f42ff9a22c5c547ec57",
+      "/usr/share/nginx/html/vendor/cmaps/GBT-V.bcmap": "cdc2ec5c3c7c7033290c9a8894878202f08674eb9b1ae7d36218430326768771",
+      "/usr/share/nginx/html/vendor/cmaps/GBTpc-EUC-H.bcmap": "7b23e2f7bfdb6c918f567b7324bf858f398bd8cd5f268d74ece19a3c91bf4f32",
+      "/usr/share/nginx/html/vendor/cmaps/GBTpc-EUC-V.bcmap": "d7a1b13ead9ab511cf2cd01de6ce8b02aa8e8767e84895337d7a3b67f039f93b",
+      "/usr/share/nginx/html/vendor/cmaps/GBpc-EUC-H.bcmap": "3c4a4eb82f05abe51f6650985c630e180438bfdd491318f5d20d2ec29236e1c3",
+      "/usr/share/nginx/html/vendor/cmaps/GBpc-EUC-V.bcmap": "215bdfa2842705624b4cf4cd29b8e3c720f1e192365e0305c11030a424c84d7c",
+      "/usr/share/nginx/html/vendor/cmaps/H.bcmap": "a0233e21047ec00b852125b243cbcf30abee511155b6d8159c24f944384bc9ee",
+      "/usr/share/nginx/html/vendor/cmaps/HKdla-B5-H.bcmap": "5242bce18fb13ab4cc59b146a03eba36e4ce42667eeff09e10981a9d2aa4996b",
+      "/usr/share/nginx/html/vendor/cmaps/HKdla-B5-V.bcmap": "2e0537f786c0791d41a925f72bad2d4e7268aa6cbf15a1400a722672cec38e2c",
+      "/usr/share/nginx/html/vendor/cmaps/HKdlb-B5-H.bcmap": "fdc8159984bf5dbe475c0d5dfcb621ecee4dea07c38c668bd77f4c679e23b9b3",
+      "/usr/share/nginx/html/vendor/cmaps/HKdlb-B5-V.bcmap": "b249eb9dcb915ab45057c5d4d7aa55ef88d0efbb092af6bae0b2d4705d139abf",
+      "/usr/share/nginx/html/vendor/cmaps/HKgccs-B5-H.bcmap": "ab64c7fc5e9b2e97750cc4f269b0da14fd8649e49151b7598c8df86599bac591",
+      "/usr/share/nginx/html/vendor/cmaps/HKgccs-B5-V.bcmap": "02ebdf7cdffb5395fb21091cd58a013a18ae5388922822f9dc6292ef16b98956",
+      "/usr/share/nginx/html/vendor/cmaps/HKm314-B5-H.bcmap": "bfd8bbde6b36a9da4c1c902c74121a30d9807a7079a00eeea218be6adc223cef",
+      "/usr/share/nginx/html/vendor/cmaps/HKm314-B5-V.bcmap": "2a64a815cfb6fdd480674a868762e3d161fda17543b20c9209978559f0667164",
+      "/usr/share/nginx/html/vendor/cmaps/HKm471-B5-H.bcmap": "49d7c037758826b5b6c0fa329c35bbf25d3943197754e72ecd30c6fb04d745e6",
+      "/usr/share/nginx/html/vendor/cmaps/HKm471-B5-V.bcmap": "be24c109e78aa4fe3c1f27d30aab3ed0741e783fa1b6b6c2719741072b54b132",
+      "/usr/share/nginx/html/vendor/cmaps/HKscs-B5-H.bcmap": "08599378f41d96b40537adef6e6edcc4a787bc63f5accf47c026df4905a13914",
+      "/usr/share/nginx/html/vendor/cmaps/HKscs-B5-V.bcmap": "d073542b7dad1c4cbf01c1af5f0cd13218d1281a491956e310c55702fc8705c4",
+      "/usr/share/nginx/html/vendor/cmaps/Hankaku.bcmap": "b454701f7aecd7856769016dfd04ca64280a060f2c67a2466d50b4395d24974e",
+      "/usr/share/nginx/html/vendor/cmaps/Hiragana.bcmap": "2ed669394756dd9458651cd9995ab29ab691ecb7686659003306cdf22767a414",
+      "/usr/share/nginx/html/vendor/cmaps/KSC-EUC-H.bcmap": "6784e16dbc5861c036c23d3e55f0d4ba0975a3e464da0ee8e49bcfff0be070c4",
+      "/usr/share/nginx/html/vendor/cmaps/KSC-EUC-V.bcmap": "fdb36bad85e9924823d49db374067988e024cf80fc894711f2c9178951cbbe95",
+      "/usr/share/nginx/html/vendor/cmaps/KSC-H.bcmap": "c1f6d61f1d3304fd539a65ae72624fa567ecc3853bf52e283958a7a2515b3eee",
+      "/usr/share/nginx/html/vendor/cmaps/KSC-Johab-H.bcmap": "939993d213f68db763bf156217c217ae23af082b91a0eacecf3d11eb4ff8ef8c",
+      "/usr/share/nginx/html/vendor/cmaps/KSC-Johab-V.bcmap": "5d61967aac0e666def721e8b8d0fed8f95a879a14f2e76ce516c3d11c621e519",
+      "/usr/share/nginx/html/vendor/cmaps/KSC-V.bcmap": "d7da5afd9f1fe74816d79c9325f0139a4efb6438664ebfdf9a7aa92f3034360f",
+      "/usr/share/nginx/html/vendor/cmaps/KSCms-UHC-H.bcmap": "5b70d8f6a4fa9e2283dc649f0ff95d906d56efbee50a20e8d2faec3a8fed078e",
+      "/usr/share/nginx/html/vendor/cmaps/KSCms-UHC-HW-H.bcmap": "a5e6ba22aceb02fdedee11bfb9ed138463d89e85b87810b9f075b469d936f8ec",
+      "/usr/share/nginx/html/vendor/cmaps/KSCms-UHC-HW-V.bcmap": "890332a6a26880d463a12f2a6ff048bf9cf7e45077cfb1ca8815b89baa7bf411",
+      "/usr/share/nginx/html/vendor/cmaps/KSCms-UHC-V.bcmap": "1631b531c9a40c8cbe24c2317dba107362e49fa6e18af620414d627c111d570c",
+      "/usr/share/nginx/html/vendor/cmaps/KSCpc-EUC-H.bcmap": "709480682c55cedbb0124b9960d78e28febeee0df2e34607d61aac6601647ec7",
+      "/usr/share/nginx/html/vendor/cmaps/KSCpc-EUC-V.bcmap": "031707887d6fc2378a36cdb6775334fd7a236c3f95048d8436abf43fe26fc49d",
+      "/usr/share/nginx/html/vendor/cmaps/Katakana.bcmap": "3b6ca6642fbf8822da00d5e58a8aa275216d5c32dbf2bd73e934197fc9fc5c53",
+      "/usr/share/nginx/html/vendor/cmaps/LICENSE": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2",
+      "/usr/share/nginx/html/vendor/cmaps/NWP-H.bcmap": "286c6c9e335da330928a01edc3c97a3a623f1f7f3c42762b0a7dc2f651b1a78f",
+      "/usr/share/nginx/html/vendor/cmaps/NWP-V.bcmap": "3a75fb7b59adfb172710758c425d8ac6c93fd5360a64dd4afd5dd04e60ab4b4d",
+      "/usr/share/nginx/html/vendor/cmaps/RKSJ-H.bcmap": "a70de61a22a898f693f02cc011c3e3cff2e10aaa7cddb4661e456a21ae859f78",
+      "/usr/share/nginx/html/vendor/cmaps/RKSJ-V.bcmap": "68c1a64506471a524ea5cfc3b3a9f8f70031989a6bd95427b1351f33ccf50b06",
+      "/usr/share/nginx/html/vendor/cmaps/Roman.bcmap": "1c6b3ef9d9e5cb1aa329142ce9414b90f9b6d7f9182a2a9e927378dab8f0d43f",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UCS2-H.bcmap": "779428116752f34e2490a1941d24e4634c71e3c22d053b811d2090ae2fb3c704",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UCS2-V.bcmap": "1e5cc184b850ea44abc2df8ae5674279df668e8edf5e2a1a2ea2bd77adbd280f",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UTF16-H.bcmap": "32ff139b3c7b91d6ad25f994701f3ce7b242906022c418fd73e6493fc228bfe5",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UTF16-V.bcmap": "278eb1e68d1a236c60ef59472cf0176ee0d45f364285e76ca12419a08d46fb9a",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UTF32-H.bcmap": "bf26eb67fe19ee5ba915799e80ca72408400aa8342fdf6a244a4f44de8f97336",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UTF32-V.bcmap": "f7da3caf83ceb1cb37936fa10700d9ba6e9c3f72c5bc9724e3ac79bff0c0179e",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UTF8-H.bcmap": "2f2a742bcd1a84a148a4a518b9eed51a8f9c6ca5ed3bc5e2e41fff97de5dc2d8",
+      "/usr/share/nginx/html/vendor/cmaps/UniCNS-UTF8-V.bcmap": "b7c3f10780a8c62dd1c8ff6c30dc1e4e23b6cdc87c3a96fcd514cc98ffd3af9d",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UCS2-H.bcmap": "9201569b402e81ad8860650bd86350c4fa28e5dd5971f05fcacaf40f51de18ed",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UCS2-V.bcmap": "f10282335e4d64203bc2a653a3a47d745ec76c8ae04549f4d50180c1899be216",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UTF16-H.bcmap": "386fd39581245c034da016a92d23f3df1117d169f996100050b264fc09a84e35",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UTF16-V.bcmap": "0473cfbba612b92dd9918f0ff8aee9112897c48e0ffdc0eb82da3144ed8ea84a",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UTF32-H.bcmap": "f48a145dc4e3ed1dca1dde7111716a72306a2a4191ab05c6bae3a5c3a961cd2f",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UTF32-V.bcmap": "106acc49b7118bdef944e32107b4f348238f3929a0a15d3b7aab7b9101535993",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UTF8-H.bcmap": "f217b439c80ee5fa1bc2cf6d1defcc319f8d84483d166a00ee199e05a68588df",
+      "/usr/share/nginx/html/vendor/cmaps/UniGB-UTF8-V.bcmap": "a64df947632878eacc532fa193c735c92a383b7d66e6f8374ac193af7c64fc63",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UCS2-H.bcmap": "ad2352f40870880fbf7f8ee5abadff743fbd025fbf9830b8ada472d1c5e4da0b",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UCS2-HW-H.bcmap": "16e87edca954177c0881c874859d6783220925d821b5cdfb8755b61ebd93f9ce",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UCS2-HW-V.bcmap": "1973457e2c0192819947e56068625b34fb9a72ecc8a476ce6d7eaae5f73e2e5c",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UCS2-V.bcmap": "42a133d8e2ce9dd6d2288018e01592d2bf2435b326d39b94ea0b6e6a44ac33d3",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UTF16-H.bcmap": "f6a89c5688978548c83fcee990e205bc63c74274d5c69b49032a3bd4c49a05ee",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UTF16-V.bcmap": "c67126fc7c73850855186bb0d6482ac0a365057e0b58778c4ab9f234683fef53",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UTF32-H.bcmap": "96195950ce0fe24443d8eb426fa6b88534ec421d7bef9046f0b2362809cfba73",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UTF32-V.bcmap": "ed4dafda402bdd19c4d5d8bf2ab41473c0f86f384552b4c7b963d6627daedeb1",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UTF8-H.bcmap": "798fb0bf06ab0788d1f6a91c2db7de581612eef03c628f10e8f7ecd8f70ab448",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS-UTF8-V.bcmap": "1021611424f913b2df0bfdbe94bd327c04e224ec89d8e821c6501ea3d21f4265",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS2004-UTF16-H.bcmap": "710a32d7cb43fd6bd9dbf30da5971f8c941590f74441e208d852c2be0e74cc97",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS2004-UTF16-V.bcmap": "3b149aff5c5707b57fb3215d1775852c8b1f413ec0f679ea628f25cf87fe098d",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS2004-UTF32-H.bcmap": "8d2658e18741af7937d586a57c89729a6fec0d86121197c1f8518aa58b29cdfb",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS2004-UTF32-V.bcmap": "6dd475782f2897648a683c48b2fa015a15b8f06856760bddc8a17a63f418bacb",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS2004-UTF8-H.bcmap": "691c614ce432b3e62486efb54e5c84c6da5afe9b51b21253bde4758feb484183",
+      "/usr/share/nginx/html/vendor/cmaps/UniJIS2004-UTF8-V.bcmap": "40a8c7ea2d46711c5f78fc9a878a7db68b1543ba5cd60ecf14f519a2deb829b7",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISPro-UCS2-HW-V.bcmap": "6826f94d789d7bf1960668c1c5819c34c9585c1b23152fbc19ee81c7df08524b",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISPro-UCS2-V.bcmap": "493de9fd1a08f7946065d8ab58f0c3c9fe489f5a0f109f2d05a3169b4bd5789f",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISPro-UTF8-V.bcmap": "6181d382cf736c5e09492e8be9f26f31fa25b7462253f23ab16646af432cad81",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISX0213-UTF32-H.bcmap": "692044e1fb33445668632bc9fe7386805c624864be1ddeb29d65bb0c99fc630c",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISX0213-UTF32-V.bcmap": "dd54e16ca7bffb3a886242549b2bf7d78a277087f7c60d2636f118c21a5b0646",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISX02132004-UTF32-H.bcmap": "f80ea5a989be30ccda5a8804baef6d3b4b044d2b339bf8b31c671b2466171cf6",
+      "/usr/share/nginx/html/vendor/cmaps/UniJISX02132004-UTF32-V.bcmap": "94c22bd99e771c5fbe0dd8dc39850570d4db0075074aca13e272813edd7cc57f",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UCS2-H.bcmap": "a1081396ab4adb6f4a5b6c15f896963c244c1c9bcb65ce5616d06096a1b9811c",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UCS2-V.bcmap": "6cab547431958fbdc1d401d06ebd4dd61a73f5509a10f974df32bcbca11a2e43",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UTF16-H.bcmap": "42d35b396286499dfae1737a07adb3a64500df37b426580bfb1d3ea872938519",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UTF16-V.bcmap": "5bdb7390c80dcc136cb47d41dc7460082560969c17322ee739fe3020fb642410",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UTF32-H.bcmap": "3a01ec51ed1b828101351e337ffb8250abe11880032e5210f881170fed2588de",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UTF32-V.bcmap": "dfda895eceaed081af030dbbb962b49629eea817fc3c02bae15db93d0c68acd7",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UTF8-H.bcmap": "3fac9c65145f72d7d42157a3b9c5ed6904632184e6a0888f2b828699afd2002f",
+      "/usr/share/nginx/html/vendor/cmaps/UniKS-UTF8-V.bcmap": "9ecc6cf30dd354b9778ddba163b6cc7302b087ce9f39d1ba73472d2b75ed13ca",
+      "/usr/share/nginx/html/vendor/cmaps/V.bcmap": "b9ad1c0c09ff14bca52f9a28a9767eb857ad0e8946e64ba14c7387a7eb69866a",
+      "/usr/share/nginx/html/vendor/cmaps/WP-Symbol.bcmap": "543923bead225732aba30976690ee89095a19628277b5863efecc2c728d5d7bf",
+      "/usr/share/nginx/html/vendor/embedpdf-2.15.1/LICENSE": "f5031b66adba8ef5ef57666deff980a7f2ccff5c8a8c22a8117e854d2b8dfcd3",
+      "/usr/share/nginx/html/vendor/embedpdf-2.15.1/LICENSE.pdfium": "b033ffb8fc19c23ca81f7e98019ab658cc6f4cf14587c7c6a2a67fb0f6ac0f5a",
+      "/usr/share/nginx/html/vendor/embedpdf-2.15.1/index.browser.js": "2b8b6db33451f2599385697fe5bf634abdfbb093fec497febd7fb60b5aeea8ca",
+      "/usr/share/nginx/html/vendor/embedpdf-2.15.1/pdfium.wasm": "5e4cd023c3dad4a895b3571ca573d3fc51bac6de48360d95283134385b954eaa",
+      "/usr/share/nginx/html/vendor/fflate.mjs": "8cc1f687e0159e977addb6b85e274dbd11e622cf151f4fcb7b85d49622ea43e7",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-lstm.js": "48a3ee8e00924cb8c7f0cc0d099b1318fea120af56b3ee8fb3a70dd2311806c2",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-lstm.wasm": "220e2e87551edccb85519796a170469f8ab2a8055216789e3b8b1ada18b7bc2b",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-lstm.wasm.js": "775a35df6f2ae100e02609443e6bd5cafcd07983dd6175454ca4a432a7730687",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-simd-lstm.js": "be3504705d7111d1d1f3f7f9dff326c26d334031ede36e31c4d3cf883027e982",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-simd-lstm.wasm": "187d76742dfc0d8929f0b49a619f145bb6370730776c7bd0d3e20c6b2098808d",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-simd-lstm.wasm.js": "9d7c43fb206dc9f48475228b46bf35f888fa9e6259da2e67d5a75c77049f2dc7",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-simd.js": "85762abcc52bc6f4762b1429e2986c8ea963db76632770970c0485fb6d6aa820",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-simd.wasm": "ca11ee92a02023e4f5083eefd0966fb83b297416da54e997b9f6ce445f719c9b",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core-simd.wasm.js": "3b0678c47a8dea6abb931b214171c08b742a5b9a9fcbbb1a028a08d5de6e9d4c",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core.js": "8d7d9776c8552951f8d3bb903dafb22d4e2e065564d7e1b3d523383670a94ecd",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core.wasm": "740f7e466a2f026e1f1e54a2e0d9957e386d8166110d1290224abd3d08986106",
+      "/usr/share/nginx/html/vendor/ocr/core/tesseract-core.wasm.js": "e66872f6a76f5ad414d73d21512245df0de3060ad4871a97c47efceaab27b955",
+      "/usr/share/nginx/html/vendor/ocr/lang/chi_sim.traineddata.gz": "b8a23f10c7de500891eb458a8adc9cc58ab7f242f08b7d149f5e9aea4ad5db7c",
+      "/usr/share/nginx/html/vendor/ocr/lang/chi_tra.traineddata.gz": "11fe2610dab05d8a880d02f193ce70203f4c4bbe061b987d5529a2c038a22743",
+      "/usr/share/nginx/html/vendor/ocr/lang/eng.traineddata.gz": "45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91",
+      "/usr/share/nginx/html/vendor/ocr/tesseract.esm.min.js": "da6267cfe5036ae718a59eece3b5744a4655b0b8faa9f16259362b783d74c9bb",
+      "/usr/share/nginx/html/vendor/ocr/worker.min.js": "38645599043239c0eb6db08a6504a92dcdc292200535f3e9339cd77c4443b842",
+      "/usr/share/nginx/html/vendor/pdf-lib.esm.min.js": "72c052d97b4d5d9fa6cdbdcb7ad709f03d4ddb1122390cb3afeba4d88651d969",
+      "/usr/share/nginx/html/vendor/pdf.mjs": "e668546e4f396e7769e141b7b0d09aed91c84e1752c7642a2fe87f335dfab84f",
+      "/usr/share/nginx/html/vendor/pdf.worker.mjs": "a6a52b63b21b901a70c28d662c72716df14ffbfc4b54436747df333add0649cb",
+      "/usr/share/nginx/html/vendor/qpdf/index.js": "2288c36a0a76fbf46879c3198bee7fb677142b0ce5eaf5a232e4f87460d2bb70",
+      "/usr/share/nginx/html/vendor/qpdf/qpdf.js": "69f0940038c22ba4086738da5ff45211169c6f7d29532daff22bb3c6c9dfd2e1",
+      "/usr/share/nginx/html/vendor/qpdf/qpdf.wasm": "843495f51c8249f49863649a5e2e719e76709aa05f871e56d080e032fac45508",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitDingbats.pfb": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitFixed.pfb": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitFixedBold.pfb": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitFixedBoldItalic.pfb": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitFixedItalic.pfb": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitSerif.pfb": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitSerifBold.pfb": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitSerifBoldItalic.pfb": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitSerifItalic.pfb": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9",
+      "/usr/share/nginx/html/vendor/standard_fonts/FoxitSymbol.pfb": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539",
+      "/usr/share/nginx/html/vendor/standard_fonts/LICENSE_FOXIT": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7",
+      "/usr/share/nginx/html/vendor/standard_fonts/LICENSE_LIBERATION": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+      "/usr/share/nginx/html/vendor/standard_fonts/LiberationSans-Bold.ttf": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc",
+      "/usr/share/nginx/html/vendor/standard_fonts/LiberationSans-BoldItalic.ttf": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d",
+      "/usr/share/nginx/html/vendor/standard_fonts/LiberationSans-Italic.ttf": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512",
+      "/usr/share/nginx/html/vendor/standard_fonts/LiberationSans-Regular.ttf": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f",
+      "/usr/share/nginx/html/vendor/wasm/LICENSE_JBIG2": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1",
+      "/usr/share/nginx/html/vendor/wasm/LICENSE_OPENJPEG": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6",
+      "/usr/share/nginx/html/vendor/wasm/LICENSE_PDFJS_JBIG2": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5",
+      "/usr/share/nginx/html/vendor/wasm/LICENSE_PDFJS_OPENJPEG": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425",
+      "/usr/share/nginx/html/vendor/wasm/LICENSE_PDFJS_QCMS": "eb5104ca33552be007857a28351bc408f379ddd4bfacab1226b09c6d1e9fd7c4",
+      "/usr/share/nginx/html/vendor/wasm/LICENSE_QCMS": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc",
+      "/usr/share/nginx/html/vendor/wasm/jbig2.wasm": "df85117444f0f0150c5c9d0dd8eeab102d705217f838a9f6d46788b6d9b3d681",
+      "/usr/share/nginx/html/vendor/wasm/openjpeg.wasm": "67b8e2b162da472e98cb48d3d32e3e38fff481b9b32ff4818e78bb248af88ab2",
+      "/usr/share/nginx/html/vendor/wasm/openjpeg_nowasm_fallback.js": "07c3c3361827308741bc31c561b59e705ebb4d1e8efb84e4d24884e230dbb894",
+      "/usr/share/nginx/html/vendor/wasm/qcms_bg.wasm": "6017eca5939cde1836e88e6d8cd27ae039246f206515ea4487bdfd0e3fb16e26",
+      "/usr/share/nginx/html/workbench-757153d88a32.css": "757153d88a328e4932e73670a950d63281f5190b784edf5c1a41c48252c0b991",
+      "/usr/share/nginx/html/workbench-core.mjs": "78f4ee97ce954626ea3a4f5971a41c3c8883369684025d9dc0fc44f5c3041528",
+      "/usr/share/nginx/html/workbench-ui-f60e505f81a6.mjs": "f60e505f81a6ee0e721cf709660abfc64985d407893c0fb651591790b54295f3",
+      "/usr/share/nginx/html/workbench-ui.mjs": "f60e505f81a6ee0e721cf709660abfc64985d407893c0fb651591790b54295f3",
+      "/usr/share/nginx/html/workbench.css": "757153d88a328e4932e73670a950d63281f5190b784edf5c1a41c48252c0b991"
+    }
+  },
+  "source_commit": "4f59ce093aca2827e30f46b798b1a594c801b0d7",
+  "source_digest": "c119e8be4756bcee3128e04b09c753447b4d12832d5e14ff4f4f70090e40c1d2",
+  "version": "v1.0.1"
+}
