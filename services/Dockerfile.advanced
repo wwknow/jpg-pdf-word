@@ -1,0 +1,15 @@
+FROM node@sha256:83f487e0a63425e5b4d146fb5e5be574bcbe1b7b843d3ebafdd95eaf7767a7e5
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    calibre poppler-utils librsvg2-bin libgxps-utils libheif-examples \
+    python3 python3-olefile python3-bs4 python3-lxml python3-bleach \
+    fonts-dejavu-core fonts-noto-cjk \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY mail-runtime/package*.json /mail/
+RUN cd /mail && npm ci --omit=dev --ignore-scripts && npm cache clean --force
+COPY mail-runtime/mail-parse.mjs /mail/mail-parse.mjs
+COPY advanced-gateway.py /worker.py
+COPY advanced-start.py /start.py
+USER 65534:101
+ENTRYPOINT ["python3","/start.py"]

@@ -1,0 +1,1084 @@
+{
+  "language": "nl",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Over ons",
+    "Action": "Actie",
+    "All": "Alles",
+    "All PDF tools": "Alle PDF-tools",
+    "All tools": "Alle tools",
+    "Allow": "Toestaan",
+    "Annotations": "Annotaties",
+    "Background color": "Achtergrondkleur",
+    "Choose files": "Bestanden kiezen",
+    "Choose files or drop them here": "Kies bestanden of sleep ze hierheen",
+    "Clear files": "Bestanden wissen",
+    "Compression mode": "Compressiemodus",
+    "Contact": "Contact",
+    "Convert": "Converteren",
+    "Dark": "Donker",
+    "Disallow": "Niet toestaan",
+    "Document language": "Documenttaal",
+    "Edit & inspect": "Bewerken en inspecteren",
+    "Editing": "Bewerking",
+    "Find a tool": "Zoek een tool",
+    "Flatten forms": "Formulieren afvlakken",
+    "Footer": "Voettekst",
+    "Form filling": "Formulieren invullen",
+    "Full": "Volledig",
+    "Header": "Koptekst",
+    "Image quality": "Beeldkwaliteit",
+    "Include CC and BCC": "CC en BCC opnemen",
+    "Include attachment list": "Bijlagenlijst opnemen",
+    "Licensing": "Licenties",
+    "Light": "Licht",
+    "No matching tools.": "Geen overeenkomende tools.",
+    "Notice": "Kennisgeving",
+    "Organize PDF": "PDF ordenen",
+    "Output format": "Uitvoerindeling",
+    "Privacy": "Privacy",
+    "System": "Systeem",
+    "Terms": "Voorwaarden",
+    "Text color": "Tekstkleur",
+    "Theme": "Thema",
+    "Watermark text": "Watermerktekst",
+    "ASCII prefix": "ASCII-voorvoegsel",
+    "Add page numbers": "Paginanummers toevoegen",
+    "Approximate editable layout": "Benaderende bewerkbare indeling",
+    "Authorized use": "Geautoriseerd gebruik",
+    "Black/white threshold (0–255)": "Zwart-witdrempel (0–255)",
+    "Brightness (-100 to 100)": "Helderheid (-100 tot 100)",
+    "Browse every available tool.": "Bekijk alle beschikbare tools.",
+    "Browser components": "Browsercomponenten",
+    "Certificate password (not uploaded)": "Certificaatwachtwoord (wordt niet geüpload)",
+    "Combine, split and organize pages.": "Voeg pagina’s samen, splits en orden ze.",
+    "Contact WWKNOW": "Contact opnemen met WWKNOW",
+    "Contrast (-100 to 100)": "Contrast (-100 tot 100)",
+    "Convert PDF, images and office documents.": "Converteer PDF, afbeeldingen en kantoordocumenten.",
+    "Counterclockwise angle (-360 to 360)": "Hoek linksom (-360 tot 360)",
+    "Crop 5% margins": "Marges 5% bijsnijden",
+    "Distinct owner password": "Afzonderlijk eigenaarswachtwoord",
+    "Document owner password": "Wachtwoord van documenteigenaar",
+    "Everyday PDF work, made simpler.": "Dagelijks PDF-werk, eenvoudiger gemaakt.",
+    "Export inspection report": "Inspectierapport exporteren",
+    "Find a PDF tool…": "Zoek een PDF-tool…",
+    "Find a tool…": "Zoek een tool…",
+    "Free online PDF tools": "Gratis online PDF-tools",
+    "How to use this tool": "Zo gebruikt u deze tool",
+    "Image width (%)": "Afbeeldingsbreedte (%)",
+    "Label prefix": "Labelvoorvoegsel",
+    "Left / right": "Links / rechts",
+    "Left position (%)": "Positie vanaf links (%)",
+    "Levels per RGB channel (2–16)": "Niveaus per RGB-kanaal (2–16)",
+    "Lossy image mode": "Beeldmodus met kwaliteitsverlies",
+    "Low resolution": "Lage resolutie",
+    "Margin on each edge (%)": "Marge aan elke rand (%)",
+    "Merge and split PDF": "PDF samenvoegen en splitsen",
+    "Metadata and thumbnails": "Metadata en miniaturen",
+    "Number width": "Nummerbreedte",
+    "Numbering style": "Nummeringsstijl",
+    "Optimize for web": "Optimaliseren voor het web",
+    "Overlay text / signature": "Tekst / handtekening als overlay",
+    "Terms of use": "Gebruiksvoorwaarden",
+    "Text size (points)": "Tekstgrootte (punten)",
+    "Top / bottom": "Boven / onder",
+    "Top position (%)": "Positie vanaf boven (%)",
+    "Visual image pages (not editable text)": "Visuele afbeeldingspagina’s (geen bewerkbare tekst)",
+    "Word output mode": "Word-uitvoermodus",
+    "Your document workspace": "Uw documentwerkruimte",
+    "PDF conversion tools": "PDF-conversietools",
+    "PDF editing tools": "PDF-bewerkingstools",
+    "PDF security and privacy tools": "PDF-beveiligings- en privacytools",
+    "PDF tools FAQ": "Veelgestelde vragen over PDF-tools",
+    "Do files leave my device?": "Verlaten bestanden mijn apparaat?",
+    "Why did a conversion fail?": "Waarom is een conversie mislukt?",
+    "Will editing preserve a digital signature?": "Blijft een digitale handtekening behouden bij bewerking?",
+    "Can scanned PDFs be converted to editable text?": "Kunnen gescande PDF’s naar bewerkbare tekst worden geconverteerd?",
+    "Processed on your device": "Verwerkt op uw apparaat",
+    "Process files": "Bestanden verwerken",
+    "Select the required input files.": "Selecteer de vereiste invoerbestanden.",
+    "Review file order and any tool settings.": "Controleer de bestandsvolgorde en de instellingen van de tool.",
+    "Process and download the result. Keep the original files.": "Verwerk en download het resultaat. Bewaar de originele bestanden.",
+    "Related tools": "Gerelateerde tools",
+    "Page numbers / ranges": "Paginanummers / bereiken",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Leeg = alle pagina’s",
+    "Rotation": "Rotatie",
+    "Render scale": "Renderschaal",
+    "Title": "Titel",
+    "Author": "Auteur",
+    "Subject": "Onderwerp",
+    "Keywords (comma-separated)": "Trefwoorden (kommagescheiden)",
+    "Structure only": "Alleen structuur",
+    "Plain editable text": "Bewerkbare platte tekst",
+    "Paper size": "Papierformaat",
+    "Pages per sheet": "Pagina’s per vel",
+    "PDF password": "PDF-wachtwoord",
+    "Recognition language": "Herkenningstaal",
+    "Uploaded to our server for conversion · max 20 MB": "Geüpload naar onze server voor conversie · max. 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "Optionele kolombeginpunten (PDF-punten; automatisch indien leeg)",
+    "Page number": "Paginanummer",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Velddefinities (JSON; coördinaten in punten vanaf linksonder)",
+    "Field values (JSON; or fill controls below)": "Veldwaarden (JSON; of vul onderstaande velden in)",
+    "Bookmarks (JSON; page numbers start at 1)": "Bladwijzers (JSON; paginanummers beginnen bij 1)",
+    "Split direction": "Splitsrichting",
+    "Starting number": "Startnummer",
+    "Pixel difference threshold (0–254)": "Drempel voor pixelverschil (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Geüpload naar onze server voor conversie · max. 2 MB",
+    "Entries (JSON; original page numbers)": "Items (JSON; oorspronkelijke paginanummers)",
+    "Language": "Taal",
+    "DOCUMENT TOOLS": "DOCUMENTTOOLS",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Kies een hulpmiddel om documenten te organiseren, converteren of bewerken. De meeste hulpmiddelen worden in uw browser uitgevoerd; Office-, opgemaakte tekst-, e-mail-, e-book-, HEIC-, XPS-, vectorexport- en PDF-nalevingstools uploaden bestanden naar onze server. Er is geen account vereist.",
+    "Choose an editing, annotation or document inspection tool.": "Kies een hulpmiddel voor bewerking, annotatie of documentinspectie.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Beveilig documenten, inspecteer de structuur en verwijder geselecteerde informatie. Bewaar het origineel en controleer elke uitvoer.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Neem contact met ons op voor ondersteuning bij hulpmiddelen, bugrapporten of toegankelijkheidsproblemen. Vermeld de naam van het hulpmiddel en foutdetails; verzend geen privésleutels, wachtwoorden of gevoelige documenten.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "De meeste hulpmiddelen worden lokaal uitgevoerd. Office-, opgemaakte tekst- en PDF-nalevingstools gebruiken een geïsoleerde server. Controleer de verwerkingskennisgeving bij elk hulpmiddel voordat u een bestand selecteert.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "Versleutelde, beschadigde, grote of niet-ondersteunde bestanden kunnen mislukken. Probeer een ondersteund formaat of een kleiner document. Bewaar het origineel.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Bewerken kan een bestaande digitale handtekening ongeldig maken. Bewaar het ondertekende origineel. Een zichtbare handtekening is geen certificaathandtekening.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Gebruik OCR voor documenten die alleen uit afbeeldingen bestaan. Controleer de herkende tekst; herkenning en lay-out zijn niet gegarandeerd.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Met een wachtwoord beveiligde documenten en zeer grote bestanden worden mogelijk niet ondersteund. Het bewerken of opnieuw opbouwen van een PDF kan bestaande digitale handtekeningen ongeldig maken of documentniveau-functies wijzigen.",
+    "PDF password if required": "PDF-wachtwoord indien vereist",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Redactierechthoeken (teken hieronder of gebruik JSON; percentages linksboven)",
+    "Correction angle (-15 to 15; blank = auto)": "Correctiehoek (-15 tot 15; leeg = automatisch)",
+    "PDF opening password": "PDF-openingswachtwoord",
+    "Printing": "Afdrukken",
+    "Page assembly": "Paginamontage",
+    "Text and image extraction": "Tekst- en afbeeldingselctie",
+    "Attachment keys to remove (select below or JSON)": "Te verwijderen bijlagensleutels (selecteer hieronder of JSON)",
+    "PDF/A profile": "PDF/A-profiel",
+    "PDF/UA profile": "PDF/UA-profiel",
+    "Step": "Stap",
+    "Skip": "Overslaan",
+    "Reverse pages": "Pagina's omkeren",
+    "Rotate 90°": "90° draaien",
+    "Rotate 180°": "180° draaien",
+    "Rotate 270°": "270° draaien",
+    "Remove annotations": "Annotaties verwijderen",
+    "Remove metadata": "Metadata verwijderen",
+    "Save layer visibility": "Laagzichtbaarheid opslaan",
+    "Layer states (select below or provide JSON)": "Laagstatussen (selecteer hieronder of geef JSON op)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Selecteer exact één niet-ondertekend PDF-bestand en één P12/PFX-certificaat. Geen vertrouwde tijdstempel of publieke vertrouwenscontrole. Behoud uw origineel.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "Bestanden blijven in deze browser. Het kopiëren van pagina's kan documentbrede functies wijzigen en digitale handtekeningen ongeldig maken. Bewaar het origineel.",
+    "Remove JavaScript": "JavaScript verwijderen",
+    "Remove attachments": "Bijlagen verwijderen",
+    "Remove links and external actions": "Links en externe acties verwijderen",
+    "Remove structure tree": "Structuurboom verwijderen",
+    "Remove MarkInfo": "MarkInfo verwijderen",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Zichtbare lagen samenvoegen en lettertypen verwijderen (alleen-afbeelding herbouw)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "Optionele volledige visuele herbouw verwijdert alle verborgen lagen, tekst en documentstructuren; doorzoekbare tekst gaat verloren. Houd alle acht opchoonopties geselecteerd. Gebruik in plaats daarvan Lettertype omzetten in contouren voor vectorcontouren.",
+    "Confirm image-only output if visual rebuild is selected": "Bevestig uitvoer als alleen-afbeelding als visuele herbouw is geselecteerd",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Gebruik documenten waarvan u de eigenaar bent of die u bent the autoriseren om te verwerken. Upload geen onrechtmatig materiaal, maak geen misbruik van de service en probeer de werking voor andere gebruikers niet te verstoren.",
+    "Processing and privacy": "Verwerking en privacy",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Controleer de verwerkingsmededeling van elke tool voordat u een bestand selecteert. Lokale verwerking blijft in de browser; serverconversie vereist het verzenden van het geselecteerde bestand naar onze service.",
+    "Review your results": "Controleer uw resultaten",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Bewaar originele documenten en verifieer elke uitvoer voordat u erop vertrouwt. Conversie, bewerking en herbouw kunnen de lay-out, toegankelijkheid, handtekeningen of documentfuncties wijzigen.",
+    "Service availability": "Servicebeschikbaarheid",
+    "Open-source components and licensing": "Open-sourcecomponenten en licenties",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools maakt gebruik van onafhankelijk ontwikkelde applicatiecode en componenten van derden onder hun respective licenties. Kennisgevingen over componenten dragen de eigendom van software van derden niet over.",
+    "Home": "Home",
+    "Get started": "Aan de slag",
+    "No account required": "Geen account nodig",
+    "Most tools run locally": "De meeste tools werken lokaal",
+    "Why choose WWKNOW PDF?": "Waarom WWKNOW PDF?",
+    "130 document tools": "130 documenttools",
+    "Use the tool processing notice to distinguish local and server conversion.": "Bekijk de verwerkingsmelding om lokale conversie en serverconversie te onderscheiden.",
+    "Popular Tools": "Populaire tools",
+    "Edit & Annotate": "Bewerken en annoteren",
+    "Convert to PDF": "Converteren naar PDF",
+    "Convert from PDF": "Converteren vanuit PDF",
+    "Organize & Manage": "Organiseren en beheren",
+    "Optimize & Repair": "Optimaliseren en herstellen",
+    "Secure PDF": "PDF-beveiliging",
+    "Batch processing": "Batchverwerking",
+    "File preview": "Bestandsvoorbeeld",
+    "Document protection": "Documentbeveiliging",
+    "Your privacy and document security": "Uw privacy en documentbeveiliging",
+    "Supported document formats": "Ondersteunde documentformaten",
+    "Is WWKNOW PDF free?": "Is WWKNOW PDF gratis?",
+    "Does it work on Mac, Windows and mobile?": "Werkt het op Mac, Windows en mobiel?",
+    "How does WWKNOW PDF address GDPR and privacy?": "Hoe wordt omgegaan met AVG en privacy?",
+    "Do you store or track files?": "Slaan jullie bestanden op of volgen jullie ze?",
+    "What makes WWKNOW PDF different?": "Wat onderscheidt WWKNOW PDF?",
+    "How does browser processing protect files?": "Hoe beschermt browserverwerking bestanden?",
+    "Do you use cookies or analytics?": "Gebruiken jullie cookies of analyses?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Gebruik een moderne browser. Sommige tools zijn afhankelijk van browserfuncties en geheugen.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Lees het privacybeleid. Wij claimen geen onafhankelijke certificering.",
+    "No Signups": "Geen registratie",
+    "Unlimited Use": "Onbeperkt gebruik",
+    "Works Offline": "Werkt offline",
+    "Used by companies and people working at": "Gebruikt door bedrijven en mensen die werken bij",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC ontwikkelt documenttools voor dagelijkse PDF-verwerking en formaatconversie.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Deze voorwaarden gelden voor de documenttools van WWKNOW LLC. Functies kunnen veranderen.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Er gelden bestands-, formaat-, resource- en aanvraaglimieten. De dienst kan tijdens onderhoud onbeschikbaar zijn. Dwingende wettelijke rechten blijven onverlet.",
+    "The tools are currently free to use. File and resource limits apply.": "De tools zijn momenteel gratis, met bestands- en resourcelimieten.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Lokale PDF- en OCR-tools verwerken geselecteerde bestanden in uw browser. Office-, opgemaakte tekst-, e-mail-, e-book-, HEIC-, XPS-, vectorexport- en PDF-nalevingstools sturen een bestand naar onze geïsoleerde serverconverter voor tijdelijke verwerking. Wij bewaren conversiebestanden na verwerking niet opzettelijk; de infrastructuur kan gewone toegangslogboeken bewaren. Thema-voorkeur wordt opgeslagen in de browser. Cloudflare kan verkeersmeting verzorgen.",
+    "The Privacy-First": "Privacy voorop:",
+    "PDF Toolkit": "PDF-toolkit",
+    "The Privacy-First PDF Toolkit": "Privacy voorop: PDF-toolkit",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "PDF-tools om documenten te organiseren, bewerken en converteren met privacy voorop. De meeste werken in de browser; sommige conversies gebruiken de server. Geen account nodig.",
+    "No files selected": "Geen bestanden geselecteerd",
+    "Selected files: %n%": "Geselecteerde bestanden: %n%",
+    "Privacy comes first.": "Privacy voorop.",
+    "Protect your information": "Bescherm uw informatie",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "De meeste tools werken lokaal; sommige conversies gebruiken onze server. Deze wetten worden ter informatie beschreven, niet als conformiteitsclaim.",
+    "Protects personal data and privacy in the European Union.": "Beschermt persoonsgegevens in de Europese Unie.",
+    "Provides California residents with rights concerning their personal information.": "Geeft inwoners van Californië rechten over hun persoonlijke informatie.",
+    "Sets safeguards for protected health information in the United States.": "Stelt waarborgen vast voor beschermde gezondheidsinformatie in de VS."
+  },
+  "runtime": {
+    "Choose…": "Kiezen…",
+    "Move up": "Omhoog",
+    "Move down": "Omlaag",
+    "Remove": "Verwijderen",
+    "Unsupported file type.": "Bestandstype niet ondersteund.",
+    "Uploading for server conversion…": "Uploaden voor serverconversie…",
+    "Processing locally…": "Lokaal verwerken…",
+    "Processing ": "Verwerken ",
+    "Download result": "Resultaat downloaden",
+    "Done. Your file is ready.": "Klaar. Uw bestand is gereed.",
+    "Unable to process: ": "Verwerking mislukt: ",
+    "Page": "Pagina",
+    "Edit": "Bewerken",
+    "Previous": "Vorige",
+    "Next": "Volgende",
+    "Ready": "Gereed",
+    "Import PDFs": "PDF’s importeren",
+    "Blank page": "Lege pagina",
+    "Select all": "Alles selecteren",
+    "Deselect": "Deselecteren",
+    "Rotate left": "Linksom draaien",
+    "Rotate right": "Rechtsom draaien",
+    "Duplicate": "Dupliceren",
+    "Delete": "Verwijderen",
+    "Undo": "Ongedaan maken",
+    "Redo": "Opnieuw uitvoeren",
+    "Reset": "Resetten",
+    "Download selected": "Selectie downloaden",
+    "Split selected": "Selectie splitsen",
+    "Export PDF": "PDF exporteren",
+    "Text color": "Tekstkleur",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Bestaande formuliervelden: bewerk hieronder de ondersteunde waarden. Alleen Latijnse ASCII-tekst.",
+    "No AcroForm fields found.": "Geen AcroForm-velden gevonden.",
+    "Click the preview to place the top-left corner of the overlay.": "Klik op het voorbeeld om de linkerbovenhoek van de overlay te plaatsen.",
+    "The selected compliance check passed. Download the result.": "De gekozen conformiteitscontrole is geslaagd. Download het resultaat.",
+    "The document is not compliant. Download the report to review the findings.": "Het document voldoet niet. Download het rapport om de bevindingen te bekijken.",
+    "CMS integrity matched. Certificate trust is not checked.": "CMS-integriteit komt overeen. Certificaatvertrouwen wordt niet gecontroleerd.",
+    "Download the report: integrity not established.": "Download het rapport: integriteit niet vastgesteld.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Wijzig hieronder de standaardzichtbaarheid. Inhoud van verborgen lagen blijft in de PDF.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Dit document heeft geen bewerkbare standaardlaagconfiguratie. U kunt het inspectierapport exporteren.",
+    "locked": "vergrendeld",
+    "Add text to queue": "Tekst aan wachtrij toevoegen",
+    "Cancel item edit": "Bewerking annuleren",
+    "Clear queued text": "Tekstwachtrij wissen",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Klik op het PDF-voorbeeld om tekst te plaatsen en voeg deze toe aan de wachtrij. Items in de wachtrij worden samen geëxporteerd. Bij een lege wachtrij wordt de huidige tekst eenmaal toegevoegd. Bestaande PDF-tekst wordt niet vervangen.",
+    "Update selected item": "Geselecteerd item bijwerken",
+    "No named attachments.": "Geen benoemde bijlagen.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Sleep rechthoeken over gevoelige inhoud. Alle pagina’s worden afbeeldingen; controleer het geëxporteerde document.",
+    "Undo last rectangle": "Laatste rechthoek ongedaan maken",
+    "Typed signature": "Getypte handtekening",
+    "Draw signature": "Handtekening tekenen",
+    "Upload signature image": "Handtekeningafbeelding uploaden",
+    "Signature appearance": "Uiterlijk handtekening",
+    "Draw your signature here": "Teken hier uw handtekening",
+    "Clear signature": "Handtekening wissen",
+    "Choose signature image": "Handtekeningafbeelding kiezen",
+    "Signature preview": "Voorbeeld handtekening",
+    "Signature width (% of page)": "Handtekeningbreedte (% van pagina)",
+    "Insert after page": "Na pagina invoegen",
+    "Reset the page list? You can undo this.": "Paginalijst resetten? U kunt dit ongedaan maken.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Overlay op de huidige pagina (coördinaten in PDF-punten vanaf linksonder, niet-gedraaide pagina). Bestaande tekst wordt niet vervangen.",
+    "Text / typed signature / stamp": "Tekst / getypte handtekening / stempel",
+    "Size": "Grootte",
+    "Color": "Kleur",
+    "Image width": "Afbeeldingsbreedte",
+    "Image height": "Afbeeldingshoogte",
+    "Image or signature file": "Afbeeldings- of handtekeningbestand",
+    "Add text": "Tekst toevoegen",
+    "Add image or signature": "Afbeelding of handtekening toevoegen",
+    "Import PDFs to begin.": "Importeer PDF’s om te beginnen.",
+    "Select page ": "Pagina selecteren ",
+    "Page ": "Pagina "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word naar PDF",
+      "description": "Converteer DOCX, DOC, DOTX op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel naar PDF",
+      "description": "Converteer XLSX, XLS, XLTX op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint naar PDF",
+      "description": "Converteer PPTX, PPT, PPS, POTX, PPSX op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT naar PDF",
+      "description": "Converteer ODT, OTT, FODT op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS naar PDF",
+      "description": "Converteer ODS, OTS, FODS op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP naar PDF",
+      "description": "Converteer ODP, OTP, FODP op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "OpenDocument-tekening naar PDF",
+      "description": "Converteer ODG, OTG, FODG op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages naar PDF",
+      "description": "Converteer PAGES op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken. Ondersteunt uitsluitend moderne iWork-bestanden als enkelvoudige ZIP-pakketten.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers naar PDF",
+      "description": "Converteer NUMBERS op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken. Ondersteunt uitsluitend moderne iWork-bestanden als enkelvoudige ZIP-pakketten.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote naar PDF",
+      "description": "Converteer KEY op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken. Ondersteunt uitsluitend moderne iWork-bestanden als enkelvoudige ZIP-pakketten.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect naar PDF",
+      "description": "Converteer WPD op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher naar PDF",
+      "description": "Converteer PUB op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio naar PDF",
+      "description": "Converteer VSD, VSDX op onze geïsoleerde server. Maximaal 20 MB. Controleer lettertypen en lay-out; complexe of niet-ondersteunde varianten kunnen mislukken.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF naar PDF",
+      "description": "Converteer RTF naar PDF met LibreOffice op onze server; lettertypen en lay-out kunnen afwijken. Maximaal 20 MB.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV naar PDF",
+      "description": "Converteer CSV naar PDF met LibreOffice op onze server; lettertypen en lay-out kunnen afwijken. Maximaal 20 MB.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Tekst naar PDF",
+      "description": "Converteer TXT naar PDF met LibreOffice op onze server; lettertypen en lay-out kunnen afwijken. Maximaal 20 MB.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG naar PDF",
+      "description": "Voeg JPEG-afbeeldingen samen in één PDF-document.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG naar PDF",
+      "description": "Voeg PNG-afbeeldingen samen in één PDF-document.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP naar PDF",
+      "description": "Converteer WebP-afbeeldingen naar PDF, één afbeelding per pagina.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP naar PDF",
+      "description": "Converteer BMP-afbeeldingen naar PDF, één afbeelding per pagina.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF naar JPG",
+      "description": "Render PDF-pagina’s als JPEG-afbeeldingen in een ZIP-archief.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF naar PNG",
+      "description": "Render PDF-pagina’s als PNG-afbeeldingen in een ZIP-archief.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF naar WebP",
+      "description": "Render PDF-pagina’s als WebP-afbeeldingen in een ZIP-archief.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF naar BMP",
+      "description": "Render PDF-pagina’s als ongecomprimeerde 24-bits BMP-afbeeldingen in een ZIP-archief.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB naar PDF",
+      "description": "Converteer EPUB-boeken naar PDF met hoofdstukindeling en afbeeldingen.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 naar PDF",
+      "description": "Converteer FictionBook-boeken naar PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI naar PDF",
+      "description": "Converteer ondersteunde DRM-vrije MOBI-boeken naar PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS naar PDF",
+      "description": "Converteer XPS- en OpenXPS-documenten naar PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC naar PDF",
+      "description": "Converteer HEIC- en HEIF-afbeeldingen naar PDF met de geïsoleerde converter.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Afbeeldingen naar PDF",
+      "description": "Voeg JPEG- en PNG-afbeeldingen samen in één PDF.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Tekst naar contouren",
+      "description": "Bouw PDF-tekst opnieuw op als vectorcontouren. Tekst zoeken, links en formulieren kunnen verloren gaan.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF naar SVG",
+      "description": "Exporteer elke PDF-pagina als SVG in een ZIP-archief en behoud vectorpaden waar mogelijk.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works naar PDF",
+      "description": "Converteer ondersteunde Microsoft Works-documenten op onze geïsoleerde server.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "E-mail naar PDF",
+      "description": "Converteer berichttekst en kopteksten van EML en MSG naar PDF. Kies het papierformaat en optioneel CC/BCC en de bijlagenlijst.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "PDF samenvoegen",
+      "description": "Voeg meerdere PDF-bestanden samen in de gewenste volgorde.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "PDF splitsen",
+      "description": "Splits elke pagina in een afzonderlijke PDF in een ZIP-archief.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Pagina’s extraheren",
+      "description": "Maak een nieuwe PDF van geselecteerde pagina’s of bereiken.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Pagina’s verwijderen",
+      "description": "Verwijder geselecteerde pagina’s uit een PDF.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Pagina’s herschikken",
+      "description": "Maak een PDF in de opgegeven paginavolgorde.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Paginavolgorde omkeren",
+      "description": "Keer de volgorde van alle pagina’s in een PDF om.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "PDF draaien",
+      "description": "Draai pagina’s 90, 180 of 270 graden.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Lege pagina toevoegen",
+      "description": "Voeg achteraan een lege pagina toe met het formaat van de laatste pagina.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Paginanummers",
+      "description": "Voeg gecentreerde paginanummers toe onderaan elke pagina.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "PDF’s afwisselend samenvoegen",
+      "description": "Wissel pagina’s van twee of meer PDF’s af en behoud de resterende pagina’s.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "PDF-marges bijsnijden",
+      "description": "Pas het zichtbare bijsnijdvak van elke pagina aan. Verborgen inhoud blijft aanwezig; dit is geen veilige verwijdering.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Meerdere PDF-pagina’s per vel",
+      "description": "Plaats 2 of 4 pagina’s per vel. Interactieve formulieren en annotaties blijven niet behouden.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "PDF-paginaformaat wijzigen",
+      "description": "Pas de pagina-inhoud aan A4, Letter of A3 aan met behoud van de verhoudingen. Formulieren en annotaties blijven niet behouden.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "PDF onder aangepaste hoek draaien",
+      "description": "Draai pagina-inhoud onder een willekeurige hoek en pas deze aan een nieuwe pagina aan. Formulieren en annotaties blijven niet behouden.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "PDF-pagina’s halveren",
+      "description": "Splits elke pagina horizontaal of verticaal in twee helften. Afgesneden broninhoud kan nog extraheerbaar zijn.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "PDF-boekje opmaken",
+      "description": "Rangschik pagina’s voor een in de rug geniet boekje op liggende A4-vellen.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Bates-nummering",
+      "description": "Voeg opeenvolgende documentnummers toe met optioneel voorvoegsel en voorloopnullen.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "PDF samenvoegen tot één lange pagina",
+      "description": "Stapel PDF-pagina’s verticaal op één pagina. Formulieren en annotaties blijven niet behouden.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Visueel lege PDF-pagina’s verwijderen",
+      "description": "Verwijder wit weergegeven pagina’s zonder geëxtraheerde tekst of annotaties. Verborgen inhoud kan aanwezig zijn; bewaar het origineel en controleer het resultaat.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "PDF-paginalabels instellen",
+      "description": "Vervang logische paginalabels door een nummeringsstijl, voorvoegsel en startnummer. Zichtbare inhoud verandert niet.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF naar tekst",
+      "description": "Extraheer ingesloten tekst; gescande pagina’s vereisen OCR.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF naar AI-JSON",
+      "description": "Exporteer paginatekst en paginanummers als gestructureerde JSON voor AI-workflows.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Metadata bewerken",
+      "description": "Bewerk de titel, auteur, het onderwerp en de trefwoorden van de PDF.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Metadata bekijken",
+      "description": "Inspecteer algemene documentmetadata en het aantal pagina’s.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Pagina-afmetingen",
+      "description": "Exporteer paginaformaten in punten en millimeters.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "PDF-formulieren afvlakken",
+      "description": "Zet interactieve PDF-formuliervelden om in statische pagina-inhoud.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF naar ZIP",
+      "description": "Verpak PDF-bestanden in een ZIP-archief zonder hun bytes te wijzigen. Dubbele namen worden onderscheiden.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "PDF rasteriseren",
+      "description": "Render elke pagina als afbeelding in een PDF; doorzoekbare tekst en interactieve formulieren blijven niet behouden.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Tekstwatermerk",
+      "description": "Plaats watermerktekst in door de browser ondersteunde schriftsystemen. Het toegevoegde watermerk is een afbeelding.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "PDF comprimeren",
+      "description": "Optimaliseer de PDF-structuur of gebruik beeldcompressie met kwaliteitsverlies. Beeldmodus verwijdert doorzoekbare tekst en formulieren.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF naar Word",
+      "description": "Maak DOCX met een benaderende bewerkbare tekstindeling, platte tekst of afbeeldingspagina’s. Complexe indelingen, oorspronkelijke lettertypen en bewerkbare afbeeldingen worden niet gereconstrueerd. Geen OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Kop- en voettekst toevoegen",
+      "description": "Plaats meertalige kop- en voettekst met browserlettertypen. Tekst wordt als afbeelding weergegeven.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Documentmetadata verwijderen",
+      "description": "Verwijder het documentinformatiewoordenboek en XMP-metadata van de catalogus. Geen volledige privacyopschoning.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "PDF-annotaties verwijderen",
+      "description": "Verwijder pagina-annotaties behalve formulierwidgets, waaronder opmerkingen en links. Formulierwidgets blijven behouden. Geen veilige redactie.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "PDF met wachtwoord beveiligen",
+      "description": "Versleutel PDF met AES-256 en afzonderlijke gebruikers- en eigenaarswachtwoorden.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "PDF met wachtwoord ontgrendelen",
+      "description": "Verwijder versleuteling van een geautoriseerde PDF met het juiste wachtwoord.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "PDF optimaliseren voor het web",
+      "description": "Lineariseer PDF voor progressief laden; de bestandsgrootte kan toenemen.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "PDF-structuur herstellen",
+      "description": "Probeer de PDF-structuur te herstellen; ernstig beschadigde bestanden zijn mogelijk niet herstelbaar.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "Gescande PDF naar tekst (OCR)",
+      "description": "Herken tekst op gescande PDF-pagina’s en exporteer deze. Maakt geen doorzoekbare PDF.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Afbeelding naar tekst (OCR)",
+      "description": "Herken tekst in JPG en PNG met lokale OCR-modellen.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Gescande PDF doorzoekbaar maken",
+      "description": "Bouw gescande pagina’s opnieuw op met OCR-tekstlagen. Formulieren, handtekeningen en vectorinhoud kunnen veranderen.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Afbeelding naar doorzoekbare PDF",
+      "description": "Converteer JPG of PNG naar PDF met een doorzoekbare OCR-tekstlaag.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "PDF-tabellen naar CSV",
+      "description": "Extraheer uitgelijnde tekstregels uit tekstgebaseerde PDF’s. Geen OCR of reconstructie van samengevoegde cellen. Controleer alle resultaten. Formuleachtige waarden worden geescaped voor spreadsheetveiligheid.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "PDF-tabellen naar Excel",
+      "description": "Exporteer uitgelijnde tekstregels naar bewerkbare XLSX-werkbladen. Waarden zijn tekst, geen formules; originele opmaak en complexe tabellen worden niet gereconstrueerd. Controleer de uitvoer.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "Tekst aan PDF toevoegen",
+      "description": "Plaats meerdere tekstoverlays op pagina’s, pas positie, grootte en kleur aan, bekijk de toevoegingen en exporteer ze samen. Bestaande PDF-tekst wordt niet vervangen.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Zichtbare handtekening toevoegen",
+      "description": "Typ of teken een handtekening, of upload een handtekeningafbeelding en plaats deze op een PDF-pagina. Geen certificaatgebaseerde digitale handtekening.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "PDF-stempels toevoegen",
+      "description": "Plaats een zichtbare aangepaste stempel op een geselecteerde pagina.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "PDF-formuliervelden maken",
+      "description": "Voeg tekstvelden en selectievakjes toe met paginacoördinaten.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "PDF-formulieren invullen",
+      "description": "Lees en vul bestaande AcroForm-velden in. XFA en complexe dynamische formulieren worden niet ondersteund.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "Bestanden aan PDF toevoegen",
+      "description": "Kies eerst de PDF en vervolgens de bestanden die als bijlagen worden ingesloten.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "PDF-bijlagen extraheren",
+      "description": "Download ingesloten documentbijlagen in een ZIP-bestand.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "PDF-bladwijzers maken",
+      "description": "Maak bladwijzers op hoofdniveau in een PDF zonder bestaande structuur.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "PDF-tekst en coördinaten naar JSON",
+      "description": "Exporteer pagina-afmetingen en posities van ingesloten tekst als gestructureerde JSON. Geen OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "PDF-tekst naar Markdown",
+      "description": "Exporteer ingesloten tekst met paginasecties en escaped Markdown-tekens. Geen reconstructie van opmaak of koppen.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Ingesloten PDF-afbeeldingen extraheren",
+      "description": "Exporteer ondersteunde gedecodeerde rasterafbeeldingen als PNG. Vectorobjecten en complexe afbeeldingsmaskers zijn niet inbegrepen.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF naar TIFF",
+      "description": "Render elke PDF-pagina als ongecomprimeerde RGB-TIFF in een ZIP-archief.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "PDF-kleuren omkeren",
+      "description": "Keer kleuren van gerenderde pagina’s om. Beelduitvoer zonder bewerkbare tekst, formulieren of handtekeningen.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF naar grijstinten",
+      "description": "Converteer gerenderde pagina’s naar een beeldgebaseerde PDF in grijstinten.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "PDF-helderheid en contrast aanpassen",
+      "description": "Pas helderheid en contrast van gerenderde pagina’s aan. Uitvoer bestaat uit afbeeldingen.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "PDF-kleurniveaus verminderen",
+      "description": "Verminder gerenderde RGB-niveaus voor een beeldgebaseerde PDF.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Monochroom PDF-scaneffect",
+      "description": "Converteer gerenderde pagina’s naar contrastrijke monochrome afbeeldingen. Geen kunstmatige markeringen of zegels.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "PDF-pagina’s visueel vergelijken",
+      "description": "Vergelijk twee PDF’s en download een rapport met gemarkeerde gewijzigde pixels. Geen semantische vergelijking of handtekeningvergelijking.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "PDF-achtergrondkleur toevoegen",
+      "description": "Plaats een kleur achter onbeschilderde paginagebieden. Bestaande dekkende achtergronden blijven. Formulieren en annotaties blijven niet behouden.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "Afbeelding aan PDF toevoegen",
+      "description": "Kies eerst de PDF en daarna één JPG of PNG en plaats de afbeelding op een pagina.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF naar PDF (basisformaten)",
+      "description": "Converteer ongecomprimeerde of PackBits-gecodeerde 8-bits grijstinten/RGB-TIFF-pagina’s. Andere coderingen en gedraaide TIFF worden niet ondersteund.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "Statische SVG naar PDF",
+      "description": "Rasteriseer zelfstandige SVG-vormen en tekst. Externe bronnen, scripts, CSS en niet-ondersteunde elementen worden geweigerd.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "CBZ-stripboek naar PDF",
+      "description": "Converteer maximaal 50 JPG-, PNG- of WebP-afbeeldingen uit CBZ in natuurlijke bestandsnaamvolgorde.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF naar PDF (eerste frame)",
+      "description": "Maak een PDF van het eerste gedecodeerde GIF-frame. Animatie blijft niet behouden.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF naar PDF",
+      "description": "Converteer een AVIF-afbeelding met de browserdecoder. Browserondersteuning vereist.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "JSON-bron naar PDF",
+      "description": "Formatteer de JSON-bron zonder numerieke letterlijke waarden te wijzigen en converteer deze vervolgens naar PDF op onze server. Alleen UTF-8; max. 2 MB.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "XML-bron naar PDF",
+      "description": "Druk gevalideerde XML-bron af als PDF op onze server. DTD en externe entiteiten worden geweigerd. Alleen UTF-8; max. 2 MB.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown naar PDF (eenvoudige opmaak)",
+      "description": "Converteer koppen, lijsten, alinea's en codeblokken via onze server. Overige Markdown-syntaxis blijft letterlijk; geen externe afbeeldingen. UTF-8, max. 2 MB.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF naar PowerPoint (afbeeldingsdia's)",
+      "description": "Exporteer PDF-pagina's als afbeeldingsdia's in een echte PPTX. Tekst en individuele objecten zijn niet bewerkbaar.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Klikbare PDF-inhoudsopgave invoegen",
+      "description": "Voeg inhoudsopgavepagina's aan het begin van het document in met links naar de originele pagina's. Invoertitels ondersteunen Latijnse ASCII.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "PDF-formulierwaarden exporteren",
+      "description": "Exporteer bestaande AcroForm-veldnamen, ondersteunde waarden en opties als JSON.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Genoemde PDF-bijlagen loskoppelen",
+      "description": "Verwijder de index van genoemde documentbijlagen. Ingesloten streams en andere gekoppelde bestanden kunnen achterblijven; geen veilige verwijdering.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "PDF-structuur controleren",
+      "description": "Voer QPDF-structurele controles uit en download een diagnostisch rapport. Dit is geen service voor malware- of handtekeningverificatie.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "PDF-gebieden zwart maken (rasteropbouw)",
+      "description": "Teken rechthoeken over gevoelige inhoud en bouw alle pagina's opnieuw op als afbeeldingen. Originele tekstlagen, bijlagen, formulieren en handtekeningen worden niet bewaard. Controleer elke geëxporteerde pagina voordat u deze deelt.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Gescande PDF rechtzetten",
+      "description": "Schat de kleine helling van tekstregels of geef een correctiehoek op en herbouw vervolgens de pagina's met afbeeldingen. Zwakke automatische schattingen worden overgeslagen.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "PDF-gebruiksrechten instellen",
+      "description": "Pas AES-256 en toegangsrechtenvlaggen toe voor afdrukken, bewerken en extraheren op een niet-versleutelde PDF. Handhaving hangt af van de PDF-lezer.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "PDF-bijlagen selectief verwijderen",
+      "description": "Vermeld benoemde ingesloten bijlagen en verwijder geselecteerde items met QPDF. Gekoppelde streams kunnen achterblijven; geen veilige verwijdering.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "PDF converteren naar PDF/A",
+      "description": "Converteer naar het geselecteerde PDF/A-profiel op onze geïsoleerde server en valideer opnieuw vóór download. Bewaar het origineel. Max. 20 MB.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "PDF/A valideren",
+      "description": "Upload een PDF naar onze geïsoleerde server om het geselecteerde PDF/A-profiel te controleren. Geen onafhankelijke certificering. Max. 20 MB.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "PDF toegankelijk maken (PDF/UA)",
+      "description": "Herstel een PDF naar PDF/UA-1 of PDF/UA-2 en valideer vervolgens het resultaat. Geautomatiseerde tagging kan geen nauwkeurige afbeeldingsbeschrijvingen verzinnen of toegankelijkheid garanderen; download alleen wanneer de engine naleving bevestigt.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "PDF-toegankelijkheid valideren (PDF/UA)",
+      "description": "Controleer een PDF tegen PDF/UA-1 of PDF/UA-2 en download een gedetailleerd rapport. Geautomatiseerde validatie is een technische controle, geen vervanging voor handmatige toegankelijkheidsbeoordeling.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Factur-X e-factuur-PDF valideren",
+      "description": "Valideer een Factur-X hybride factuur-PDF, inclusief de archiveringsregels van PDF/A-3b en ingesloten XML-factuurgegevens. Dit controleert het documentformaat, niet de fiscale aanvaarding of de echtheid van de factuur.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "PDF-tabellen extraheren",
+      "description": "Extraheer uitgelijnde op tekst gebaseerde rijen naar CSV, JSON of Markdown. Controleer afgeleide kolommen; scans en complexe samengevoegde tabellen worden niet ondersteund.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "PDF-workflow voor opeenvolgende bewerkingen",
+      "description": "Koppel ondersteunde lokale PDF-bewerkingen in de opgegeven volgorde en download de uiteindelijke PDF. Bewaar het origineel; bewerkingen kunnen handtekeningen ongeldig maken.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "Zichtbaarheid van PDF-lagen",
+      "description": "Inspecteer optionele inhoudsgroepen van de PDF, wijzig de standaardlaagzichtbaarheid of exporteer een JSON-rapport. Verborgen inhoud blijft in het document behouden. Vergrendelde, automatische en dubbelzinnige configuraties zijn beperkt.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "PDF ondertekenen met certificaat (PAdES)",
+      "description": "Onderteken een ongetekende PDF lokaal met een P12/PFX-certificaat via PAdES B-B. Geen certificaatupload of vertrouwde tijdstempel; certificaatvertrouwen wordt niet vastgesteld.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "Integriteit van PDF-handtekening controleren",
+      "description": "Controleer één losse CMS-handtekening die de gehele huidige PDF dekt. Exporteer een rapport; vertrouwen in het certificaat, intrekking, tijdstempels en incrementele wijzigingen worden niet beoordeeld.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD naar PDF",
+      "description": "Converteer een ondersteunde 8-bits PSD-saamgestelde afbeelding naar PDF op onze geïsoleerde server (max. 20 MB). Bewerkbare lagen worden niet behouden.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "PDF-beperkingen verwijderen",
+      "description": "Verwijder versleuteling en gebruiksbeperkingen met het wachtwoord van de documenteigenaar. Bestanden blijven in deze browser.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "PDF-multitool",
+      "description": "Importeer, schik, bewerk en exporteer PDF-pagina's in één lokale werkruimte.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Tekstkleur wijzigen",
+      "description": "Wijzig de oorspronkelijke PDF-tekstkleuren lokaal. Gescande afbeeldingen en grafische elementen worden niet opnieuw ingekleurd.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "PDF opschonen",
+      "description": "Selecteer documentfuncties om lokaal te verwijderen. Dit is geen garantie dat zichtbare of verborgen paginatekst geen gevoelige informatie bevat.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

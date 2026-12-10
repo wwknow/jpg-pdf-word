@@ -1,0 +1,1084 @@
+{
+  "language": "ar",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "حول",
+    "Action": "الإجراء",
+    "All": "الكل",
+    "All PDF tools": "جميع أدوات PDF",
+    "All tools": "جميع الأدوات",
+    "Allow": "سماح",
+    "Annotations": "التعليقات التوضيحية",
+    "Background color": "لون الخلفية",
+    "Choose files": "اختر الملفات",
+    "Choose files or drop them here": "اختر الملفات أو أسقطها هنا",
+    "Clear files": "مسح الملفات",
+    "Compression mode": "وضع الضغط",
+    "Contact": "اتصل بنا",
+    "Convert": "تحويل",
+    "Dark": "داكن",
+    "Disallow": "عدم السماح",
+    "Document language": "لغة المستند",
+    "Edit & inspect": "تحرير وفحص",
+    "Editing": "تحرير",
+    "Find a tool": "ابحث عن أداة",
+    "Flatten forms": "تسطيح النماذج",
+    "Footer": "تذييل الصفحة",
+    "Form filling": "تعبئة النماذج",
+    "Full": "كامل",
+    "Header": "رأس الصفحة",
+    "Image quality": "جودة الصورة",
+    "Include CC and BCC": "تضمين CC وBCC",
+    "Include attachment list": "تضمين قائمة المرفقات",
+    "Licensing": "التراخيص",
+    "Light": "فاتح",
+    "No matching tools.": "لا توجد أدوات مطابقة.",
+    "Notice": "إشعار",
+    "Organize PDF": "تنظيم PDF",
+    "Output format": "تنسيق الإخراج",
+    "Privacy": "الخصوصية",
+    "System": "النظام",
+    "Terms": "الشروط",
+    "Text color": "لون النص",
+    "Theme": "المظهر",
+    "Watermark text": "نص العلامة المائية",
+    "ASCII prefix": "بادئة ASCII",
+    "Add page numbers": "إضافة أرقام الصفحات",
+    "Approximate editable layout": "تخطيط تقريبي قابل للتحرير",
+    "Authorized use": "الاستخدام المصرّح به",
+    "Black/white threshold (0–255)": "عتبة الأبيض والأسود (0–255)",
+    "Brightness (-100 to 100)": "السطوع (-100 إلى 100)",
+    "Browse every available tool.": "تصفّح جميع الأدوات المتاحة.",
+    "Browser components": "مكونات المتصفح",
+    "Certificate password (not uploaded)": "كلمة مرور الشهادة (لا تُرفع)",
+    "Combine, split and organize pages.": "ادمج الصفحات وقسّمها ونظّمها.",
+    "Contact WWKNOW": "اتصل بـ WWKNOW",
+    "Contrast (-100 to 100)": "التباين (-100 إلى 100)",
+    "Convert PDF, images and office documents.": "حوّل PDF والصور ومستندات المكتب.",
+    "Counterclockwise angle (-360 to 360)": "زاوية عكس اتجاه عقارب الساعة (-360 إلى 360)",
+    "Crop 5% margins": "قص الهوامش بنسبة 5%",
+    "Distinct owner password": "كلمة مرور مالك مختلفة",
+    "Document owner password": "كلمة مرور مالك المستند",
+    "Everyday PDF work, made simpler.": "معالجة PDF اليومية أصبحت أبسط.",
+    "Export inspection report": "تصدير تقرير الفحص",
+    "Find a PDF tool…": "ابحث عن أداة PDF…",
+    "Find a tool…": "ابحث عن أداة…",
+    "Free online PDF tools": "أدوات PDF مجانية عبر الإنترنت",
+    "How to use this tool": "كيفية استخدام هذه الأداة",
+    "Image width (%)": "عرض الصورة (%)",
+    "Label prefix": "بادئة التسمية",
+    "Left / right": "يسار / يمين",
+    "Left position (%)": "الموضع من اليسار (%)",
+    "Levels per RGB channel (2–16)": "المستويات لكل قناة RGB (2–16)",
+    "Lossy image mode": "وضع الصور بفقدان الجودة",
+    "Low resolution": "دقة منخفضة",
+    "Margin on each edge (%)": "الهامش عند كل حافة (%)",
+    "Merge and split PDF": "دمج وتقسيم PDF",
+    "Metadata and thumbnails": "البيانات الوصفية والصور المصغرة",
+    "Number width": "عرض الرقم",
+    "Numbering style": "نمط الترقيم",
+    "Optimize for web": "تحسين للويب",
+    "Overlay text / signature": "تراكب نص / توقيع",
+    "Terms of use": "شروط الاستخدام",
+    "Text size (points)": "حجم النص (بالنقاط)",
+    "Top / bottom": "أعلى / أسفل",
+    "Top position (%)": "الموضع من الأعلى (%)",
+    "Visual image pages (not editable text)": "صفحات صور مرئية (نص غير قابل للتحرير)",
+    "Word output mode": "وضع إخراج Word",
+    "Your document workspace": "مساحة عمل المستندات الخاصة بك",
+    "PDF conversion tools": "أدوات تحويل PDF",
+    "PDF editing tools": "أدوات تحرير PDF",
+    "PDF security and privacy tools": "أدوات أمان PDF والخصوصية",
+    "PDF tools FAQ": "الأسئلة الشائعة عن أدوات PDF",
+    "Do files leave my device?": "هل تغادر الملفات جهازي؟",
+    "Why did a conversion fail?": "لماذا فشل التحويل؟",
+    "Will editing preserve a digital signature?": "هل يحافظ التحرير على التوقيع الرقمي؟",
+    "Can scanned PDFs be converted to editable text?": "هل يمكن تحويل ملفات PDF الممسوحة ضوئيًا إلى نص قابل للتحرير؟",
+    "Processed on your device": "تتم المعالجة على جهازك",
+    "Process files": "معالجة الملفات",
+    "Select the required input files.": "حدد ملفات الإدخال المطلوبة.",
+    "Review file order and any tool settings.": "راجع ترتيب الملفات وإعدادات الأداة.",
+    "Process and download the result. Keep the original files.": "عالج الملفات ونزّل النتيجة. احتفظ بالملفات الأصلية.",
+    "Related tools": "أدوات ذات صلة",
+    "Page numbers / ranges": "أرقام الصفحات / النطاقات",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "فارغ = كل الصفحات",
+    "Rotation": "التدوير",
+    "Render scale": "مقياس العرض",
+    "Title": "العنوان",
+    "Author": "المؤلف",
+    "Subject": "الموضوع",
+    "Keywords (comma-separated)": "الكلمات المفتاحية (مفصولة بفواصل)",
+    "Structure only": "البنية فقط",
+    "Plain editable text": "نص عادي قابل للتحرير",
+    "Paper size": "حجم الورق",
+    "Pages per sheet": "الصفحات لكل ورقة",
+    "PDF password": "كلمة مرور PDF",
+    "Recognition language": "لغة التعرف",
+    "Uploaded to our server for conversion · max 20 MB": "يُرفع إلى خادمنا للتحويل · بحد أقصى 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "بدايات الأعمدة اختيارية (نقاط PDF؛ تلقائي إذا تُركت فارغة)",
+    "Page number": "رقم الصفحة",
+    "Field definitions (JSON; coordinates in points from bottom left)": "تعريفات الحقول (JSON؛ الإحداثيات بالنقاط من أسفل اليسار)",
+    "Field values (JSON; or fill controls below)": "قيم الحقول (JSON؛ أو املأ عناصر التحكم أدناه)",
+    "Bookmarks (JSON; page numbers start at 1)": "الإشارات المرجعية (JSON؛ تبدأ أرقام الصفحات من 1)",
+    "Split direction": "اتجاه التقسيم",
+    "Starting number": "رقم البداية",
+    "Pixel difference threshold (0–254)": "عتبة اختلاف البكسل (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "يُرفع إلى خادمنا للتحويل · بحد أقصى 2 MB",
+    "Entries (JSON; original page numbers)": "الإدخالات (JSON؛ أرقام الصفحات الأصلية)",
+    "Language": "اللغة",
+    "DOCUMENT TOOLS": "أدوات المستندات",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "اختر أداة لتنظيم المستندات أو تحويلها أو تعديتها. تعمل معظم الأدوات في متصفحك؛ بينما تقوم أدوات Office، والنصوص المنسقة، والبريد الإلكتروني، والكتب الإلكترونية، وHEIC، وXPS، وتصدير المتجهات، والامتثال لـ PDF برفع الملفات إلى خادمنا. لا يلزم إنشاء حساب.",
+    "Choose an editing, annotation or document inspection tool.": "اختر أداة تعديل أو تعليق أو فحص المستندات.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "حماية المستندات، فحص البنية، وإزالة المعلومات المحددة. احتفظ بالأصل وراجع كل مخرج.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "اتصل بنا للحصول على دعم الأدوات أو تقارير الأخطاء أو مشكلات إمكانية الوصول. قم تضمين اسم الأداة وتفاصيل الخطأ؛ لا ترسل مفاتيح خاصة أو كلمات مرور أو مستندات حساسة.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "تعمل معظم الأدوات محلياً. تستخدم أدوات Office والنصوص المنسقة والامتثال لـ PDF خادماً معزولاً. تحقق من إشعار المعالجة في كل أداة قبل اختيار الملف.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "قد تفشل الملفات المشفرة أو التالفة أو الكبيرة أو غير المدعومة. جرب تنسيقاً مدعوماً أو مستنداً أصغر. حافظ على الأصل.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "قد يؤدي التعديل إلى إبطال التوقيع الرقمي الحالي. احتفظ بالأصل الموقع. التوقيع المرئي ليس توقيع شهادة.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "استخدم OCR للمستندات التي تحتوي على صور فقط. راجع النص التعرف عليه؛ لا يوجد ضمان للتعرف والتخطيط.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "قد لا تكون المستندات المحمية بكلمة مرور والملفات الكبيرة جداً مدعومة. قد يؤدي تعديل أو إعادة بناء ملف PDF إلى إبطال التوقيعات الرقمية الحالية أو تغيير ميزات مستوى المستند.",
+    "PDF password if required": "كلمة مرور PDF إذا كانت مطلوبة",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "مستطيلات التنقيح (ارسم أدناه أو استخدم JSON؛ النهم المئوية للزاوية العلوية اليسرى)",
+    "Correction angle (-15 to 15; blank = auto)": "زاوية التصحيح (من -15 إلى 15؛ فارغ = تلقائي)",
+    "PDF opening password": "كلمة مرور فتح PDF",
+    "Printing": "الطباعة",
+    "Page assembly": "تجميع الصفحات",
+    "Text and image extraction": "استخراج النصوص والصور",
+    "Attachment keys to remove (select below or JSON)": "مفاتيح المرفقات المراد إزالتها (حده أدناه أو استخدم JSON)",
+    "PDF/A profile": "ملف تعريف PDF/A",
+    "PDF/UA profile": "ملف تعريف PDF/UA",
+    "Step": "خطوة",
+    "Skip": "تخطي",
+    "Reverse pages": "عكس الصفحات",
+    "Rotate 90°": "تدوير بمقدار 90°",
+    "Rotate 180°": "تدوير بمقدار 180°",
+    "Rotate 270°": "تدوير بمقدار 270°",
+    "Remove annotations": "إزالة التعليقات التوضيحية",
+    "Remove metadata": "إزالة البيانات الوصفية",
+    "Save layer visibility": "حفظ إظهار الطبقات",
+    "Layer states (select below or provide JSON)": "حالات الطبقات (حدد أدناه أو أدخل JSON)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "حدد ملف PDF واحد غير موقع وشهادة P12/PFX واحدة بالتمام. لا يوجد طابع زمني موثوق أو فحص للثقة العامة. احتفظ بنسختك الأصلية.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "تبقى الملفات في هذا المتصفح. قد يؤدي نسخ الصفحات إلى تغيير ميزات مستوى المستند وإبطال التوقيعات الرقمية. احتفظ بالأصل.",
+    "Remove JavaScript": "إزالة JavaScript",
+    "Remove attachments": "إزالة المرفقات",
+    "Remove links and external actions": "إزالة الروابط والإجراءات الخارجية",
+    "Remove structure tree": "إزالة شجرة الهيكل",
+    "Remove MarkInfo": "إزالة MarkInfo",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "دمج الطبقات المرئية وإزالة الخطوط (إعادة بناء للصور فقط)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "تعمل إعادة البناء المرئية الكاملة الاختيارية على إزالة كافة الطبقات المخفية والنصوص وهياكل المستندات؛ ويتم فقدان النص القابل للبحث. احتفظ بجميع خيارات التنظيف الثمانية محددة. استخدم \"تحويل الخط إلى مخطط\" لمخططات المتجهات بدلاً من ذلك.",
+    "Confirm image-only output if visual rebuild is selected": "تأكيد إخراج الصور فقط في حال تحديد إعادة البناء المرئية",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "استخدم المستندات التي تملكها أو مخول بمعالجتها. لا تقم بتحميل مواد غير قانونية، أو سوء استخدام الخدمة، أو محاولة تعطيل المستخدمين الآخرين.",
+    "Processing and privacy": "المعالجة والخصوصية",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "تحقق من إشعار المعالجة الخاص بكل أداة قبل تحديد الملف. تبقى المعالجة المحلية داخل المتصفح؛ بينما تتطلب تحويلات الخادم إرسال الملف المحدد إلى خدمتنا.",
+    "Review your results": "راجع نتائجك",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "احتفظ بالمستندات الأصلية وتحقق من كل مخرج قبل الاعتماد عليه. قد تؤدي التحويلات والتحرير وإعادة البناء إلى تغيير التخطيط أو إمكانية الوصول أو التوقيعات أو ميزات المستند.",
+    "Service availability": "توفر الخدمة",
+    "Open-source components and licensing": "المكونات مفتوحة المصدر والترخيص",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "تستخدم أدوات WWKNOW PDF رمز تطبيق مطوراً بشكل مستقل ومكونات تابعين لجهات خارجية بموجب تراخيصهم الخاصة. لا تنقل إشعار المكونات ملكية برامج الجهات الخارجية.",
+    "Home": "الرئيسية",
+    "Get started": "ابدأ الآن",
+    "No account required": "لا يلزم حساب",
+    "Most tools run locally": "معظم الأدوات تعمل محليًا",
+    "Why choose WWKNOW PDF?": "لماذا تختار WWKNOW PDF؟",
+    "130 document tools": "130 أداة للمستندات",
+    "Use the tool processing notice to distinguish local and server conversion.": "راجع إشعار المعالجة لمعرفة ما إذا كان التحويل محليًا أو على الخادم.",
+    "Popular Tools": "الأدوات الشائعة",
+    "Edit & Annotate": "التحرير والتعليق",
+    "Convert to PDF": "التحويل إلى PDF",
+    "Convert from PDF": "التحويل من PDF",
+    "Organize & Manage": "التنظيم والإدارة",
+    "Optimize & Repair": "التحسين والإصلاح",
+    "Secure PDF": "أمان PDF",
+    "Batch processing": "معالجة دفعات",
+    "File preview": "معاينة الملفات",
+    "Document protection": "حماية المستندات",
+    "Your privacy and document security": "خصوصيتك وأمان مستنداتك",
+    "Supported document formats": "تنسيقات المستندات المدعومة",
+    "Is WWKNOW PDF free?": "هل WWKNOW PDF مجاني؟",
+    "Does it work on Mac, Windows and mobile?": "هل يعمل على Mac وWindows والهواتف؟",
+    "How does WWKNOW PDF address GDPR and privacy?": "كيف يتعامل مع GDPR والخصوصية؟",
+    "Do you store or track files?": "هل تخزنون الملفات أو تتبعونها؟",
+    "What makes WWKNOW PDF different?": "ما الذي يميز WWKNOW PDF؟",
+    "How does browser processing protect files?": "كيف تحمي معالجة المتصفح الملفات؟",
+    "Do you use cookies or analytics?": "هل تستخدمون ملفات تعريف الارتباط أو التحليلات؟",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "استخدم متصفحًا حديثًا. تعتمد بعض الأدوات على إمكانات المتصفح والذاكرة المتاحة.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "راجع سياسة الخصوصية لمعرفة تفاصيل المعالجة. لا ندعي الحصول على شهادة امتثال مستقلة.",
+    "No Signups": "لا تسجيل",
+    "Unlimited Use": "استخدام غير محدود",
+    "Works Offline": "يعمل دون اتصال",
+    "Used by companies and people working at": "تستخدمه شركات وأشخاص يعملون لدى",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "تطور WWKNOW LLC أدوات المستندات لمعالجة PDF وتحويل الصيغ اليومية.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "تنطبق هذه الشروط على أدوات المستندات من WWKNOW LLC. قد تتغير الميزات.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "تطبق حدود الملفات والصيغ والموارد والطلبات. قد تتوقف الخدمة أثناء الصيانة. لا تتأثر الحقوق القانونية الإلزامية.",
+    "The tools are currently free to use. File and resource limits apply.": "الأدوات مجانية حاليًا مع حدود للملفات والموارد.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "تعالِج أدوات PDF المحلية وOCR الملفات المحددة داخل متصفحك. أما أدوات Office والنصوص المنسقة والبريد الإلكتروني والكتب الإلكترونية وHEIC وXPS وتصدير المتجهات وتوافق PDF فترسل الملف إلى محول الخادم المعزول لدينا للمعالجة المؤقتة. نحن لا نحتفظ بملفات التحويل عمداً بعد المعالجة، بينما قد تحتفظ البنية التحتية بسجلات الوصول العادية. يتم تخزين تفضيلات السمة في المتصفح. قد توفر Cloudflare قياس حركة المرور.",
+    "The Privacy-First": "الخصوصية أولًا:",
+    "PDF Toolkit": "أدوات PDF",
+    "The Privacy-First PDF Toolkit": "الخصوصية أولًا: أدوات PDF",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "أدوات PDF تضع الخصوصية أولًا لتنظيم المستندات وتحريرها وتحويلها. تعمل معظم الأدوات في المتصفح؛ تستخدم بعض التحويلات خادمنا. لا يلزم حساب.",
+    "No files selected": "لم يتم اختيار ملفات",
+    "Selected files: %n%": "الملفات المحددة: %n%",
+    "Privacy comes first.": "الخصوصية أولًا.",
+    "Protect your information": "حماية معلوماتك",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "تعمل معظم الأدوات محليًا وتستخدم بعض التحويلات خادمنا. المعلومات القانونية التالية ليست ادعاءً بالامتثال.",
+    "Protects personal data and privacy in the European Union.": "حماية البيانات الشخصية والخصوصية في الاتحاد الأوروبي.",
+    "Provides California residents with rights concerning their personal information.": "حقوق سكان كاليفورنيا المتعلقة بمعلوماتهم الشخصية.",
+    "Sets safeguards for protected health information in the United States.": "ضمانات لحماية المعلومات الصحية المحمية في الولايات المتحدة."
+  },
+  "runtime": {
+    "Choose…": "اختر…",
+    "Move up": "تحريك لأعلى",
+    "Move down": "تحريك لأسفل",
+    "Remove": "إزالة",
+    "Unsupported file type.": "نوع الملف غير مدعوم.",
+    "Uploading for server conversion…": "جارٍ الرفع للتحويل على الخادم…",
+    "Processing locally…": "جارٍ المعالجة محليًا…",
+    "Processing ": "جارٍ المعالجة ",
+    "Download result": "تنزيل النتيجة",
+    "Done. Your file is ready.": "تم. ملفك جاهز.",
+    "Unable to process: ": "تعذرت المعالجة: ",
+    "Page": "الصفحة",
+    "Edit": "تحرير",
+    "Previous": "السابق",
+    "Next": "التالي",
+    "Ready": "جاهز",
+    "Import PDFs": "استيراد ملفات PDF",
+    "Blank page": "صفحة فارغة",
+    "Select all": "تحديد الكل",
+    "Deselect": "إلغاء التحديد",
+    "Rotate left": "تدوير لليسار",
+    "Rotate right": "تدوير لليمين",
+    "Duplicate": "تكرار",
+    "Delete": "حذف",
+    "Undo": "تراجع",
+    "Redo": "إعادة",
+    "Reset": "إعادة ضبط",
+    "Download selected": "تنزيل المحدد",
+    "Split selected": "تقسيم المحدد",
+    "Export PDF": "تصدير PDF",
+    "Text color": "لون النص",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "حقول النموذج الموجودة: عدّل القيم المدعومة أدناه. نص ASCII لاتيني فقط.",
+    "No AcroForm fields found.": "لم يتم العثور على حقول AcroForm.",
+    "Click the preview to place the top-left corner of the overlay.": "انقر على المعاينة لوضع الزاوية العلوية اليسرى للتراكب.",
+    "The selected compliance check passed. Download the result.": "نجح فحص الامتثال المحدد. نزّل النتيجة.",
+    "The document is not compliant. Download the report to review the findings.": "المستند غير ممتثل. نزّل التقرير لمراجعة النتائج.",
+    "CMS integrity matched. Certificate trust is not checked.": "تطابقت سلامة CMS. لا يتم التحقق من الثقة بالشهادة.",
+    "Download the report: integrity not established.": "نزّل التقرير: لم تُثبت السلامة.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "بدّل الرؤية الافتراضية أدناه. يبقى محتوى الطبقات المخفية داخل PDF.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "لا يحتوي المستند على إعداد افتراضي للطبقات قابل للتحرير. يمكنك تصدير تقرير الفحص.",
+    "locked": "مقفل",
+    "Add text to queue": "إضافة النص إلى قائمة الانتظار",
+    "Cancel item edit": "إلغاء التحرير",
+    "Clear queued text": "مسح قائمة النصوص",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "انقر على معاينة PDF لوضع النص ثم أضفه إلى قائمة الانتظار. تُصدّر العناصر المنتظرة معًا. إذا كانت القائمة فارغة يُضاف النص الحالي مرة واحدة. لا يُستبدل نص PDF الموجود.",
+    "Update selected item": "تحديث العنصر المحدد",
+    "No named attachments.": "لا توجد مرفقات مسماة.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "اسحب مستطيلات فوق المحتوى الحساس. تتحول جميع الصفحات إلى صور؛ راجع المستند المصدّر.",
+    "Undo last rectangle": "التراجع عن آخر مستطيل",
+    "Typed signature": "توقيع مكتوب",
+    "Draw signature": "رسم التوقيع",
+    "Upload signature image": "رفع صورة التوقيع",
+    "Signature appearance": "مظهر التوقيع",
+    "Draw your signature here": "ارسم توقيعك هنا",
+    "Clear signature": "مسح التوقيع",
+    "Choose signature image": "اختيار صورة التوقيع",
+    "Signature preview": "معاينة التوقيع",
+    "Signature width (% of page)": "عرض التوقيع (% من الصفحة)",
+    "Insert after page": "إدراج بعد الصفحة",
+    "Reset the page list? You can undo this.": "إعادة ضبط قائمة الصفحات؟ يمكنك التراجع عن ذلك.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "تراكب على الصفحة الحالية (الإحداثيات بنقاط PDF من أسفل اليسار، دون تدوير الصفحة). لا يستبدل النص الموجود.",
+    "Text / typed signature / stamp": "نص / توقيع مكتوب / ختم",
+    "Size": "الحجم",
+    "Color": "اللون",
+    "Image width": "عرض الصورة",
+    "Image height": "ارتفاع الصورة",
+    "Image or signature file": "ملف صورة أو توقيع",
+    "Add text": "إضافة نص",
+    "Add image or signature": "إضافة صورة أو توقيع",
+    "Import PDFs to begin.": "استورد ملفات PDF للبدء.",
+    "Select page ": "تحديد الصفحة ",
+    "Page ": "الصفحة "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word إلى PDF",
+      "description": "حوّل DOCX, DOC, DOTX باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel إلى PDF",
+      "description": "حوّل XLSX, XLS, XLTX باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint إلى PDF",
+      "description": "حوّل PPTX, PPT, PPS, POTX, PPSX باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT إلى PDF",
+      "description": "حوّل ODT, OTT, FODT باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS إلى PDF",
+      "description": "حوّل ODS, OTS, FODS باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP إلى PDF",
+      "description": "حوّل ODP, OTP, FODP باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "رسومات OpenDocument إلى PDF",
+      "description": "حوّل ODG, OTG, FODG باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages إلى PDF",
+      "description": "حوّل PAGES باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة. يدعم فقط حزم iWork الحديثة المسطحة بصيغة ZIP.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers إلى PDF",
+      "description": "حوّل NUMBERS باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة. يدعم فقط حزم iWork الحديثة المسطحة بصيغة ZIP.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote إلى PDF",
+      "description": "حوّل KEY باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة. يدعم فقط حزم iWork الحديثة المسطحة بصيغة ZIP.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect إلى PDF",
+      "description": "حوّل WPD باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher إلى PDF",
+      "description": "حوّل PUB باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio إلى PDF",
+      "description": "حوّل VSD, VSDX باستخدام خادمنا المعزول. الحد الأقصى 20 ميغابايت. راجع الخطوط والتنسيق؛ قد تفشل الملفات المعقدة أو الأنواع غير المدعومة.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF إلى PDF",
+      "description": "حوّل RTF إلى PDF باستخدام LibreOffice على خادمنا؛ قد تختلف الخطوط والتنسيقات. الحد الأقصى 20 ميغابايت.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV إلى PDF",
+      "description": "حوّل CSV إلى PDF باستخدام LibreOffice على خادمنا؛ قد تختلف الخطوط والتنسيقات. الحد الأقصى 20 ميغابايت.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "نص إلى PDF",
+      "description": "حوّل TXT إلى PDF باستخدام LibreOffice على خادمنا؛ قد تختلف الخطوط والتنسيقات. الحد الأقصى 20 ميغابايت.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG إلى PDF",
+      "description": "اجمع صور JPEG في مستند PDF واحد.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG إلى PDF",
+      "description": "اجمع صور PNG في مستند PDF واحد.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP إلى PDF",
+      "description": "حوّل صور WebP إلى PDF، صورة واحدة لكل صفحة.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP إلى PDF",
+      "description": "حوّل صور BMP إلى PDF، صورة واحدة لكل صفحة.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF إلى JPG",
+      "description": "حوّل صفحات PDF إلى صور JPEG داخل أرشيف ZIP.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF إلى PNG",
+      "description": "حوّل صفحات PDF إلى صور PNG داخل أرشيف ZIP.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF إلى WebP",
+      "description": "حوّل صفحات PDF إلى صور WebP داخل أرشيف ZIP.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF إلى BMP",
+      "description": "حوّل صفحات PDF إلى صور BMP غير مضغوطة بعمق 24 بت داخل أرشيف ZIP.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB إلى PDF",
+      "description": "حوّل كتب EPUB إلى PDF مع تخطيط الفصول والصور.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 إلى PDF",
+      "description": "حوّل كتب FictionBook إلى PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI إلى PDF",
+      "description": "حوّل كتب MOBI المدعومة والخالية من DRM إلى PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS إلى PDF",
+      "description": "حوّل مستندات XPS وOpenXPS إلى PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC إلى PDF",
+      "description": "حوّل صور HEIC وHEIF إلى PDF باستخدام المحوّل المعزول.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "الصور إلى PDF",
+      "description": "ادمج صور JPEG وPNG في ملف PDF واحد.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "تحويل النص إلى مسارات",
+      "description": "أعد بناء نص PDF كمسارات متجهية. قد تفقد إمكانية البحث عن النص والروابط والنماذج.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF إلى SVG",
+      "description": "صدّر كل صفحة PDF كملف SVG داخل أرشيف ZIP مع الاحتفاظ بالمسارات المتجهية قدر الإمكان.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works إلى PDF",
+      "description": "حوّل مستندات Microsoft Works المدعومة على خادمنا المعزول.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "البريد الإلكتروني إلى PDF",
+      "description": "حوّل نصوص رسائل EML وMSG وترويساتها إلى PDF. اختر حجم الورق وإظهار CC/BCC وقائمة المرفقات اختياريًا.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "دمج PDF",
+      "description": "ادمج عدة ملفات PDF بالترتيب الذي تختاره.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "تقسيم PDF",
+      "description": "قسّم كل صفحة إلى ملف PDF مستقل داخل أرشيف ZIP.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "استخراج الصفحات",
+      "description": "أنشئ ملف PDF جديدًا من الصفحات أو النطاقات المحددة.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "حذف الصفحات",
+      "description": "احذف الصفحات المحددة من ملف PDF.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "إعادة ترتيب الصفحات",
+      "description": "أنشئ ملف PDF بالترتيب الذي تحدده للصفحات.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "عكس ترتيب الصفحات",
+      "description": "اعكس ترتيب جميع صفحات ملف PDF.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "تدوير PDF",
+      "description": "دوّر الصفحات بمقدار 90 أو 180 أو 270 درجة.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "إضافة صفحة فارغة",
+      "description": "أضف صفحة فارغة في النهاية بحجم الصفحة الأخيرة.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "أرقام الصفحات",
+      "description": "أضف أرقام الصفحات في منتصف أسفل كل صفحة.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "دمج PDF بالتناوب",
+      "description": "ادمج صفحات ملفين أو أكثر بالتناوب مع الاحتفاظ بالصفحات المتبقية.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "قص هوامش PDF",
+      "description": "اضبط إطار القص المرئي لكل صفحة. يبقى المحتوى المخفي؛ لا يُعد هذا تنقيحًا آمنًا.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "عدة صفحات PDF في ورقة",
+      "description": "رتّب صفحتين أو أربع صفحات في كل ورقة. لا تُحفظ النماذج التفاعلية والتعليقات التوضيحية.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "تغيير حجم صفحات PDF",
+      "description": "لاءم المحتوى مع A4 أو Letter أو A3 مع الحفاظ على نسبة الأبعاد. لا تُحفظ النماذج والتعليقات التوضيحية.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "تدوير PDF بزاوية مخصصة",
+      "description": "دوّر محتوى الصفحات بأي زاوية ولائمه مع صفحة جديدة. لا تُحفظ النماذج والتعليقات التوضيحية.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "تقسيم صفحات PDF",
+      "description": "قسّم كل صفحة إلى نصفين أفقيًا أو عموديًا. قد يبقى المحتوى الأصلي المقصوص قابلًا للاستخراج.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "ترتيب كتيب PDF للطباعة",
+      "description": "رتّب الصفحات لكتيب يُدبّس عند الطية على أوراق A4 أفقية.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "ترقيم Bates",
+      "description": "أضف أرقامًا متسلسلة للمستندات مع بادئة وأصفار بادئة اختياريتين.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "دمج PDF في صفحة طويلة واحدة",
+      "description": "رصّ صفحات PDF عموديًا في صفحة واحدة. لا تُحفظ النماذج والتعليقات التوضيحية.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "إزالة صفحات PDF الفارغة بصريًا",
+      "description": "أزل الصفحات المعروضة باللون الأبيض دون نص مستخرج أو تعليقات توضيحية. قد يوجد محتوى مخفي؛ احتفظ بالأصل وراجع النتيجة.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "تعيين تسميات صفحات PDF",
+      "description": "استبدل تسميات الصفحات المنطقية بنمط ترقيم وبادئة ورقم بداية. لا يتغير محتوى الصفحة المرئي.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF إلى نص",
+      "description": "استخرج النص المضمّن؛ تتطلب الصفحات الممسوحة ضوئيًا التعرف الضوئي على الحروف (OCR).",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF إلى JSON للذكاء الاصطناعي",
+      "description": "صدّر نص الصفحات وأرقامها بصيغة JSON منظمة لسير عمل الذكاء الاصطناعي.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "تحرير البيانات الوصفية",
+      "description": "حرّر عنوان PDF والمؤلف والموضوع والكلمات المفتاحية.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "عرض البيانات الوصفية",
+      "description": "افحص البيانات الوصفية الشائعة للمستند وعدد صفحاته.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "أبعاد الصفحات",
+      "description": "صدّر أبعاد الصفحات بالنقاط والملليمترات.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "تسطيح نماذج PDF",
+      "description": "حوّل حقول نماذج PDF التفاعلية إلى محتوى ثابت في الصفحات.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF إلى ZIP",
+      "description": "اجمع ملفات PDF في أرشيف ZIP دون تغيير بياناتها. تُميّز أسماء الملفات المكررة.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "تحويل PDF إلى صور نقطية",
+      "description": "حوّل كل صفحة إلى صورة داخل PDF؛ لا يُحفظ النص القابل للبحث أو النماذج التفاعلية.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "علامة مائية نصية",
+      "description": "أضف نص علامة مائية بأنظمة الكتابة التي يدعمها المتصفح. العلامة المائية المضافة صورة.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "ضغط PDF",
+      "description": "حسّن بنية PDF أو استخدم ضغط الصور مع فقدان الجودة. يزيل وضع الصور النص القابل للبحث والنماذج.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF إلى Word",
+      "description": "أنشئ DOCX بتخطيط نصي تقريبي قابل للتحرير أو نص عادي أو صفحات صور. لا يُعاد بناء التخطيطات المعقدة أو الخطوط الأصلية أو الرسومات القابلة للتحرير. دون OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "إضافة رأس وتذييل",
+      "description": "أضف نص رأس وتذييل متعدد اللغات بخطوط المتصفح. يُعرض النص كصورة.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "إزالة البيانات الوصفية للمستند",
+      "description": "أزل قاموس معلومات المستند وبيانات XMP الوصفية في الكتالوج. ليس تنظيفًا شاملًا للخصوصية.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "إزالة تعليقات PDF التوضيحية",
+      "description": "أزل التعليقات التوضيحية للصفحات، بما فيها التعليقات والروابط، باستثناء عناصر النماذج التي تبقى محفوظة. ليست أداة تنقيح آمن.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "حماية PDF بكلمة مرور",
+      "description": "شفّر PDF باستخدام AES-256 مع كلمتي مرور منفصلتين للمستخدم والمالك.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "فتح PDF بكلمة مرور",
+      "description": "أزل التشفير من PDF مصرح لك بمعالجته باستخدام كلمة المرور الصحيحة.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "تحسين PDF للويب",
+      "description": "أعد ترتيب بنية PDF للتحميل التدريجي؛ قد يزداد حجم الملف.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "إصلاح بنية PDF",
+      "description": "حاول استعادة بنية PDF؛ قد يتعذر استرداد الملفات شديدة التلف.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "PDF ممسوح ضوئيًا إلى نص (OCR)",
+      "description": "تعرّف على نص الصفحات الممسوحة ضوئيًا وصدّره. لا يُنشئ PDF قابلًا للبحث.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "صورة إلى نص (OCR)",
+      "description": "تعرّف على النص في JPG وPNG باستخدام نماذج OCR المحلية.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "جعل PDF الممسوح ضوئيًا قابلًا للبحث",
+      "description": "أعد بناء الصفحات الممسوحة بطبقات نص OCR. قد تتغير النماذج والتوقيعات والمحتوى المتجهي.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "صورة إلى PDF قابل للبحث",
+      "description": "حوّل JPG أو PNG إلى PDF بطبقة نص OCR قابلة للبحث.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "جداول PDF إلى CSV",
+      "description": "استخرج صفوف النص المحاذية من ملفات PDF النصية. دون OCR أو إعادة بناء الخلايا المدمجة. راجع جميع النتائج. تُعالج القيم المشابهة للصيغ لضمان سلامة جداول البيانات.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "جداول PDF إلى Excel",
+      "description": "صدّر صفوف النص المحاذية إلى أوراق XLSX قابلة للتحرير. القيم نصوص وليست صيغًا؛ لا يُعاد بناء التنسيق الأصلي والجداول المعقدة. راجع الناتج.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "إضافة نص إلى PDF",
+      "description": "ضع عدة تراكبات نصية عبر الصفحات واضبط الموضع والحجم واللون وعاين الإضافات وصدّرها معًا. لا يُستبدل النص الموجود.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "إضافة توقيع مرئي",
+      "description": "اكتب توقيعًا أو ارسمه أو ارفع صورته وضعه على صفحة PDF. ليس توقيعًا رقميًا قائمًا على شهادة.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "إضافة أختام PDF",
+      "description": "ضع ختمًا مخصصًا مرئيًا على صفحة محددة.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "إنشاء حقول نموذج PDF",
+      "description": "أضف حقول نص ومربعات اختيار باستخدام إحداثيات الصفحة.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "تعبئة نماذج PDF",
+      "description": "اقرأ حقول AcroForm الموجودة واملأها. لا يُدعم XFA أو النماذج الديناميكية المعقدة.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "إرفاق ملفات بـ PDF",
+      "description": "اختر PDF أولًا ثم الملفات المطلوب تضمينها كمرفقات.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "استخراج مرفقات PDF",
+      "description": "نزّل المرفقات المضمّنة في ملف ZIP.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "إنشاء إشارات PDF المرجعية",
+      "description": "أنشئ إشارات مرجعية من المستوى الأعلى في PDF لا يحتوي على مخطط موجود.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "نص PDF والإحداثيات إلى JSON",
+      "description": "صدّر أبعاد الصفحات ومواضع النص المضمّن بصيغة JSON منظمة. دون OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "نص PDF إلى Markdown",
+      "description": "صدّر النص المضمّن مع أقسام الصفحات ومعالجة أحرف Markdown الخاصة. لا إعادة بناء للتخطيط أو العناوين.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "استخراج الصور المضمّنة في PDF",
+      "description": "صدّر الصور النقطية المدعومة بعد فك ترميزها كملفات PNG. لا تُضمّن العناصر المتجهية وأقنعة الصور المعقدة.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF إلى TIFF",
+      "description": "اعرض كل صفحة PDF كصورة TIFF RGB غير مضغوطة في أرشيف ZIP.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "عكس ألوان PDF",
+      "description": "اعكس ألوان الصفحات المعروضة. الناتج صور بلا نص قابل للتحرير أو نماذج أو توقيعات.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF إلى تدرج الرمادي",
+      "description": "حوّل الصفحات المعروضة إلى PDF مصوّر بتدرجات الرمادي.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "ضبط سطوع PDF وتباينه",
+      "description": "اضبط سطوع الصفحات المعروضة وتباينها. الناتج قائم على الصور.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "تقليل مستويات ألوان PDF",
+      "description": "قلّل مستويات RGB المعروضة لإنتاج PDF قائم على الصور.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "تأثير مسح PDF أحادي اللون",
+      "description": "حوّل الصفحات المعروضة إلى صور أحادية اللون عالية التباين. لا تُضاف علامات أو أختام اصطناعية.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "مقارنة صفحات PDF بصريًا",
+      "description": "قارن ملفي PDF ونزّل تقريرًا يبرز البكسلات المتغيرة. ليست مقارنة للمعنى أو التوقيعات.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "إضافة لون خلفية PDF",
+      "description": "ضع لونًا خلف مناطق الصفحة غير الملوّنة. تبقى الخلفيات المعتمة الموجودة. لا تُحفظ النماذج والتعليقات التوضيحية.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "إضافة صورة إلى PDF",
+      "description": "اختر PDF أولًا ثم صورة JPG أو PNG واحدة وضعها على صفحة.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF إلى PDF (التنسيقات الأساسية)",
+      "description": "حوّل صفحات TIFF بتدرج رمادي أو RGB بعمق 8 بت غير مضغوطة أو بترميز PackBits. لا تُدعم الترميزات الأخرى أو TIFF المدوّر.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "SVG ثابت إلى PDF",
+      "description": "حوّل الأشكال والنصوص المكتفية ذاتيًا في SVG إلى صور نقطية. تُرفض الموارد الخارجية والبرامج النصية وCSS والعناصر غير المدعومة.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "قصص CBZ إلى PDF",
+      "description": "حوّل ما يصل إلى 50 صورة JPG أو PNG أو WebP داخل CBZ بالترتيب الطبيعي لأسماء الملفات.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF إلى PDF (الإطار الأول)",
+      "description": "أنشئ PDF من أول إطار GIF بعد فك ترميزه. لا يُحفظ التحريك.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF إلى PDF",
+      "description": "حوّل صورة AVIF باستخدام مفكك ترميز المتصفح. يتطلب دعم المتصفح.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "مصدر JSON إلى PDF",
+      "description": "تنسيق مصدر JSON دون تغيير القيم الحرفية الرقمية، ثم التحويل إلى PDF على خادمنا. UTF-8 فقط؛ الحد الأقصى 2 ميغابايت.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "مصدر XML إلى PDF",
+      "description": "طباعة مصدر XML المُحقق من صحته كملف PDF على خادمنا. يتم رفض DTD والكيانات الخارجية. UTF-8 فقط؛ الحد الأقصى 2 ميغابايت.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown إلى PDF (تنسيق أساسي)",
+      "description": "تحويل العناوين، والقوائم، والفقرات، وكتل البرمجة عبر خادمنا. تظل نصوص بناء جملة Markdown الأخرى حرفية؛ لا توجد صور بعيدة. UTF-8، الحد الأقصى 2 ميغابايت.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF إلى PowerPoint (شرائح صور)",
+      "description": "تصدير صفحات PDF كشرائح صور في ملف PPTX حقيقي. النصوص والعناصر الفردية غير قابلة للتعديل.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "إدراج محتويات PDF قابلة للنقر",
+      "description": "إدراج صفحات محتويات في مقدمة المستند مع روابط إلى الصفحات الأصلية. تدعم عناوين الإدخال أحرف Latin ASCII.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "تصدير قيم نموذج PDF",
+      "description": "تصدير أسماء حقول AcroForm الحالية، والقيم المدعومة، والخيارات كملف JSON.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "فصل مرفقات PDF المسماة",
+      "description": "إزالة فهرس المرفقات المسماة للمستند. قد تبقى التدفقات المضمنة والملفات الأخرى المرتبطة؛ وليست عملية حذف آمنة.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "التحقق من بنية PDF",
+      "description": "تشغيل فحوصات بنية QPDF وتنزيل تقرير تشخيصي. هذه ليست خدمة التحقق من البرامج الخبيثة أو التوقيعات.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "تنقيح مناطق PDF (إعادة بناء نقطية)",
+      "description": "رسم مستطيلات فوق المحتوى الحساس وإعادة بناء جميع الصفحات كصور. لا يتم الاحتفاظ بطبقات النصوص الأصلية، والمرفقات، والنماذج، والتوقيعات. مراجعة كل صفحة مُصدّرة قبل المشاركة.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "إزالة ميل PDF الممسوح ضوئياً",
+      "description": "تقدير ميل خطوط النص البسيط أو إدخال زاوية تصحيح، ثم إعادة بناء صفحات الصور. يتم تخطي التقديرات التلقائية الضعيفة.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "تعيين أذونات استخدام PDF",
+      "description": "تطبيق خوارزمية AES-256 وعلامات أذونات الطباعة، والتعديل، والاستخراج على ملف PDF غير مشفر. يعتمد التطبيق على قارئ PDF.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "إزالة مرفقات PDF بشكل انتقائي",
+      "description": "سرد المرفقات المضمنة المسماة وإزالة الإدخادات المحددة باستخدام QPDF. قد تبقى التدفقات المرتبطة؛ وليست عملية مسح آمنة.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "تحويل PDF إلى PDF/A",
+      "description": "التحويل إلى ملف تعريف PDF/A المحدد على خادمنا المعزول وإعادة التحقق قبل التنزيل. الاحتفاظ بالأصل. الحد الأقصى 20 ميغابايت.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "التحقق من صحة PDF/A",
+      "description": "تحميل ملف PDF إلى خادمنا المعزول للتحقق من ملف تعريف PDF/A المحدد. ليست شهادة مستقلة. الحد الأقصى 20 ميغابايت.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "جعل PDF سهل الوصول (PDF/UA)",
+      "description": "معالجة ملف PDF باتجاه PDF/UA-1 أو PDF/UA-2، ثم التحقق من النتيجة. لا يمكن لوسم العلامات التلقائي اختراع أوصاف دقيقة للصور أو ضمان سهولة الوصول؛ قم بالتنزيل فقط عندما يؤكد المحرك التوافق.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "التحقق من إمكانية الوصول لملف PDF (PDF/UA)",
+      "description": "التحقق من ملف PDF مقابل PDF/UA-1 أو PDF/UA-2 وتنزيل تقرير مفصل. التحقق التلقائي هو فحص تقني وليس بديلاً لمراجعة إمكانية الوصول البشرية.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "التحقق من صحة فاتورة Factur-X الإلكترونية بصيغة PDF",
+      "description": "التحقق من صحة فاتورة Factur-X الهجينة بصيغة PDF، بما في ذلك قواعد الأرشفة PDF/A-3b وبيانات فاتورة XML المضمنة. يتحقق هذا من تنسيق المستند وليس قبول الضرائب أو أصالة الفاتورة.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "استخراج جداول PDF",
+      "description": "استخراج الصفوف النصية المحاذاة إلى CSV أو JSON أو Markdown. مراجعة الأعمدة المستنتجة؛ عمليات المسح الضوئي والجداول المعقدة المدمجة غير مدعومة.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "سير عمل PDF التسلسلي",
+      "description": "سلسل عمليات PDF المحلية المدعومة بالترتيب المحدد وتنزيل ملف PDF النهائي. الاحتفاظ بالأصل؛ قد تُبطل التعديلات التوقيعات.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "رؤية طبقات PDF",
+      "description": "فحص مجموعات محتوى PDF الاختيارية، أو تغيير رؤية الطبقة الافتراضية، أو تصدير تقرير JSON. يظل المحتوى المخفي في المستند. التكوينات المقفلة والتلقائية والغامضة مقيدة.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "توقيع شهادة PDF (PAdES)",
+      "description": "توقيع ملف PDF غير موقع محلياً باستخدام شهادة P12/PFX باستخدام PAdES B-B. لا يوجد تحميل للشهادة أو طابع زمني موثوق؛ لا يتم إنشاء ثقة الشهادة.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "التحقق من سلامة توقيع PDF",
+      "description": "التحقق من توقيع CMS مفصول واحد يغطي كامل ملف PDF الحالي. تصدير تقرير؛ لا يتم تقييم الثقة العامة، أو الإبطال، أو الطوابع الزمنية، أو التغييرات التزايدية.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD إلى PDF",
+      "description": "تحويل صورة مركبة PSD مدعومة بسعة 8 بت إلى PDF على خادمنا المعزول (الحد الأقصى 20 ميغابايت). لا يتم الاحتفاظ بالطبقات القابلة للتعديل.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "إزالة قيود PDF",
+      "description": "إزالة التشفير وقيود الاستخدام باستخدام كلمة مرور مالك المستند. تبقى الملفات في هذا المتصفح.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "أداة PDF المتعددة",
+      "description": "استيراد، وترتيب، وتعديل، وتصدير صفحات PDF في مساحة عمل محلية واحدة.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "تغيير لون النص",
+      "description": "تغيير ألوان نص PDF الأصلية محلياً. لا يتم إعادة تلوين الصور الممسوحة ضوئياً والرسومات.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "تعقيم PDF",
+      "description": "تحديد ميزات المستند المراد إزالتها محلياً. هذا ليس ضماناً بأن نص الصفحة المرئي أو المخفي لا يحتوي على أي معلومات حساسة.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

@@ -1,0 +1,1084 @@
+{
+  "language": "be",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Пра нас",
+    "Action": "Дзеянне",
+    "All": "Усе",
+    "All PDF tools": "Усе інструменты PDF",
+    "All tools": "Усе інструменты",
+    "Allow": "Дазволіць",
+    "Annotations": "Анатацыі",
+    "Background color": "Колер фону",
+    "Choose files": "Выбраць файлы",
+    "Choose files or drop them here": "Выберыце файлы або перацягніце іх сюды",
+    "Clear files": "Ачысціць спіс файлаў",
+    "Compression mode": "Рэжым сціскання",
+    "Contact": "Кантакты",
+    "Convert": "Пераўтварэнне",
+    "Dark": "Цёмная",
+    "Disallow": "Забараніць",
+    "Document language": "Мова дакумента",
+    "Edit & inspect": "Рэдагаванне і праверка",
+    "Editing": "Рэдагаванне",
+    "Find a tool": "Знайсці інструмент",
+    "Flatten forms": "Зрабіць формы неінтэрактыўнымі",
+    "Footer": "Ніжні калантытул",
+    "Form filling": "Запаўненне форм",
+    "Full": "Поўны",
+    "Header": "Верхні калантытул",
+    "Image quality": "Якасць выявы",
+    "Include CC and BCC": "Уключыць CC і BCC",
+    "Include attachment list": "Уключыць спіс далучэнняў",
+    "Licensing": "Ліцэнзіі",
+    "Light": "Светлая",
+    "No matching tools.": "Няма адпаведных інструментаў.",
+    "Notice": "Паведамленне",
+    "Organize PDF": "Упарадкаванне PDF",
+    "Output format": "Фармат выніку",
+    "Privacy": "Прыватнасць",
+    "System": "Сістэмная",
+    "Terms": "Умовы",
+    "Text color": "Колер тэксту",
+    "Theme": "Тэма",
+    "Watermark text": "Тэкст вадзянога знака",
+    "ASCII prefix": "Прэфікс ASCII",
+    "Add page numbers": "Дадаць нумары старонак",
+    "Approximate editable layout": "Прыблізная рэдагаваная разметка",
+    "Authorized use": "Дазволенае выкарыстанне",
+    "Black/white threshold (0–255)": "Парог чорнага і белага (0–255)",
+    "Brightness (-100 to 100)": "Яркасць (-100 да 100)",
+    "Browse every available tool.": "Праглядзіце ўсе даступныя інструменты.",
+    "Browser components": "Кампаненты браўзера",
+    "Certificate password (not uploaded)": "Пароль сертыфіката (не запампоўваецца)",
+    "Combine, split and organize pages.": "Аб’ядноўвайце, падзяляйце і ўпарадкоўвайце старонкі.",
+    "Contact WWKNOW": "Звязацца з WWKNOW",
+    "Contrast (-100 to 100)": "Кантраст (-100 да 100)",
+    "Convert PDF, images and office documents.": "Пераўтварайце PDF, выявы і офісныя дакументы.",
+    "Counterclockwise angle (-360 to 360)": "Вугал супраць гадзіннікавай стрэлкі (-360 да 360)",
+    "Crop 5% margins": "Абрэзаць палі на 5%",
+    "Distinct owner password": "Асобны пароль уладальніка",
+    "Document owner password": "Пароль уладальніка дакумента",
+    "Everyday PDF work, made simpler.": "Штодзённая праца з PDF стала прасцейшай.",
+    "Export inspection report": "Экспартаваць справаздачу праверкі",
+    "Find a PDF tool…": "Знайсці інструмент PDF…",
+    "Find a tool…": "Знайсці інструмент…",
+    "Free online PDF tools": "Бясплатныя онлайн-інструменты PDF",
+    "How to use this tool": "Як карыстацца гэтым інструментам",
+    "Image width (%)": "Шырыня выявы (%)",
+    "Label prefix": "Прэфікс меткі",
+    "Left / right": "Злева / справа",
+    "Left position (%)": "Пазіцыя злева (%)",
+    "Levels per RGB channel (2–16)": "Узроўні на канал RGB (2–16)",
+    "Lossy image mode": "Рэжым выяў са стратамі",
+    "Low resolution": "Нізкая раздзяляльнасць",
+    "Margin on each edge (%)": "Поле з кожнага краю (%)",
+    "Merge and split PDF": "Аб’яднанне і падзел PDF",
+    "Metadata and thumbnails": "Метаданыя і мініяцюры",
+    "Number width": "Шырыня нумара",
+    "Numbering style": "Стыль нумарацыі",
+    "Optimize for web": "Аптымізаваць для інтэрнэту",
+    "Overlay text / signature": "Накласці тэкст / подпіс",
+    "Terms of use": "Умовы выкарыстання",
+    "Text size (points)": "Памер тэксту (у пунктах)",
+    "Top / bottom": "Зверху / знізу",
+    "Top position (%)": "Пазіцыя зверху (%)",
+    "Visual image pages (not editable text)": "Старонкі-выявы (тэкст не рэдагуецца)",
+    "Word output mode": "Рэжым вываду Word",
+    "Your document workspace": "Ваша працоўная прастора для дакументаў",
+    "PDF conversion tools": "Інструменты пераўтварэння PDF",
+    "PDF editing tools": "Інструменты рэдагавання PDF",
+    "PDF security and privacy tools": "Інструменты бяспекі і прыватнасці PDF",
+    "PDF tools FAQ": "Частыя пытанні пра PDF",
+    "Do files leave my device?": "Ці пакідаюць файлы маю прыладу?",
+    "Why did a conversion fail?": "Чаму пераўтварэнне не ўдалося?",
+    "Will editing preserve a digital signature?": "Ці захаваецца лічбавы подпіс пры рэдагаванні?",
+    "Can scanned PDFs be converted to editable text?": "Ці можна пераўтварыць адсканаваныя PDF у рэдагаваны тэкст?",
+    "Processed on your device": "Апрацоўваецца на вашай прыладзе",
+    "Process files": "Апрацаваць файлы",
+    "Select the required input files.": "Выберыце патрэбныя ўваходныя файлы.",
+    "Review file order and any tool settings.": "Праверце парадак файлаў і налады інструмента.",
+    "Process and download the result. Keep the original files.": "Апрацуйце файлы і спампуйце вынік. Захавайце арыгіналы.",
+    "Related tools": "Звязаныя інструменты",
+    "Page numbers / ranges": "Нумары / дыяпазоны старонак",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Пуста = усе старонкі",
+    "Rotation": "Паварот",
+    "Render scale": "Маштаб візуалізацыі",
+    "Title": "Назва",
+    "Author": "Аўтар",
+    "Subject": "Тэма",
+    "Keywords (comma-separated)": "Ключавыя словы (праз коску)",
+    "Structure only": "Толькі структура",
+    "Plain editable text": "Просты рэдагаваны тэкст",
+    "Paper size": "Фармат паперы",
+    "Pages per sheet": "Старонак на аркушы",
+    "PDF password": "Пароль PDF",
+    "Recognition language": "Мова распазнавання",
+    "Uploaded to our server for conversion · max 20 MB": "Запампоўваецца на наш сервер для пераўтварэння · макс. 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "Неабавязковыя пачаткі слупкоў (пункты PDF; аўтаматычна, калі пуста)",
+    "Page number": "Нумар старонкі",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Азначэнні палёў (JSON; каардынаты ў пунктах ад ніжняга левага вугла)",
+    "Field values (JSON; or fill controls below)": "Значэнні палёў (JSON; або запоўніце элементы ніжэй)",
+    "Bookmarks (JSON; page numbers start at 1)": "Закладкі (JSON; нумары старонак пачынаюцца з 1)",
+    "Split direction": "Напрамак падзелу",
+    "Starting number": "Пачатковы нумар",
+    "Pixel difference threshold (0–254)": "Парог розніцы пікселяў (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Запампоўваецца на наш сервер для пераўтварэння · макс. 2 MB",
+    "Entries (JSON; original page numbers)": "Запісы (JSON; арыгінальныя нумары старонак)",
+    "Language": "Мова",
+    "DOCUMENT TOOLS": "ІНСТРУМЕНТЫ ДАКУМЕНТАЎ",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Абярыце інструмент для арганізацыі, канвертавання ці рэдагавання дакументаў. Большасць інструментаў працуе ў вашым браўзеры; інструменты працы з Office, фарматаваным тэкстам, электроннай поштай, электроннымі кнігамі, файламі HEIC, XPS, экспарту вектарнай графікі і адпаведнасці PDF загадзя спампоўваюць файлы на наш сервер. Уліковы запіс не патрабуецца.",
+    "Choose an editing, annotation or document inspection tool.": "Абярыце інструмент для рэдагавання, анатавання або праверкі дакументаў.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Абараняйце дакументы, правярайце структуру і выдаляйце абраную інфармацыю. Захоўвайце арыгінал і правярайце кожны вынік.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Звяжыцеся з намі для атрымання падтрымкі па інструментах, паведамлення пра памылкі або праблемы з даступнасцю. Уключыце назву інструмента і дэталі памылкі; не адпраўляйце прыватныя ключы, паролі ці канфідэнцыяльныя дакументы.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "Большасць інструментаў працуе лакальна. Інструменты для працы з Office, фарматаваным тэкстам і адпаведнасцю PDF выкарыстоўваюць ізаляваны сервер. Праверце паведамленне аб апрацоўцы на кожным інструменце перад выбарам файла.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "Зашыфраваныя, пашкоджаныя, вялікія альбо непадтрымоўваныя файлы могуць не апрацавацца. Паспрабуйце падтрымоўваны фармат або меншы дакумент. Захоўвайце арыгінал.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Рэдагаванне можа прывесці да несапраўднасці існуючага лічбавага подпісу. Захоўвайце падпісаны арыгінал. Бачны подпіс не з'яўляецца подпісам сертыфіката.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Выкарыстоўвайце OCR для дакументаў, якія складаюцца толькі з малюнкаў. Праверце распазнаны тэкст; распазнаванне і макет не гарантуюцца.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Дакументы, абароненыя паролем, і вельмі вялікія файлы могуць не падтрымлівацца. Рэдагаванне або перабудова PDF можа зрабіць існуючыя лічбавыя подпісы несапраўднымі альбо змяніць функцыі ўзроўню дакумента.",
+    "PDF password if required": "Пароль PDF, калі патрабуецца",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Прастакутнікі замалёўкі (намалюйце ніжэй або выкарыстоўвайце JSON; працэнты ад верхняга левага кута)",
+    "Correction angle (-15 to 15; blank = auto)": "Вугал карэкцыі (ад -15 да 15; пуста = аўтаматычна)",
+    "PDF opening password": "Пароль для адкрыцця PDF",
+    "Printing": "Друкуючы",
+    "Page assembly": "Зборка старонак",
+    "Text and image extraction": "Выманне тэксту і малюнкаў",
+    "Attachment keys to remove (select below or JSON)": "Ключы ўкладанняў для выдалення (выберыце ніжэй або JSON)",
+    "PDF/A profile": "Профіль PDF/A",
+    "PDF/UA profile": "Профіль PDF/UA",
+    "Step": "Крок",
+    "Skip": "Прапусціць",
+    "Reverse pages": "Правярнуць старонкі",
+    "Rotate 90°": "Павярнуць на 90°",
+    "Rotate 180°": "Павярнуць на 180°",
+    "Rotate 270°": "Павярнуць на 270°",
+    "Remove annotations": "Выдаліць анатацыі",
+    "Remove metadata": "Выдаліць метаданыя",
+    "Save layer visibility": "Захаваць бачнасць слаёў",
+    "Layer states (select below or provide JSON)": "Станы слаёў (выберыце ніжэй або падайце JSON)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Выберыце роўна адзін неподпісаны PDF і адзін сертыфікат P12/PFX. Без даверанай часовай міткі і праверкі публічнага даверу. Захавайце арыгінал.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "Файлы застаюцца ў гэтым браўзеры. Капіраванне старонак можа змяніць функцыі дакумента і прывесці да несапраўднасці лічбавых подпісаў. Захавайце арыгінал.",
+    "Remove JavaScript": "Выдаліць JavaScript",
+    "Remove attachments": "Выдаліць укладанні",
+    "Remove links and external actions": "Выдаліць спасылкі і знешнія дзеянні",
+    "Remove structure tree": "Выдаліць дрэва структуры",
+    "Remove MarkInfo": "Выдаліць MarkInfo",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Аб’яднаць бачныя слаі і выдаліць шрыфты (перабудова толькі з выявамі)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "Дадатковая поўная візуальная перабудова выдаляе ўсе схаваныя слаі, тэкст і структуры дакумента; магчымасць пошуку тэксту губляецца. Пакіньце выбранымі ўсе васем опцый ачысткі. Замест гэтага выкарыстоўвайце «Перавесці шрыфт у контуры» для вектарных контураў.",
+    "Confirm image-only output if visual rebuild is selected": "Пацвердзіце вывад толькі з выявамі, калі выбрана візуальная перабудова",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Выкарыстоўвайце дакументы, якія вам належаць або на апрацоўку якіх вы маеце паўнамоцтвы. Не загружайце супрацьпраўныя матэрыялы, не выкарыстоўвайце службу не па назначэнні і не спрабуйце перашкаджаць іншым карыстальнікам.",
+    "Processing and privacy": "Апрацоўка і канфідэнцыяльнасць",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Праверце паведамленне аб апрацоўцы для кожнага інструмента перад выбарам файла. Лакальная апрацоўка застаецца ў браўзеры; сервернае пераўтварэнне патрабуе адпраўкі выбранага файла нашай службе.",
+    "Review your results": "Праверце свае вынікі",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Захоўвайце арыгінальныя дакументы і правярайце кожны вынік перад тым, як разлічваць на яго. Пераўтварэнне, рэдагаванне і перабудова могуць змяніць макет, даступнасць, подпісы або функцыі дакумента.",
+    "Service availability": "Даступнасць службы",
+    "Open-source components and licensing": "Кампаненты з адкрытым зыходным кодам і ліцэнзаванне",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools выкарыстоўвае незалежна распрацаваны код прыкладання і староннія кампаненты паводле іх адпаведных ліцэнзій. Паведамленні аб кампанентах не перадаюць права ўласнасці на старонняе праграмнае забеспячэнне.",
+    "Home": "Галоўная",
+    "Get started": "Пачаць",
+    "No account required": "Уліковы запіс не патрэбны",
+    "Most tools run locally": "Большасць інструментаў працуе лакальна",
+    "Why choose WWKNOW PDF?": "Чаму WWKNOW PDF?",
+    "130 document tools": "130 інструментаў для дакументаў",
+    "Use the tool processing notice to distinguish local and server conversion.": "Глядзіце апісанне апрацоўкі, каб адрозніць лакальную і серверную канвертацыю.",
+    "Popular Tools": "Папулярныя інструменты",
+    "Edit & Annotate": "Рэдагаванне і анатацыі",
+    "Convert to PDF": "Канвертаванне ў PDF",
+    "Convert from PDF": "Канвертаванне з PDF",
+    "Organize & Manage": "Арганізацыя і кіраванне",
+    "Optimize & Repair": "Аптымізацыя і аднаўленне",
+    "Secure PDF": "Бяспека PDF",
+    "Batch processing": "Пакетная апрацоўка",
+    "File preview": "Папярэдні прагляд файлаў",
+    "Document protection": "Абарона дакументаў",
+    "Your privacy and document security": "Ваша прыватнасць і бяспека дакументаў",
+    "Supported document formats": "Падтрыманыя фарматы дакументаў",
+    "Is WWKNOW PDF free?": "Ці бясплатны WWKNOW PDF?",
+    "Does it work on Mac, Windows and mobile?": "Ці працуе на Mac, Windows і тэлефонах?",
+    "How does WWKNOW PDF address GDPR and privacy?": "Як улічваюцца GDPR і прыватнасць?",
+    "Do you store or track files?": "Ці захоўваеце або адсочваеце файлы?",
+    "What makes WWKNOW PDF different?": "Чым адрозніваецца WWKNOW PDF?",
+    "How does browser processing protect files?": "Як апрацоўка ў браўзеры абараняе файлы?",
+    "Do you use cookies or analytics?": "Ці выкарыстоўваеце cookie або аналітыку?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Выкарыстоўвайце сучасны браўзер. Некаторыя інструменты залежаць ад яго магчымасцей і памяці.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Глядзіце палітыку прыватнасці. Мы не заяўляем аб незалежнай сертыфікацыі адпаведнасці.",
+    "No Signups": "Без рэгістрацыі",
+    "Unlimited Use": "Неабмежаванае выкарыстанне",
+    "Works Offline": "Працуе афлайн",
+    "Used by companies and people working at": "Выкарыстоўваюць кампаніі і супрацоўнікі",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC распрацоўвае інструменты для апрацоўкі PDF і канвертавання фарматаў.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Гэтыя ўмовы дзейнічаюць для інструментаў WWKNOW LLC. Функцыі могуць змяняцца.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Дзейнічаюць абмежаванні файлаў, фарматаў, рэсурсаў і запытаў. Падчас абслугоўвання сэрвіс можа быць недаступны. Абавязковыя законныя правы захоўваюцца.",
+    "The tools are currently free to use. File and resource limits apply.": "Інструменты цяпер бясплатныя з абмежаваннямі файлаў і рэсурсаў.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Лакальныя інструменты PDF і OCR апрацоўваюць выбраныя файлы ў вашым браўзеры. Інструменты для працы з Office, фарматаваным тэкстам, электроннай поштай, электроннымі кнігамі, HEIC, XPS, экспарту вектараў і адпаведнасці PDF адпраўляюць файл на наш ізаляваны серверны канвэртар для часовай апрацоўкі. Мы наўмысна не захоўваем файлы пераўтварэння пасля апрацоўкі; інфраструктура можа захоўваць звычайныя журналы доступу. Перавага тэмы захоўваецца ў браўзеры. Cloudflare можа забяспечваць вымярэнне трафіку.",
+    "The Privacy-First": "Прыватнасць перадусім:",
+    "PDF Toolkit": "інструменты PDF",
+    "The Privacy-First PDF Toolkit": "Прыватнасць перадусім: інструменты PDF",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "Інструменты PDF для арганізацыі, рэдагавання і канвертавання дакументаў з увагай да прыватнасці. Большасць працуе ў браўзеры, некаторыя пераўтварэнні — на серверы. Без рэгістрацыі.",
+    "No files selected": "Файлы не выбраны",
+    "Selected files: %n%": "Выбрана файлаў: %n%",
+    "Privacy comes first.": "Прыватнасць перадусім.",
+    "Protect your information": "Абарона вашай інфармацыі",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Большасць інструментаў працуе лакальна, некаторыя выкарыстоўваюць сервер. Гэта інфармацыя пра законы, а не заява аб адпаведнасці.",
+    "Protects personal data and privacy in the European Union.": "Абарона асабістых даных у ЕС.",
+    "Provides California residents with rights concerning their personal information.": "Правы жыхароў Каліфорніі адносна асабістай інфармацыі.",
+    "Sets safeguards for protected health information in the United States.": "Абарона медыцынскай інфармацыі ў ЗША."
+  },
+  "runtime": {
+    "Choose…": "Выбраць…",
+    "Move up": "Перамясціць уверх",
+    "Move down": "Перамясціць уніз",
+    "Remove": "Выдаліць",
+    "Unsupported file type.": "Тып файла не падтрымліваецца.",
+    "Uploading for server conversion…": "Запампоўванне для пераўтварэння на серверы…",
+    "Processing locally…": "Лакальная апрацоўка…",
+    "Processing ": "Апрацоўка ",
+    "Download result": "Спампаваць вынік",
+    "Done. Your file is ready.": "Гатова. Ваш файл падрыхтаваны.",
+    "Unable to process: ": "Не ўдалося апрацаваць: ",
+    "Page": "Старонка",
+    "Edit": "Рэдагаваць",
+    "Previous": "Папярэдняя",
+    "Next": "Наступная",
+    "Ready": "Гатова",
+    "Import PDFs": "Імпартаваць PDF",
+    "Blank page": "Пустая старонка",
+    "Select all": "Выбраць усё",
+    "Deselect": "Зняць выбар",
+    "Rotate left": "Павярнуць налева",
+    "Rotate right": "Павярнуць направа",
+    "Duplicate": "Дубліраваць",
+    "Delete": "Выдаліць",
+    "Undo": "Адмяніць",
+    "Redo": "Паўтарыць",
+    "Reset": "Скінуць",
+    "Download selected": "Спампаваць выбранае",
+    "Split selected": "Падзяліць выбранае",
+    "Export PDF": "Экспартаваць PDF",
+    "Text color": "Колер тэксту",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Існыя палі форм: рэдагуйце падтрыманыя значэнні ніжэй. Толькі лацінскі тэкст ASCII.",
+    "No AcroForm fields found.": "Палі AcroForm не знойдзены.",
+    "Click the preview to place the top-left corner of the overlay.": "Націсніце на папярэдні прагляд, каб размясціць верхні левы вугал накладання.",
+    "The selected compliance check passed. Download the result.": "Абраная праверка адпаведнасці пройдзена. Спампуйце вынік.",
+    "The document is not compliant. Download the report to review the findings.": "Дакумент не адпавядае патрабаванням. Спампуйце справаздачу для прагляду вынікаў.",
+    "CMS integrity matched. Certificate trust is not checked.": "Цэласнасць CMS пацверджана. Давер да сертыфіката не правяраецца.",
+    "Download the report: integrity not established.": "Спампуйце справаздачу: цэласнасць не пацверджана.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Змяніце стандартную бачнасць ніжэй. Змест схаваных слаёў застаецца ў PDF.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Дакумент не мае рэдагаванай стандартнай канфігурацыі слаёў. Можна экспартаваць справаздачу праверкі.",
+    "locked": "заблакавана",
+    "Add text to queue": "Дадаць тэкст у чаргу",
+    "Cancel item edit": "Скасаваць рэдагаванне",
+    "Clear queued text": "Ачысціць чаргу тэксту",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Націсніце на папярэдні прагляд PDF, каб размясціць тэкст, затым дадайце яго ў чаргу. Элементы чаргі экспартуюцца разам. Калі чарга пустая, бягучы тэкст дадаецца адзін раз. Існы тэкст PDF не замяняецца.",
+    "Update selected item": "Абнавіць выбраны элемент",
+    "No named attachments.": "Няма далучэнняў з назвамі.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Перацягніце прамавугольнікі на канфідэнцыйны змест. Усе старонкі стануць выявамі; праверце экспартаваны дакумент.",
+    "Undo last rectangle": "Скасаваць апошні прамавугольнік",
+    "Typed signature": "Набраны подпіс",
+    "Draw signature": "Намаляваць подпіс",
+    "Upload signature image": "Запампаваць выяву подпісу",
+    "Signature appearance": "Выгляд подпісу",
+    "Draw your signature here": "Намалюйце подпіс тут",
+    "Clear signature": "Ачысціць подпіс",
+    "Choose signature image": "Выбраць выяву подпісу",
+    "Signature preview": "Папярэдні прагляд подпісу",
+    "Signature width (% of page)": "Шырыня подпісу (% старонкі)",
+    "Insert after page": "Уставіць пасля старонкі",
+    "Reset the page list? You can undo this.": "Скінуць спіс старонак? Гэта можна скасаваць.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Накладанне на бягучай старонцы (каардынаты ў пунктах PDF ад ніжняга левага вугла непавернутай старонкі). Існы тэкст не замяняецца.",
+    "Text / typed signature / stamp": "Тэкст / набраны подпіс / штамп",
+    "Size": "Памер",
+    "Color": "Колер",
+    "Image width": "Шырыня выявы",
+    "Image height": "Вышыня выявы",
+    "Image or signature file": "Файл выявы або подпісу",
+    "Add text": "Дадаць тэкст",
+    "Add image or signature": "Дадаць выяву або подпіс",
+    "Import PDFs to begin.": "Імпартуйце PDF, каб пачаць.",
+    "Select page ": "Выбраць старонку ",
+    "Page ": "Старонка "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word у PDF",
+      "description": "Пераўтварыце DOCX, DOC, DOTX на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel у PDF",
+      "description": "Пераўтварыце XLSX, XLS, XLTX на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint у PDF",
+      "description": "Пераўтварыце PPTX, PPT, PPS, POTX, PPSX на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT у PDF",
+      "description": "Пераўтварыце ODT, OTT, FODT на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS у PDF",
+      "description": "Пераўтварыце ODS, OTS, FODS на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP у PDF",
+      "description": "Пераўтварыце ODP, OTP, FODP на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "Малюнак OpenDocument у PDF",
+      "description": "Пераўтварыце ODG, OTG, FODG на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages у PDF",
+      "description": "Пераўтварыце PAGES на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца. Падтрымліваюцца толькі сучасныя аднафайлавыя ZIP-пакеты iWork.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers у PDF",
+      "description": "Пераўтварыце NUMBERS на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца. Падтрымліваюцца толькі сучасныя аднафайлавыя ZIP-пакеты iWork.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote у PDF",
+      "description": "Пераўтварыце KEY на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца. Падтрымліваюцца толькі сучасныя аднафайлавыя ZIP-пакеты iWork.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect у PDF",
+      "description": "Пераўтварыце WPD на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher у PDF",
+      "description": "Пераўтварыце PUB на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio у PDF",
+      "description": "Пераўтварыце VSD, VSDX на нашым ізаляваным серверы. Максімум 20 МБ. Праверце шрыфты і макет: складаныя або непадтрыманыя варыянты могуць не апрацавацца.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF у PDF",
+      "description": "Пераўтварыце RTF у PDF з дапамогай LibreOffice на нашым серверы; шрыфты і макет могуць адрознівацца. Максімум 20 МБ.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV у PDF",
+      "description": "Пераўтварыце CSV у PDF з дапамогай LibreOffice на нашым серверы; шрыфты і макет могуць адрознівацца. Максімум 20 МБ.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Тэкст у PDF",
+      "description": "Пераўтварыце TXT у PDF з дапамогай LibreOffice на нашым серверы; шрыфты і макет могуць адрознівацца. Максімум 20 МБ.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG у PDF",
+      "description": "Аб’яднайце выявы JPEG у адзін дакумент PDF.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG у PDF",
+      "description": "Аб’яднайце выявы PNG у адзін дакумент PDF.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP у PDF",
+      "description": "Пераўтварыце выявы WebP у PDF, па адной выяве на старонку.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP у PDF",
+      "description": "Пераўтварыце выявы BMP у PDF, па адной выяве на старонку.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF у JPG",
+      "description": "Пераўтварыце старонкі PDF у выявы JPEG у архіве ZIP.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF у PNG",
+      "description": "Пераўтварыце старонкі PDF у выявы PNG у архіве ZIP.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF у WebP",
+      "description": "Пераўтварыце старонкі PDF у выявы WebP у архіве ZIP.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF у BMP",
+      "description": "Пераўтварайце старонкі PDF у несціснутыя 24-бітныя выявы BMP у архіве ZIP.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB у PDF",
+      "description": "Пераўтварайце кнігі EPUB у PDF з макетам раздзелаў і выявамі.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 у PDF",
+      "description": "Пераўтварайце кнігі FictionBook у PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI у PDF",
+      "description": "Пераўтварайце падтрыманыя кнігі MOBI без DRM у PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS у PDF",
+      "description": "Пераўтварайце дакументы XPS і OpenXPS у PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC у PDF",
+      "description": "Пераўтварайце выявы HEIC і HEIF у PDF на ізаляваным канвертары.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Выявы ў PDF",
+      "description": "Аб’яднайце выявы JPEG і PNG у адзін PDF.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Тэкст у контуры",
+      "description": "Перабудоўвайце тэкст PDF у вектарныя контуры. Пошук тэксту, спасылкі і формы могуць быць страчаны.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF у SVG",
+      "description": "Экспартуйце кожную старонку PDF у SVG у архіве ZIP, па магчымасці захоўваючы вектарныя контуры.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works у PDF",
+      "description": "Пераўтварайце падтрыманыя дакументы Microsoft Works на нашым ізаляваным серверы.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "Электронная пошта ў PDF",
+      "description": "Пераўтварайце тэкст і загалоўкі лістоў EML і MSG у PDF. Выбірайце фармат паперы, паказ CC/BCC і спіса далучэнняў.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "Аб’яднаць PDF",
+      "description": "Аб’яднайце некалькі файлаў PDF у выбраным парадку.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "Падзяліць PDF",
+      "description": "Раздзяліце старонкі на асобныя файлы PDF у архіве ZIP.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Выняць старонкі",
+      "description": "Стварыце новы PDF з выбраных старонак або дыяпазонаў.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Выдаліць старонкі",
+      "description": "Выдаліце выбраныя старонкі з PDF.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Пераўпарадкаваць старонкі",
+      "description": "Стварыце PDF у зададзеным вамі парадку старонак.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Адваротны парадак старонак",
+      "description": "Змяніце парадак усіх старонак PDF на адваротны.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "Павярнуць PDF",
+      "description": "Павярніце старонкі на 90, 180 або 270 градусаў.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Дадаць пустую старонку",
+      "description": "Дадайце ў канец пустую старонку памерам з апошнюю.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Нумары старонак",
+      "description": "Дадайце нумары па цэнтры ўнізе кожнай старонкі.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "Пачаргова аб’яднаць PDF",
+      "description": "Чаргуйце старонкі двух або больш PDF, захоўваючы астатнія старонкі.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "Абрэзаць палі PDF",
+      "description": "Змяніце бачную рамку абрэзкі кожнай старонкі. Схаваны змест застаецца; гэта не бяспечнае выдаленне.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Некалькі старонак PDF на аркушы",
+      "description": "Размясціце 2 або 4 старонкі на аркушы. Інтэрактыўныя формы і анатацыі не захоўваюцца.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "Змяніць памер старонак PDF",
+      "description": "Дапасуйце змест да A4, Letter або A3 з захаваннем прапорцый. Формы і анатацыі не захоўваюцца.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "Павярнуць PDF на адвольны вугал",
+      "description": "Павярніце змест старонак на адвольны вугал і дапасуйце да новай старонкі. Формы і анатацыі не захоўваюцца.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "Падзяліць старонкі PDF",
+      "description": "Падзяліце кожную старонку на дзве паловы па гарызанталі або вертыкалі. Абрэзаны зыходны змест можа заставацца даступным для вымання.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "Спуск палос буклета PDF",
+      "description": "Размясціце старонкі для брашуры са сшываннем па згібе на альбомных аркушах A4.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Нумарацыя Bates",
+      "description": "Дадайце паслядоўныя нумары дакументаў з неабавязковым прэфіксам і пачатковымі нулямі.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "Аб’яднаць PDF у адну доўгую старонку",
+      "description": "Размясціце старонкі PDF вертыкальна на адной старонцы. Формы і анатацыі не захоўваюцца.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Выдаліць візуальна пустыя старонкі PDF",
+      "description": "Выдаліце белыя пры візуалізацыі старонкі без вынятага тэксту і анатацый. Схаваны змест можа прысутнічаць; захавайце арыгінал і праверце вынік.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "Задаць меткі старонак PDF",
+      "description": "Замяніце лагічныя меткі старонак стылем нумарацыі, прэфіксам і пачатковым нумарам. Бачны змест не змяняецца.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF у тэкст",
+      "description": "Выміце ўбудаваны тэкст; адсканаваныя старонкі патрабуюць OCR.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF у JSON для ШІ",
+      "description": "Экспартуйце тэкст і нумары старонак у структураваны JSON для працоўных працэсаў ШІ.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Рэдагаваць метаданыя",
+      "description": "Змяніце назву PDF, аўтара, тэму і ключавыя словы.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Прагляд метаданых",
+      "description": "Праверце асноўныя метаданыя дакумента і колькасць старонак.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Памеры старонак",
+      "description": "Экспартуйце памеры старонак у пунктах і міліметрах.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "Зрабіць формы PDF статычнымі",
+      "description": "Пераўтварыце інтэрактыўныя палі форм PDF у статычны змест старонак.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF у ZIP",
+      "description": "Спакуйце PDF у архіў ZIP без змены іх байтаў. Аднолькавыя назвы адрозніваюцца.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "Растрызаваць PDF",
+      "description": "Ператварыце кожную старонку ў выяву ў PDF; тэкст для пошуку і інтэрактыўныя формы не захоўваюцца.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Тэкставы вадзяны знак",
+      "description": "Накладзіце тэкст вадзянога знака ў сістэмах пісьма, якія падтрымлівае браўзер. Дададзены знак з’яўляецца выявай.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "Сціснуць PDF",
+      "description": "Аптымізуйце структуру PDF або выкарыстоўвайце сцісканне выяў са стратамі. Рэжым выяў выдаляе тэкст для пошуку і формы.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF у Word",
+      "description": "Стварыце DOCX з прыблізнай рэдагаванай разметкай тэксту, простым тэкстам або старонкамі-выявамі. Складаныя макеты, арыгінальныя шрыфты і рэдагаваная графіка не аднаўляюцца. Без OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Дадаць верхні і ніжні калантытулы",
+      "description": "Накладзіце шматмоўны тэкст калантытулаў са шрыфтамі браўзера. Тэкст візуалізуецца як выява.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Выдаліць метаданыя дакумента",
+      "description": "Выдаліце слоўнік інфармацыі дакумента і метаданыя XMP каталога. Гэта не поўная ачыстка прыватных даных.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "Выдаліць анатацыі PDF",
+      "description": "Выдаліце анатацыі старонак, у тым ліку каментарыі і спасылкі, акрамя віджэтаў форм. Віджэты захоўваюцца. Гэта не бяспечнае выдаленне зместу.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "Абараніць PDF паролем",
+      "description": "Зашыфруйце PDF з AES-256 і асобнымі паролямі карыстальніка і ўладальніка.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "Разблакаваць PDF паролем",
+      "description": "Выдаліце шыфраванне дазволенага PDF з правільным паролем.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "Аптымізаваць PDF для інтэрнэту",
+      "description": "Лінеарызуйце PDF для паступовай загрузкі; памер файла можа павялічыцца.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "Аднавіць структуру PDF",
+      "description": "Паспрабуйце аднавіць структуру PDF; моцна пашкоджаныя файлы могуць быць неаднаўляльнымі.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "Адсканаваны PDF у тэкст (OCR)",
+      "description": "Распазнайце тэкст адсканаваных старонак і экспартуйце яго. Не стварае PDF з магчымасцю пошуку.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Выява ў тэкст (OCR)",
+      "description": "Распазнайце тэкст у JPG і PNG з лакальнымі мадэлямі OCR.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Зрабіць адсканаваны PDF даступным для пошуку",
+      "description": "Перабудуйце адсканаваныя старонкі з тэкставымі слаямі OCR. Формы, подпісы і вектарны змест могуць змяніцца.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Выява ў PDF з пошукам",
+      "description": "Пераўтварыце JPG або PNG у PDF з тэкставым слоем OCR для пошуку.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "Табліцы PDF у CSV",
+      "description": "Выміце выраўнаваныя радкі тэксту з тэкставых PDF. Без OCR і аднаўлення аб’яднаных ячэек. Праверце ўсе вынікі. Значэнні, падобныя да формул, экраніруюцца для бяспекі электронных табліц.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "Табліцы PDF у Excel",
+      "description": "Экспартуйце выраўнаваныя радкі тэксту ў рэдагаваныя аркушы XLSX. Значэнні з’яўляюцца тэкстам, а не формуламі; арыгінальнае афармленне і складаныя табліцы не аднаўляюцца. Праверце вынік.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "Дадаць тэкст у PDF",
+      "description": "Размясціце некалькі тэкставых накладанняў на старонках, наладзьце пазіцыю, памер і колер, праглядзіце і экспартуйце іх разам. Існы тэкст не замяняецца.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Дадаць бачны подпіс",
+      "description": "Набярыце, намалюйце або запампуйце выяву подпісу і размясціце на старонцы PDF. Гэта не лічбавы подпіс на аснове сертыфіката.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "Дадаць штампы PDF",
+      "description": "Размясціце бачны ўласны штамп на выбранай старонцы.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "Стварыць палі форм PDF",
+      "description": "Дадайце тэкставыя палі і сцяжкі з дапамогай каардынат старонкі.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "Запоўніць формы PDF",
+      "description": "Чытайце і запаўняйце існыя палі AcroForm. XFA і складаныя дынамічныя формы не падтрымліваюцца.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "Далучыць файлы да PDF",
+      "description": "Спачатку выберыце PDF, потым файлы для ўбудоўвання як далучэнняў.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "Выняць далучэнні PDF",
+      "description": "Спампуйце ўбудаваныя далучэнні ў ZIP.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "Стварыць закладкі PDF",
+      "description": "Стварыце закладкі верхняга ўзроўню ў PDF без існай структуры закладак.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "Тэкст і каардынаты PDF у JSON",
+      "description": "Экспартуйце памеры старонак і пазіцыі ўбудаванага тэксту ў структураваны JSON. Без OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "Тэкст PDF у Markdown",
+      "description": "Экспартуйце ўбудаваны тэкст з раздзеламі па старонках і экраніраванымі сімваламі Markdown. Без аднаўлення макета і загалоўкаў.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Выняць убудаваныя выявы PDF",
+      "description": "Экспартуйце падтрыманыя дэкадаваныя растравыя выявы ў PNG. Вектарныя аб’екты і складаныя маскі не ўключаюцца.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF у TIFF",
+      "description": "Візуалізуйце кожную старонку PDF як несціснуты RGB TIFF у архіве ZIP.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "Інвертаваць колеры PDF",
+      "description": "Інвертуйце колеры візуалізаваных старонак. Вынік у выглядзе выяў без рэдагаванага тэксту, форм і подпісаў.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF у адценні шэрага",
+      "description": "Пераўтварыце візуалізаваныя старонкі ў PDF з выявамі ў адценнях шэрага.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "Наладзіць яркасць і кантраст PDF",
+      "description": "Наладзьце яркасць і кантраст візуалізаваных старонак. Вынік складаецца з выяў.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "Скараціць узроўні колеру PDF",
+      "description": "Скараціце ўзроўні RGB візуалізацыі для стварэння PDF з выяў.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Манахромны эфект сканавання PDF",
+      "description": "Пераўтварыце візуалізаваныя старонкі ў кантрасныя манахромныя выявы. Штучныя пазнакі і пячаткі не дадаюцца.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "Візуальна параўнаць старонкі PDF",
+      "description": "Параўнайце два PDF і спампуйце справаздачу з вылучанымі змененымі пікселямі. Не параўноўвае сэнс або подпісы.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "Дадаць колер фону PDF",
+      "description": "Размясціце колер за незафарбаванымі ўчасткамі старонкі. Існы непразрысты фон застаецца. Формы і анатацыі не захоўваюцца.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "Дадаць выяву ў PDF",
+      "description": "Спачатку выберыце PDF, потым адзін JPG або PNG і размясціце выяву на старонцы.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF у PDF (базавыя фарматы)",
+      "description": "Пераўтварыце 8-бітныя несціснутыя або PackBits TIFF у адценнях шэрага/RGB. Іншыя кадаванні і павернутыя TIFF не падтрымліваюцца.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "Статычны SVG у PDF",
+      "description": "Растрызуйце аўтаномныя фігуры і тэкст SVG. Знешнія рэсурсы, скрыпты, CSS і непадтрыманыя элементы адхіляюцца.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "Комікс CBZ у PDF",
+      "description": "Пераўтварыце да 50 выяў JPG, PNG або WebP у CBZ у натуральным парадку назваў файлаў.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF у PDF (першы кадр)",
+      "description": "Стварыце PDF з першага дэкадаванага кадра GIF. Анімацыя не захоўваецца.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF у PDF",
+      "description": "Пераўтварыце выяву AVIF дэкадарам браўзера. Патрэбна падтрымка браўзера.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "JSON-крыніца ў PDF",
+      "description": "Фарматаваць JSON-крыніцу без змены лікавых літаралаў, затым канвертаваць у PDF на нашым серверы. Толькі UTF-8; макс. 2 МБ.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "XML-крыніца ў PDF",
+      "description": "Друкаваць правераную XML-крыніцу як PDF на нашым серверы. DTD і знешнія сутнасці адхіляюцца. Толькі UTF-8; макс. 2 МБ.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown у PDF (базавае фарматаванне)",
+      "description": "Пераўтварайце загалоўкі, спісы, абзацы і блокі кода праз наш сервер. Іншы сінтаксіс Markdown застаецца літаральным; без аддаленых малюнкаў. UTF-8, макс. 2 МБ.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF у PowerPoint (слайды-малюнкі)",
+      "description": "Экспартуйце старонкі PDF як слайды-малюнкі ў рэальны файл PPTX. Тэкст і асобныя аб'екты не рэдагуюцца.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Уставіць клікабельны змест PDF",
+      "description": "Устаўляйце старонкі зместу на пачатку дакумента са спасылкамі на арыгінальныя старонкі. Назвы запісаў падтрымліваюць лацінскі ASCII.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "Экспарт значэнняў форм PDF",
+      "description": "Экспартуйце існуючыя імёны палёў AcroForm, падтрымоўваныя значэнні і параметры як JSON.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Выдаліць названыя ўкладанні PDF",
+      "description": "Выдаліце індэкс названых укладанняў дакумента. Убудаваныя патокі і іншыя звязаныя файлы могуць застацца; гэта не бяспечнае выдаленне.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "Праверыць структуру PDF",
+      "description": "Запусціце структурныя праверкі QPDF і спачынайце дыягнастычную справаздачу. Гэта не паслуга праверкі на шкоднаснае ПЗ ці падпісы.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "Цэнзураваць вобласці PDF (перабудова растра)",
+      "description": "Малюйце прамавуготнікі над канфідэнцыяльным кантэнтам і перабудоўвайце ўсе старонкі як выявы. Арыгінальныя тэкставыя пласты, укладанні, формы і подпісы не захоўваюцца. Праглядайце кожную экспартаваную старонку перад абагульваннем.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Выпраўленне нахілу сканаванага PDF",
+      "description": "Ацэніце невялікі нахіл радкоў тэксту або ўвядзіце кут карэкцыі, затым перабудуйце старонкі-выявы. Слабкія аўтаматычныя ацэнкі прапускаюцца.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "Усталяванне правоў выкарыстання PDF",
+      "description": "Прымяніце шыфраванне AES-256 і сцягі дазволаў на друк, рэдагаванне і выманне да нечыранага PDF. Выкананне залежыць ад праграмы для чытання PDF.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "Выбарачнае выдаленне ўкладанняў PDF",
+      "description": "Спіс пазначаных убудаваных укладанняў і выдаленне выбраных запісаў з дапамогай QPDF. Звязаныя патокі могуць застацца; гэта не бяспечнае сціранне.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "Канвертаванне PDF у PDF/A",
+      "description": "Канвертуйце ў абраны профіль PDF/A на нашым ізаляваным серверы і пераправерце перад спампоўваннем. Захавайце арыгінал. Макс. 20 МБ.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "Праверка PDF/A",
+      "description": "Спадгрузіце PDF на наш ізаляваны сервер для праверкі абранага профілю PDF/A. Гэта не незалежная сертыфікацыя. Макс. 20 МБ.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "Зрабіць PDF даступным (PDF/UA)",
+      "description": "Выпраўце PDF да стандартў PDF/UA-1 або PDF/UA-2, затым праверце вынік. Аўтаматызаванае тэгаванне не можа ствараць дакладныя апісанні малюнкаў або гарантаваць даступнасць; спампоўвайце толькі тады, калі рухавік пацвердзіць адпаведнасць.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "Праверка даступнасці PDF (PDF/UA)",
+      "description": "Праверце PDF на адпаведнасць PDF/UA-1 або PDF/UA-2 і спампуйце падрабязную справаздачу. Аўтаматызаваная праверка з'яўляецца тэхнічным кантролем, а не заменай для чалавечага агляду даступнасці.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Праверка электроннага рахунка-фактуры PDF Factur-X",
+      "description": "Праверце гібрыдны рахунак-фактуру PDF Factur-X, уключаючы яго архіўныя правілы PDF/A-3b і ўбудаваныя даныя рахунка-фактуры XML. Гэта правярае фармат дакумента, а не падатковае прыняцце або сапраўднасць рахунка-фактуры.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "Выманне табліц з PDF",
+      "description": "Вымайце выраўнаваныя тэкставыя радкі ў CSV, JSON ці Markdown. Праверце меркаваныя слупкі; сканы і складаныя аб'яднаныя табліцы не падтрымліваюцца.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "Паслядоўны працоўны працэс PDF",
+      "description": "Ланцужок падтрымоўваных лакальных аперацый з PDF у зададзеным парадку і спампоўванне канчатковага PDF. Захоўвайце арыгінал; змены могуць зрабіць подпісы несапраўднымі.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "Бачнасць слаёў PDF",
+      "description": "Прагляд груп дадатковага змесціва PDF, змяненне бачнасці слаёў па змаўчанні або экспарт справаздачы ў фармаце JSON. Схаванае змесціва застаецца ў дакуменце. Заблакіраваныя, аўтаматычныя і неадназначныя канфігурацыі абмежаваныя.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "Падпісанне PDF сертыфікатам (PAdES)",
+      "description": "Лакальнае падпісанне непадпісанага PDF сертыфікатам P12/PFX з выкарыстаннем PAdES B-B. Без перадачы сертыфікатам на сервер і даверанай часовай міткі; давер да сертыфікату не ўсталёўваецца.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "Праверка цэласнасці подпісу PDF",
+      "description": "Праверка аднаго аддзеленага подпісу CMS, які ахоплівае ўвесь бягучы PDF. Экспарт справаздачы; давер да сертыфіката, адкліканне, часовыя міткі і інкрэментальныя змены не ацэньваюцца.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": " PSD у PDF",
+      "description": "Пераўтварэнне падтрымоўванага 8-бітнага кампазітнага вываду PSD у PDF на нашым ізаляваным серверы (макс. 20 МБ). Рэдагуемыя слаі не захоўваюцца.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "Выдаленне абмежаванняў PDF",
+      "description": "Выдаленне шыфравання і абмежаванняў выкарыстання з дапамогай пароля ўладальніка дакумента. Файлы застаюцца ў гэтым браўзеры.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "Шматфункцыянальны інструмент PDF",
+      "description": "Імпарт, размяшчэнне, рэдагаванне і экспарт старонак PDF у адной лакальнай працоўнай прасторы.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Змяненне колеру тэксту",
+      "description": "Лакальнае змяненне колераў роднага тэксту PDF. Сканаваныя выявы і графіка не перафарбоўваюцца.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "Санітарыя PDF",
+      "description": "Выберыце функцыі дакумента для лакальнага выдалення. Гэта не гарантуе, што бачны або схаваны тэкст старонкі не змяшчае канфідэнцыйную інфармацыю.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

@@ -1,0 +1,1084 @@
+{
+  "language": "id",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Tentang",
+    "Action": "Tindakan",
+    "All": "Semua",
+    "All PDF tools": "Semua alat PDF",
+    "All tools": "Semua alat",
+    "Allow": "Izinkan",
+    "Annotations": "Anotasi",
+    "Background color": "Warna latar",
+    "Choose files": "Pilih berkas",
+    "Choose files or drop them here": "Pilih atau seret berkas ke sini",
+    "Clear files": "Hapus berkas dari daftar",
+    "Compression mode": "Mode kompresi",
+    "Contact": "Kontak",
+    "Convert": "Konversi",
+    "Dark": "Gelap",
+    "Disallow": "Jangan izinkan",
+    "Document language": "Bahasa dokumen",
+    "Edit & inspect": "Edit dan periksa",
+    "Editing": "Pengeditan",
+    "Find a tool": "Cari alat",
+    "Flatten forms": "Ubah formulir menjadi konten statis",
+    "Footer": "Kaki halaman",
+    "Form filling": "Pengisian formulir",
+    "Full": "Penuh",
+    "Header": "Kepala halaman",
+    "Image quality": "Kualitas gambar",
+    "Include CC and BCC": "Sertakan CC dan BCC",
+    "Include attachment list": "Sertakan daftar lampiran",
+    "Licensing": "Lisensi",
+    "Light": "Terang",
+    "No matching tools.": "Tidak ada alat yang cocok.",
+    "Notice": "Pemberitahuan",
+    "Organize PDF": "Atur PDF",
+    "Output format": "Format keluaran",
+    "Privacy": "Privasi",
+    "System": "Sistem",
+    "Terms": "Ketentuan",
+    "Text color": "Warna teks",
+    "Theme": "Tema",
+    "Watermark text": "Teks tanda air",
+    "ASCII prefix": "Awalan ASCII",
+    "Add page numbers": "Tambahkan nomor halaman",
+    "Approximate editable layout": "Tata letak yang dapat diedit secara perkiraan",
+    "Authorized use": "Penggunaan yang diizinkan",
+    "Black/white threshold (0–255)": "Ambang hitam-putih (0–255)",
+    "Brightness (-100 to 100)": "Kecerahan (-100 hingga 100)",
+    "Browse every available tool.": "Jelajahi semua alat yang tersedia.",
+    "Browser components": "Komponen browser",
+    "Certificate password (not uploaded)": "Kata sandi sertifikat (tidak diunggah)",
+    "Combine, split and organize pages.": "Gabungkan, pisahkan, dan atur halaman.",
+    "Contact WWKNOW": "Hubungi WWKNOW",
+    "Contrast (-100 to 100)": "Kontras (-100 hingga 100)",
+    "Convert PDF, images and office documents.": "Konversi PDF, gambar, dan dokumen perkantoran.",
+    "Counterclockwise angle (-360 to 360)": "Sudut berlawanan arah jarum jam (-360 hingga 360)",
+    "Crop 5% margins": "Pangkas margin 5%",
+    "Distinct owner password": "Kata sandi pemilik terpisah",
+    "Document owner password": "Kata sandi pemilik dokumen",
+    "Everyday PDF work, made simpler.": "Pekerjaan PDF sehari-hari lebih mudah.",
+    "Export inspection report": "Ekspor laporan pemeriksaan",
+    "Find a PDF tool…": "Cari alat PDF…",
+    "Find a tool…": "Cari alat…",
+    "Free online PDF tools": "Alat PDF online gratis",
+    "How to use this tool": "Cara menggunakan alat ini",
+    "Image width (%)": "Lebar gambar (%)",
+    "Label prefix": "Awalan label",
+    "Left / right": "Kiri / kanan",
+    "Left position (%)": "Posisi dari kiri (%)",
+    "Levels per RGB channel (2–16)": "Tingkat per kanal RGB (2–16)",
+    "Lossy image mode": "Mode gambar dengan kehilangan kualitas",
+    "Low resolution": "Resolusi rendah",
+    "Margin on each edge (%)": "Margin pada setiap tepi (%)",
+    "Merge and split PDF": "Gabungkan dan pisahkan PDF",
+    "Metadata and thumbnails": "Metadata dan gambar mini",
+    "Number width": "Lebar angka",
+    "Numbering style": "Gaya penomoran",
+    "Optimize for web": "Optimalkan untuk web",
+    "Overlay text / signature": "Lapisan tambahan teks / tanda tangan",
+    "Terms of use": "Ketentuan penggunaan",
+    "Text size (points)": "Ukuran teks (poin)",
+    "Top / bottom": "Atas / bawah",
+    "Top position (%)": "Posisi dari atas (%)",
+    "Visual image pages (not editable text)": "Halaman berupa gambar (teks tidak dapat diedit)",
+    "Word output mode": "Mode keluaran Word",
+    "Your document workspace": "Ruang kerja dokumen Anda",
+    "PDF conversion tools": "Alat konversi PDF",
+    "PDF editing tools": "Alat pengeditan PDF",
+    "PDF security and privacy tools": "Alat keamanan dan privasi PDF",
+    "PDF tools FAQ": "FAQ alat PDF",
+    "Do files leave my device?": "Apakah berkas meninggalkan perangkat saya?",
+    "Why did a conversion fail?": "Mengapa konversi gagal?",
+    "Will editing preserve a digital signature?": "Apakah pengeditan mempertahankan tanda tangan digital?",
+    "Can scanned PDFs be converted to editable text?": "Dapatkah PDF hasil pemindaian dikonversi menjadi teks yang dapat diedit?",
+    "Processed on your device": "Diproses di perangkat Anda",
+    "Process files": "Proses berkas",
+    "Select the required input files.": "Pilih berkas masukan yang diperlukan.",
+    "Review file order and any tool settings.": "Periksa urutan berkas dan pengaturan alat.",
+    "Process and download the result. Keep the original files.": "Proses dan unduh hasilnya. Simpan berkas asli.",
+    "Related tools": "Alat terkait",
+    "Page numbers / ranges": "Nomor / rentang halaman",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Kosong = semua halaman",
+    "Rotation": "Rotasi",
+    "Render scale": "Skala render",
+    "Title": "Judul",
+    "Author": "Penulis",
+    "Subject": "Subjek",
+    "Keywords (comma-separated)": "Kata kunci (dipisahkan koma)",
+    "Structure only": "Hanya struktur",
+    "Plain editable text": "Teks polos yang dapat diedit",
+    "Paper size": "Ukuran kertas",
+    "Pages per sheet": "Halaman per lembar",
+    "PDF password": "Kata sandi PDF",
+    "Recognition language": "Bahasa pengenalan",
+    "Uploaded to our server for conversion · max 20 MB": "Diunggah ke server kami untuk konversi · maks. 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "Awal kolom opsional (poin PDF; otomatis jika kosong)",
+    "Page number": "Nomor halaman",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Definisi kolom (JSON; koordinat dalam poin dari kiri bawah)",
+    "Field values (JSON; or fill controls below)": "Nilai kolom (JSON; atau isi kontrol di bawah)",
+    "Bookmarks (JSON; page numbers start at 1)": "Markah buku (JSON; nomor halaman mulai dari 1)",
+    "Split direction": "Arah pemisahan",
+    "Starting number": "Nomor awal",
+    "Pixel difference threshold (0–254)": "Ambang perbedaan piksel (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Diunggah ke server kami untuk konversi · maks. 2 MB",
+    "Entries (JSON; original page numbers)": "Entri (JSON; nomor halaman asli)",
+    "Language": "Bahasa",
+    "DOCUMENT TOOLS": "ALAT DOKUMEN",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Pilih alat untuk mengatur, mengonversi, atau mengedit dokumen. Sebagian besar alat berjalan di peramban Anda; alat Office, teks berformat, email, e-book, HEIC, XPS, ekspor vektor, dan kepatuhan PDF mengunggah file ke server kami. Tidak diperlukan akun.",
+    "Choose an editing, annotation or document inspection tool.": "Pilih alat pengeditan, anotasi, atau pemeriksaan dokumen.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Lindungi dokumen, periksa struktur, dan hapus informasi yang dipilih. Simpan yang asli dan tinjau setiap hasil.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Hubungi kami untuk dukungan alat, laporan bug, atau masalah aksesibilitas. Sertakan nama alat dan detail kesalahan; jangan mengirimkan kunci privat, kata sandi, atau dokumen sensitif.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "Sebagian besar alat berjalan secara lokal. Alat Office, teks berformat, dan kepatuhan PDF menggunakan server yang diisolasi. Periksa pemberitahuan pemrosesan pada setiap alat sebelum memilih file.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "File yang terenkripsi, rusak, berukuran besar, atau tidak didukung mungkin gagal. Coba format yang didukung atau dokumen yang lebih kecil. Pertahankan aslinya.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Pengeditan dapat membatalkan tanda tangan digital yang ada. Simpan dokumen asli yang bertandatangan. Tanda tangan yang terlihat bukanlah tanda tangan sertifikat.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Gunakan OCR untuk dokumen yang hanya berisi gambar. Tinjau teks yang dikenali; pengenalan dan tata letak tidak dijamin.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Dokumen yang dilindungi kata sandi dan file yang sangat besar mungkin tidak didukung. Mengedit atau membangun ulang PDF dapat membatalkan tanda tangan digital yang ada atau mengubah fitur tingkat dokumen.",
+    "PDF password if required": "Kata sandi PDF jika diperlukan",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Kotak hitam sensor (gambar di bawah atau gunakan JSON; persentase kiri atas)",
+    "Correction angle (-15 to 15; blank = auto)": "Sudut koreksi (-15 hingga 15; kosong = otomatis)",
+    "PDF opening password": "Kata sandi pembuka PDF",
+    "Printing": "Pencetakan",
+    "Page assembly": "Perakitan halaman",
+    "Text and image extraction": "Ekstraksi teks dan gambar",
+    "Attachment keys to remove (select below or JSON)": "Kunci lampiran yang akan dihapus (pilih di bawah atau JSON)",
+    "PDF/A profile": "Profil PDF/A",
+    "PDF/UA profile": "Profil PDF/UA",
+    "Step": "Langkah",
+    "Skip": "Lewati",
+    "Reverse pages": "Balikkan halaman",
+    "Rotate 90°": "Putar 90°",
+    "Rotate 180°": "Putar 180°",
+    "Rotate 270°": "Putar 270°",
+    "Remove annotations": "Hapus anotasi",
+    "Remove metadata": "Hapus metadata",
+    "Save layer visibility": "Simpan visibilitas layer",
+    "Layer states (select below or provide JSON)": "Status layer (pilih di bawah atau sediakan JSON)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Pilih tepat satu PDF yang belum ditandatangani dan satu sertifikat P12/PFX. Tidak ada stempel waktu tepercaya atau pemeriksaan kepercayaan publik. Simpan dokumen asli Anda.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "File tetap berada di browser ini. Penyalinan halaman dapat mengubah fitur tingkat dokumen dan membatalkan tanda tangan digital. Simpan dokumen asli.",
+    "Remove JavaScript": "Hapus JavaScript",
+    "Remove attachments": "Hapus lampiran",
+    "Remove links and external actions": "Hapus tautan dan tindakan eksternal",
+    "Remove structure tree": "Hapus pohon struktur",
+    "Remove MarkInfo": "Hapus MarkInfo",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Gabungkan lapisan yang terlihat dan hapus font (rekonstruksi khusus gambar)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "Rekonstruksi visual penuh opsional menghapus semua lapisan tersembunyi, teks, dan struktur dokumen; teks yang dapat dicari akan hilang. Pertahankan kedelapan opsi pembersihan tetap dipilih. Gunakan Ubah ke kurva untuk garis besar vektor sebagai gantinya.",
+    "Confirm image-only output if visual rebuild is selected": "Konfirmasikan output khusus gambar jika rekonstruksi visual dipilih",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Gunakan dokumen yang Anda miliki atau berwenang untuk diproses. Jangan mengunggah materi yang melanggar hukum, menyalahgunakan layanan, atau mencoba mengganggu pengguna lain.",
+    "Processing and privacy": "Pemrosesan dan privasi",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Periksa pemberitahuan pemrosesan setiap alat sebelum memilih file. Pemrosesan lokal tetap berada di peramban; konversi server memerlukan pengiriman file yang dipilih ke layanan kami.",
+    "Review your results": "Tinjau hasil Anda",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Simpan dokumen asli dan verifikasi setiap output sebelum mengandalkannya. Konversi, pengeditan, dan rekonstruksi dapat mengubah tata letak, aksesibilitas, tanda tangan, atau fitur dokumen.",
+    "Service availability": "Ketersediaan layanan",
+    "Open-source components and licensing": "Komponen sumber terbuka dan perizinan",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools menggunakan kode aplikasi yang dikembangkan secara independen dan komponen pihak ketiga di bawah lisensi masing-masing. Pemberitahuan komponen tidak mengalihkan kepemilikan perangkat lunak pihak ketiga.",
+    "Home": "Beranda",
+    "Get started": "Mulai sekarang",
+    "No account required": "Tidak perlu akun",
+    "Most tools run locally": "Sebagian besar alat berjalan lokal",
+    "Why choose WWKNOW PDF?": "Mengapa WWKNOW PDF?",
+    "130 document tools": "130 alat dokumen",
+    "Use the tool processing notice to distinguish local and server conversion.": "Periksa pemberitahuan pemrosesan untuk membedakan konversi lokal dan server.",
+    "Popular Tools": "Alat populer",
+    "Edit & Annotate": "Edit dan anotasi",
+    "Convert to PDF": "Konversi ke PDF",
+    "Convert from PDF": "Konversi dari PDF",
+    "Organize & Manage": "Atur dan kelola",
+    "Optimize & Repair": "Optimalkan dan perbaiki",
+    "Secure PDF": "Keamanan PDF",
+    "Batch processing": "Pemrosesan batch",
+    "File preview": "Pratinjau file",
+    "Document protection": "Perlindungan dokumen",
+    "Your privacy and document security": "Privasi dan keamanan dokumen Anda",
+    "Supported document formats": "Format dokumen yang didukung",
+    "Is WWKNOW PDF free?": "Apakah WWKNOW PDF gratis?",
+    "Does it work on Mac, Windows and mobile?": "Apakah berfungsi di Mac, Windows dan ponsel?",
+    "How does WWKNOW PDF address GDPR and privacy?": "Bagaimana GDPR dan privasi ditangani?",
+    "Do you store or track files?": "Apakah file disimpan atau dilacak?",
+    "What makes WWKNOW PDF different?": "Apa yang membedakan WWKNOW PDF?",
+    "How does browser processing protect files?": "Bagaimana pemrosesan browser melindungi file?",
+    "Do you use cookies or analytics?": "Apakah Anda menggunakan cookie atau analitik?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Gunakan browser modern. Beberapa alat bergantung pada kemampuan browser dan memori.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Lihat kebijakan privasi. Kami tidak mengklaim sertifikasi kepatuhan independen.",
+    "No Signups": "Tanpa pendaftaran",
+    "Unlimited Use": "Penggunaan tanpa batas",
+    "Works Offline": "Berfungsi offline",
+    "Used by companies and people working at": "Digunakan oleh perusahaan dan orang yang bekerja di",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC mengembangkan alat dokumen untuk pemrosesan PDF dan konversi format sehari-hari.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Ketentuan ini berlaku untuk alat dokumen WWKNOW LLC. Fitur dapat berubah.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Batas file, format, sumber daya, dan permintaan berlaku. Layanan mungkin tidak tersedia selama pemeliharaan. Hak hukum wajib tidak terpengaruh.",
+    "The tools are currently free to use. File and resource limits apply.": "Alat saat ini gratis dengan batas file dan sumber daya.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Alat PDF dan OCR lokal memproses file yang dipilih di peramban Anda. Office, teks berformat, email, e-book, HEIC, XPS, ekspor vektor, dan alat kepatuhan PDF mengirim file ke konverter server terisolasi kami untuk pemrosesan sementara. Kami tidak sengaja menyimpan file konversi setelah pemrosesan; infrastruktur mungkin menyimpan catatan akses biasa. Preferensi tema disimpan di peramban. Cloudflare dapat menyediakan pengukuran lalu lintas.",
+    "The Privacy-First": "Privasi diutamakan:",
+    "PDF Toolkit": "perangkat PDF",
+    "The Privacy-First PDF Toolkit": "Privasi diutamakan: perangkat PDF",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "Alat PDF yang mengutamakan privasi untuk mengatur, mengedit dan mengonversi dokumen. Sebagian besar berjalan di browser; beberapa konversi memakai server. Tanpa akun.",
+    "No files selected": "Belum ada file dipilih",
+    "Selected files: %n%": "File dipilih: %n%",
+    "Privacy comes first.": "Privasi diutamakan.",
+    "Protect your information": "Lindungi informasi Anda",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Sebagian besar alat bekerja secara lokal; beberapa konversi menggunakan server kami. Informasi hukum berikut bukan klaim kepatuhan.",
+    "Protects personal data and privacy in the European Union.": "Melindungi data pribadi di Uni Eropa.",
+    "Provides California residents with rights concerning their personal information.": "Memberikan hak atas informasi pribadi kepada penduduk California.",
+    "Sets safeguards for protected health information in the United States.": "Mengatur perlindungan informasi kesehatan di Amerika Serikat."
+  },
+  "runtime": {
+    "Choose…": "Pilih…",
+    "Move up": "Pindah ke atas",
+    "Move down": "Pindah ke bawah",
+    "Remove": "Hapus",
+    "Unsupported file type.": "Jenis berkas tidak didukung.",
+    "Uploading for server conversion…": "Mengunggah untuk konversi server…",
+    "Processing locally…": "Memproses secara lokal…",
+    "Processing ": "Memproses ",
+    "Download result": "Unduh hasil",
+    "Done. Your file is ready.": "Selesai. Berkas Anda siap.",
+    "Unable to process: ": "Tidak dapat memproses: ",
+    "Page": "Halaman",
+    "Edit": "Sunting",
+    "Previous": "Sebelumnya",
+    "Next": "Berikutnya",
+    "Ready": "Siap",
+    "Import PDFs": "Impor PDF",
+    "Blank page": "Halaman kosong",
+    "Select all": "Pilih semua",
+    "Deselect": "Batalkan pilihan",
+    "Rotate left": "Putar ke kiri",
+    "Rotate right": "Putar ke kanan",
+    "Duplicate": "Duplikat",
+    "Delete": "Hapus",
+    "Undo": "Urungkan",
+    "Redo": "Ulangi",
+    "Reset": "Atur ulang",
+    "Download selected": "Unduh pilihan",
+    "Split selected": "Pisahkan pilihan",
+    "Export PDF": "Ekspor PDF",
+    "Text color": "Warna teks",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Kolom formulir yang ada: edit nilai yang didukung di bawah. Hanya teks ASCII Latin.",
+    "No AcroForm fields found.": "Tidak ditemukan kolom AcroForm.",
+    "Click the preview to place the top-left corner of the overlay.": "Klik pratinjau untuk menempatkan sudut kiri atas lapisan tambahan.",
+    "The selected compliance check passed. Download the result.": "Pemeriksaan kepatuhan yang dipilih lulus. Unduh hasilnya.",
+    "The document is not compliant. Download the report to review the findings.": "Dokumen tidak memenuhi ketentuan. Unduh laporan untuk meninjau temuan.",
+    "CMS integrity matched. Certificate trust is not checked.": "Integritas CMS cocok. Kepercayaan sertifikat tidak diperiksa.",
+    "Download the report: integrity not established.": "Unduh laporan: integritas belum ditetapkan.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Ubah visibilitas bawaan di bawah. Konten lapisan tersembunyi tetap ada dalam PDF.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Dokumen ini tidak memiliki konfigurasi lapisan bawaan yang dapat diedit. Anda dapat mengekspor laporan pemeriksaan.",
+    "locked": "terkunci",
+    "Add text to queue": "Tambahkan teks ke antrean",
+    "Cancel item edit": "Batalkan pengeditan",
+    "Clear queued text": "Kosongkan antrean teks",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Klik pratinjau PDF untuk menempatkan teks, lalu tambahkan ke antrean. Item dalam antrean diekspor bersama. Jika antrean kosong, teks saat ini ditambahkan satu kali. Teks PDF yang ada tidak diganti.",
+    "Update selected item": "Perbarui item terpilih",
+    "No named attachments.": "Tidak ada lampiran bernama.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Seret persegi panjang di atas konten sensitif. Semua halaman menjadi gambar; periksa dokumen yang diekspor.",
+    "Undo last rectangle": "Urungkan persegi panjang terakhir",
+    "Typed signature": "Tanda tangan ketik",
+    "Draw signature": "Gambar tanda tangan",
+    "Upload signature image": "Unggah gambar tanda tangan",
+    "Signature appearance": "Tampilan tanda tangan",
+    "Draw your signature here": "Gambar tanda tangan Anda di sini",
+    "Clear signature": "Hapus tanda tangan",
+    "Choose signature image": "Pilih gambar tanda tangan",
+    "Signature preview": "Pratinjau tanda tangan",
+    "Signature width (% of page)": "Lebar tanda tangan (% halaman)",
+    "Insert after page": "Sisipkan setelah halaman",
+    "Reset the page list? You can undo this.": "Atur ulang daftar halaman? Anda dapat mengurungkannya.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Lapisan tambahan pada halaman saat ini (koordinat dalam poin PDF dari kiri bawah, halaman tidak diputar). Teks yang ada tidak diganti.",
+    "Text / typed signature / stamp": "Teks / tanda tangan ketik / stempel",
+    "Size": "Ukuran",
+    "Color": "Warna",
+    "Image width": "Lebar gambar",
+    "Image height": "Tinggi gambar",
+    "Image or signature file": "Berkas gambar atau tanda tangan",
+    "Add text": "Tambah teks",
+    "Add image or signature": "Tambah gambar atau tanda tangan",
+    "Import PDFs to begin.": "Impor PDF untuk memulai.",
+    "Select page ": "Pilih halaman ",
+    "Page ": "Halaman "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word ke PDF",
+      "description": "Konversi DOCX, DOC, DOTX di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel ke PDF",
+      "description": "Konversi XLSX, XLS, XLTX di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint ke PDF",
+      "description": "Konversi PPTX, PPT, PPS, POTX, PPSX di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT ke PDF",
+      "description": "Konversi ODT, OTT, FODT di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS ke PDF",
+      "description": "Konversi ODS, OTS, FODS di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP ke PDF",
+      "description": "Konversi ODP, OTP, FODP di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "Gambar OpenDocument ke PDF",
+      "description": "Konversi ODG, OTG, FODG di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages ke PDF",
+      "description": "Konversi PAGES di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi. Hanya mendukung paket ZIP iWork modern dalam satu berkas.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers ke PDF",
+      "description": "Konversi NUMBERS di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi. Hanya mendukung paket ZIP iWork modern dalam satu berkas.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote ke PDF",
+      "description": "Konversi KEY di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi. Hanya mendukung paket ZIP iWork modern dalam satu berkas.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect ke PDF",
+      "description": "Konversi WPD di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher ke PDF",
+      "description": "Konversi PUB di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio ke PDF",
+      "description": "Konversi VSD, VSDX di server terisolasi kami. Maksimum 20 MB. Periksa font dan tata letak; varian kompleks atau yang tidak didukung mungkin gagal dikonversi.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF ke PDF",
+      "description": "Konversi RTF ke PDF dengan LibreOffice di server kami; font dan tata letak mungkin berbeda. Maksimum 20 MB.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV ke PDF",
+      "description": "Konversi CSV ke PDF dengan LibreOffice di server kami; font dan tata letak mungkin berbeda. Maksimum 20 MB.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Teks ke PDF",
+      "description": "Konversi TXT ke PDF dengan LibreOffice di server kami; font dan tata letak mungkin berbeda. Maksimum 20 MB.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG ke PDF",
+      "description": "Gabungkan gambar JPEG ke dalam satu dokumen PDF.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG ke PDF",
+      "description": "Gabungkan gambar PNG ke dalam satu dokumen PDF.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP ke PDF",
+      "description": "Konversi gambar WebP ke PDF, satu gambar per halaman.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP ke PDF",
+      "description": "Konversi gambar BMP ke PDF, satu gambar per halaman.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF ke JPG",
+      "description": "Render halaman PDF sebagai gambar JPEG di dalam arsip ZIP.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF ke PNG",
+      "description": "Render halaman PDF sebagai gambar PNG di dalam arsip ZIP.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF ke WebP",
+      "description": "Render halaman PDF sebagai gambar WebP di dalam arsip ZIP.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF ke BMP",
+      "description": "Render halaman PDF sebagai gambar BMP 24-bit tanpa kompresi di dalam arsip ZIP.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB ke PDF",
+      "description": "Konversi buku EPUB ke PDF dengan tata letak bab dan gambar.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 ke PDF",
+      "description": "Konversi buku FictionBook ke PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI ke PDF",
+      "description": "Konversi buku MOBI yang didukung dan bebas DRM ke PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS ke PDF",
+      "description": "Konversi dokumen XPS dan OpenXPS ke PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC ke PDF",
+      "description": "Konversi gambar HEIC dan HEIF ke PDF menggunakan konverter terisolasi.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Gambar ke PDF",
+      "description": "Gabungkan gambar JPEG dan PNG ke satu PDF.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Teks menjadi garis vektor",
+      "description": "Bangun ulang teks PDF menjadi garis vektor. Pencarian teks, tautan, dan formulir mungkin hilang.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF ke SVG",
+      "description": "Ekspor setiap halaman PDF sebagai SVG dalam arsip ZIP, dengan mempertahankan jalur vektor jika memungkinkan.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works ke PDF",
+      "description": "Konversi dokumen Microsoft Works yang didukung di server terisolasi kami.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "Email ke PDF",
+      "description": "Konversi isi dan header email EML dan MSG ke PDF. Pilih ukuran kertas serta CC/BCC dan daftar lampiran secara opsional.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "Gabungkan PDF",
+      "description": "Gabungkan beberapa PDF dalam urutan pilihan Anda.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "Pisahkan PDF",
+      "description": "Pisahkan setiap halaman menjadi PDF tersendiri dalam arsip ZIP.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Ekstrak halaman",
+      "description": "Buat PDF baru dari halaman atau rentang yang dipilih.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Hapus halaman",
+      "description": "Hapus halaman terpilih dari PDF.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Atur ulang halaman",
+      "description": "Buat PDF dengan urutan halaman yang Anda tentukan.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Balik urutan halaman",
+      "description": "Balik urutan semua halaman PDF.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "Putar PDF",
+      "description": "Putar halaman 90, 180, atau 270 derajat.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Tambah halaman kosong",
+      "description": "Tambahkan halaman kosong di akhir dengan ukuran halaman terakhir.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Nomor halaman",
+      "description": "Tambahkan nomor halaman di tengah bagian bawah setiap halaman.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "Gabungkan PDF berselang-seling",
+      "description": "Selang-selingkan halaman dari dua PDF atau lebih dan pertahankan halaman yang tersisa.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "Pangkas margin PDF",
+      "description": "Sesuaikan kotak pangkas yang terlihat pada setiap halaman. Konten tersembunyi tetap ada; ini bukan penghapusan informasi sensitif.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Beberapa halaman PDF per lembar",
+      "description": "Atur 2 atau 4 halaman per lembar. Formulir interaktif dan anotasi tidak dipertahankan.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "Ubah ukuran halaman PDF",
+      "description": "Sesuaikan konten ke A4, Letter, atau A3 dengan mempertahankan rasio aspek. Formulir dan anotasi tidak dipertahankan.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "Putar PDF dengan sudut khusus",
+      "description": "Putar konten halaman dengan sudut bebas dan sesuaikan ke halaman baru. Formulir dan anotasi tidak dipertahankan.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "Bagi halaman PDF",
+      "description": "Bagi setiap halaman menjadi dua bagian secara horizontal atau vertikal. Konten sumber yang dipangkas mungkin masih dapat diekstrak.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "Tata letak buklet PDF",
+      "description": "Atur halaman untuk buklet berjilid staples pada lipatan menggunakan lembar A4 lanskap.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Penomoran Bates",
+      "description": "Tambahkan nomor dokumen berurutan dengan awalan dan nol pengisi opsional.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "Gabungkan PDF menjadi satu halaman panjang",
+      "description": "Tumpuk halaman PDF secara vertikal dalam satu halaman. Formulir dan anotasi tidak dipertahankan.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Hapus halaman PDF yang tampak kosong",
+      "description": "Hapus halaman yang dirender putih tanpa teks hasil ekstraksi atau anotasi. Konten tersembunyi mungkin ada; simpan dokumen asli dan periksa hasilnya.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "Atur label halaman PDF",
+      "description": "Ganti label halaman logis dengan gaya penomoran, awalan, dan nomor awal. Konten halaman yang terlihat tidak berubah.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF ke teks",
+      "description": "Ekstrak teks tertanam; halaman hasil pemindaian memerlukan OCR.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF ke JSON untuk AI",
+      "description": "Ekspor teks dan nomor halaman sebagai JSON terstruktur untuk alur kerja AI.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Sunting metadata",
+      "description": "Edit judul, penulis, subjek, dan kata kunci PDF.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Lihat metadata",
+      "description": "Periksa metadata umum dokumen dan jumlah halaman.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Dimensi halaman",
+      "description": "Ekspor ukuran halaman dalam poin dan milimeter.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "Jadikan formulir PDF statis",
+      "description": "Ubah kolom formulir PDF interaktif menjadi konten halaman statis.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF ke ZIP",
+      "description": "Kemas PDF ke dalam arsip ZIP tanpa mengubah byte berkasnya. Nama yang sama dibedakan.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "Rasterisasi PDF",
+      "description": "Render setiap halaman menjadi gambar dalam PDF; teks yang dapat dicari dan formulir interaktif tidak dipertahankan.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Tanda air teks",
+      "description": "Tambahkan teks tanda air dalam sistem tulisan yang didukung browser. Tanda air tambahan berupa gambar.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "Kompresi PDF",
+      "description": "Optimalkan struktur PDF atau gunakan kompresi gambar dengan kehilangan kualitas. Mode gambar menghapus teks yang dapat dicari dan formulir.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF ke Word",
+      "description": "Buat DOCX dengan tata letak teks yang dapat diedit secara perkiraan, teks polos, atau halaman gambar. Tata letak kompleks, font asli, dan grafis yang dapat diedit tidak direkonstruksi. Tanpa OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Tambahkan header dan footer",
+      "description": "Tambahkan teks header dan footer multibahasa menggunakan font browser. Teks dirender sebagai gambar.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Hapus metadata dokumen",
+      "description": "Hapus kamus informasi dokumen dan metadata XMP katalog. Bukan pembersihan privasi menyeluruh.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "Hapus anotasi PDF",
+      "description": "Hapus anotasi halaman selain widget formulir, termasuk komentar dan tautan. Widget formulir tetap dipertahankan. Bukan penghapusan informasi sensitif yang aman.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "Lindungi PDF dengan kata sandi",
+      "description": "Enkripsi PDF dengan AES-256 menggunakan kata sandi pengguna dan pemilik yang berbeda.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "Buka kunci PDF dengan kata sandi",
+      "description": "Hapus enkripsi dari PDF yang diizinkan menggunakan kata sandi yang benar.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "Optimalkan PDF untuk web",
+      "description": "Linearisasi PDF untuk pemuatan progresif; ukuran berkas dapat meningkat.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "Perbaiki struktur PDF",
+      "description": "Coba pulihkan struktur PDF; berkas yang rusak parah mungkin tidak dapat dipulihkan.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "PDF hasil pemindaian ke teks (OCR)",
+      "description": "Kenali teks halaman PDF yang dipindai dan ekspor teks. Tidak membuat PDF yang dapat dicari.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Gambar ke teks (OCR)",
+      "description": "Kenali teks dalam JPG dan PNG menggunakan model OCR lokal.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Jadikan PDF hasil pemindaian dapat dicari",
+      "description": "Bangun ulang halaman yang dipindai dengan lapisan teks OCR. Formulir, tanda tangan, dan konten vektor dapat berubah.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Gambar ke PDF yang dapat dicari",
+      "description": "Konversi JPG atau PNG ke PDF dengan lapisan teks OCR yang dapat dicari.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "Tabel PDF ke CSV",
+      "description": "Ekstrak baris teks yang sejajar dari PDF berbasis teks. Tanpa OCR atau rekonstruksi sel gabungan. Periksa semua hasil. Nilai yang menyerupai rumus diamankan untuk keamanan spreadsheet.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "Tabel PDF ke Excel",
+      "description": "Ekspor baris teks sejajar ke lembar XLSX yang dapat diedit. Nilai berupa teks, bukan rumus; gaya asli dan tabel kompleks tidak direkonstruksi. Periksa hasilnya.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "Tambahkan teks ke PDF",
+      "description": "Tempatkan beberapa lapisan teks pada halaman, atur posisi, ukuran, dan warna, pratinjau penambahan lalu ekspor bersama. Teks yang ada tidak diganti.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Tambahkan tanda tangan terlihat",
+      "description": "Ketik, gambar, atau unggah gambar tanda tangan dan tempatkan pada halaman PDF. Bukan tanda tangan digital berbasis sertifikat.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "Tambahkan stempel PDF",
+      "description": "Tempatkan stempel khusus yang terlihat pada halaman terpilih.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "Buat kolom formulir PDF",
+      "description": "Tambahkan kolom teks dan kotak centang menggunakan koordinat halaman.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "Isi formulir PDF",
+      "description": "Baca dan isi kolom AcroForm yang ada. XFA dan formulir dinamis kompleks tidak didukung.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "Lampirkan berkas ke PDF",
+      "description": "Pilih PDF terlebih dahulu, lalu berkas yang akan disematkan sebagai lampiran.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "Ekstrak lampiran PDF",
+      "description": "Unduh lampiran dokumen tertanam dalam ZIP.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "Buat markah buku PDF",
+      "description": "Buat markah buku tingkat atas pada PDF tanpa kerangka yang ada.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "Teks dan koordinat PDF ke JSON",
+      "description": "Ekspor dimensi halaman dan posisi teks tertanam sebagai JSON terstruktur. Tanpa OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "Teks PDF ke Markdown",
+      "description": "Ekspor teks tertanam dengan bagian per halaman dan karakter Markdown yang di-escape. Tanpa rekonstruksi tata letak atau judul.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Ekstrak gambar tertanam PDF",
+      "description": "Ekspor gambar raster terdekode yang didukung sebagai PNG. Objek vektor dan mask gambar kompleks tidak disertakan.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF ke TIFF",
+      "description": "Render setiap halaman PDF menjadi TIFF RGB tanpa kompresi dalam ZIP.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "Balik warna PDF",
+      "description": "Balik warna halaman yang dirender. Keluaran berbasis gambar tanpa teks yang dapat diedit, formulir, atau tanda tangan.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF ke skala abu-abu",
+      "description": "Konversi halaman yang dirender menjadi PDF gambar skala abu-abu.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "Atur kecerahan dan kontras PDF",
+      "description": "Atur kecerahan dan kontras halaman yang dirender. Keluaran berbasis gambar.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "Kurangi tingkat warna PDF",
+      "description": "Kurangi tingkat warna RGB yang dirender untuk menghasilkan PDF berbasis gambar.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Efek pemindaian monokrom PDF",
+      "description": "Konversi halaman yang dirender menjadi gambar monokrom kontras tinggi. Tidak menambahkan tanda atau segel buatan.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "Bandingkan halaman PDF secara visual",
+      "description": "Bandingkan dua PDF dan unduh laporan dengan piksel yang berubah disorot. Bukan perbandingan makna atau tanda tangan.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "Tambahkan warna latar PDF",
+      "description": "Tempatkan warna di belakang area halaman yang tidak dicat. Latar opak yang ada tetap. Formulir dan anotasi tidak dipertahankan.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "Tambahkan gambar ke PDF",
+      "description": "Pilih PDF terlebih dahulu, kemudian satu JPG atau PNG, lalu tempatkan gambar pada halaman.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF ke PDF (format dasar)",
+      "description": "Konversi halaman TIFF 8-bit tanpa kompresi atau PackBits skala abu-abu/RGB. Enkode lain dan TIFF yang diputar tidak didukung.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "SVG statis ke PDF",
+      "description": "Rasterisasi bentuk dan teks SVG mandiri. Sumber eksternal, skrip, CSS, dan elemen yang tidak didukung ditolak.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "Komik CBZ ke PDF",
+      "description": "Konversi hingga 50 gambar JPG, PNG, atau WebP dalam CBZ dengan urutan nama berkas alami.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF ke PDF (bingkai pertama)",
+      "description": "Buat PDF dari bingkai GIF pertama yang didekode. Animasi tidak dipertahankan.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF ke PDF",
+      "description": "Konversi gambar AVIF dengan dekoder browser. Memerlukan dukungan browser.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "Sumber JSON ke PDF",
+      "description": "Format sumber JSON tanpa mengubah literal numerik, lalu konversikan ke PDF di server kami. Hanya UTF-8; maks 2 MB.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "Sumber XML ke PDF",
+      "description": "Cetak sumber XML yang divalidasi sebagai PDF di server kami. DTD dan entitas eksternal ditolak. Hanya UTF-8; maks 2 MB.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown ke PDF (pemformatan dasar)",
+      "description": "Konversikan judul, daftar, paragraf, dan blok kode melalui server kami. Sintaks Markdown lainnya tetap harfiah; tidak ada gambar jarak jauh. UTF-8, maks 2 MB.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF ke PowerPoint (slide gambar)",
+      "description": "Ekspor halaman PDF sebagai slide gambar dalam PPTX asli. Teks dan objek individual tidak dapat diedit.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Sisipkan daftar isi PDF yang dapat diklik",
+      "description": "Sisipkan halaman daftar isi di awal dokumen dengan tautan ke halaman asli. Judul entri mendukung ASCII Latin.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "Ekspor nilai formulir PDF",
+      "description": "Ekspor nama bidang AcroForm yang ada, nilai yang didukung, dan opsi sebagai JSON.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Lepaskan lampiran PDF bernama",
+      "description": "Hapus indeks lampiran bernama dokumen. Alur tersemat dan file terkait lainnya mungkin tetap ada; bukan penghapusan yang aman.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "Periksa struktur PDF",
+      "description": "Jalankan pemeriksaan struktural QPDF dan unduh laporan diagnostik. Ini bukan layanan verifikasi malware atau tanda tangan.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "Redaksi wilayah PDF (pembangunan ulang raster)",
+      "description": "Gambar persegi panjang di atas konten sensitif dan bangun ulang semua halaman sebagai gambar. Lapisan teks asli, lampiran, formulir, dan tanda tangan tidak dipertahankan. Tinjau setiap halaman yang diekspor sebelum dibagikan.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Luruskan PDF pindaian",
+      "description": "Perkirakan kemiringan baris teks kecil atau masukkan sudut koreksi, lalu buat ulang halaman gambar. Estimasi otomatis yang lemah akan dilewati.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "Atur izin penggunaan PDF",
+      "description": "Terapkan enkripsi AES-256 serta bendera izin pencetakan, pengeditan, dan ekstraksi pada PDF yang tidak dienkripsi. Penegakan tergantung pada pembaca PDF.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "Hapus lampiran PDF secara selektif",
+      "description": "Daftarkan lampiran tersemat yang dinamai dan hapus entri yang dipilih dengan QPDF. Alur terkait mungkin tetap ada; bukan penghapusan aman.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "Konversi PDF ke PDF/A",
+      "description": "Konversi ke profil PDF/A yang dipilih di server terisolasi kami dan validasi ulang sebelum mengunduh. Simpan yang asli. Maks 20 MB.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "Validasi PDF/A",
+      "description": "Unggah PDF ke server terisolasi kami untuk memeriksa profil PDF/A yang dipilih. Bukan sertifikasi independen. Maks 20 MB.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "Jadikan PDF dapat diakses (PDF/UA)",
+      "description": "Perbaiki PDF menuju PDF/UA-1 atau PDF/UA-2, lalu validasi hasilnya. Penandaan otomatis tidak dapat menciptakan deskripsi gambar yang akurat atau menjamin aksesibilitas; unduh hanya jika mesin mengonfirmasi kepatuhan.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "Validasi aksesibilitas PDF (PDF/UA)",
+      "description": "Periksa PDF terhadap PDF/UA-1 atau PDF/UA-2 dan unduh laporan terperinci. Validasi otomatis adalah pemeriksaan teknis, bukan pengganti tinjauan aksesibilitas manusia.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Validasi PDF e-invoice Factur-X",
+      "description": "Validasi PDF faktur hibrida Factur-X, termasuk aturan pengarsipan PDF/A-3b dan data faktur XML yang disematkan. Ini memeriksa format dokumen, bukan penerimaan pajak atau keaslian faktur.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "Ekstrak tabel PDF",
+      "description": "Ekstrak baris berbasis teks yang disejajarkan ke dalam CSV, JSON, atau Markdown. Tinjau kolom yang disimpulkan; pindaian dan tabel gabungan yang kompleks tidak didukung.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "Alur kerja sekuensial PDF",
+      "description": "Rangkai operasi PDF lokal yang didukung dalam urutan yang ditentukan dan unduh PDF akhir. Pertahankan aslinya; pengeditan dapat membatalkan tanda tangan.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "Visibilitas layer PDF",
+      "description": "Periksa grup konten opsional PDF, ubah visibilitas layer default atau ekspor laporan JSON. Konten tersembunyi tetap berada di dalam dokumen. Konfigurasi terkunci, otomatis, dan ambigu dibatasi.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "Tandatangani PDF dengan sertifikat (PAdES)",
+      "description": "Tandatangani PDF yang belum ditandatangani secara lokal dengan sertifikat P12/PFX menggunakan PAdES B-B. Tidak ada pengunggahan sertifikat atau penanda waktu tepercaya; kepercayaan sertifikat tidak ditetapkan.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "Periksa integritas tanda tangan PDF",
+      "description": "Periksa satu tanda tangan CMS terpisah yang mencakup seluruh PDF saat ini. Ekspor laporan; kepercayaan terhadap sertifikat, pencabutan, penanda waktu, dan perubahan inkremental tidak dinilai.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD ke PDF",
+      "description": "Konversikan gambar komposit PSD 8-bit yang didukung ke PDF di server terisolasi kami (maks 20 MB). Layer yang dapat diedit tidak dipertahankan.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "Hapus batasan PDF",
+      "description": "Hapus enkripsi dan batasan penggunaan menggunakan kata sandi pemilik dokumen. File tetap berada di dalam browser ini.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "Alat multi-fungsi PDF",
+      "description": "Impor, susun, edit, dan ekspor halaman PDF dalam satu ruang kerja lokal.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Ubah warna teks",
+      "description": "Ubah warna teks PDF asli secara lokal. Gambar hasil pemindaian dan grafis tidak diwarnai ulang.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "Bersihkan PDF",
+      "description": "Pilih fitur dokumen yang akan dihapus secara lokal. Ini bukan jaminan bahwa teks halaman yang terlihat atau tersembunyi tidak berisi informasi sensitif.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

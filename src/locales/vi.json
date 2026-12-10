@@ -1,0 +1,1084 @@
+{
+  "language": "vi",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Giới thiệu",
+    "Action": "Thao tác",
+    "All": "Tất cả",
+    "All PDF tools": "Tất cả công cụ PDF",
+    "All tools": "Tất cả công cụ",
+    "Allow": "Cho phép",
+    "Annotations": "Chú thích",
+    "Background color": "Màu nền",
+    "Choose files": "Chọn tệp",
+    "Choose files or drop them here": "Chọn tệp hoặc thả vào đây",
+    "Clear files": "Xóa danh sách tệp",
+    "Compression mode": "Chế độ nén",
+    "Contact": "Liên hệ",
+    "Convert": "Chuyển đổi",
+    "Dark": "Tối",
+    "Disallow": "Không cho phép",
+    "Document language": "Ngôn ngữ tài liệu",
+    "Edit & inspect": "Chỉnh sửa và kiểm tra",
+    "Editing": "Chỉnh sửa",
+    "Find a tool": "Tìm công cụ",
+    "Flatten forms": "Làm phẳng biểu mẫu",
+    "Footer": "Chân trang",
+    "Form filling": "Điền biểu mẫu",
+    "Full": "Đầy đủ",
+    "Header": "Đầu trang",
+    "Image quality": "Chất lượng ảnh",
+    "Include CC and BCC": "Bao gồm CC và BCC",
+    "Include attachment list": "Bao gồm danh sách tệp đính kèm",
+    "Licensing": "Giấy phép",
+    "Light": "Sáng",
+    "No matching tools.": "Không có công cụ phù hợp.",
+    "Notice": "Thông báo",
+    "Organize PDF": "Sắp xếp PDF",
+    "Output format": "Định dạng đầu ra",
+    "Privacy": "Quyền riêng tư",
+    "System": "Hệ thống",
+    "Terms": "Điều khoản",
+    "Text color": "Màu chữ",
+    "Theme": "Giao diện",
+    "Watermark text": "Nội dung hình mờ",
+    "ASCII prefix": "Tiền tố ASCII",
+    "Add page numbers": "Thêm số trang",
+    "Approximate editable layout": "Bố cục gần đúng có thể chỉnh sửa",
+    "Authorized use": "Sử dụng được ủy quyền",
+    "Black/white threshold (0–255)": "Ngưỡng đen trắng (0–255)",
+    "Brightness (-100 to 100)": "Độ sáng (-100 đến 100)",
+    "Browse every available tool.": "Duyệt tất cả công cụ có sẵn.",
+    "Browser components": "Thành phần trình duyệt",
+    "Certificate password (not uploaded)": "Mật khẩu chứng thư (không tải lên)",
+    "Combine, split and organize pages.": "Gộp, tách và sắp xếp trang.",
+    "Contact WWKNOW": "Liên hệ WWKNOW",
+    "Contrast (-100 to 100)": "Độ tương phản (-100 đến 100)",
+    "Convert PDF, images and office documents.": "Chuyển đổi PDF, ảnh và tài liệu văn phòng.",
+    "Counterclockwise angle (-360 to 360)": "Góc ngược chiều kim đồng hồ (-360 đến 360)",
+    "Crop 5% margins": "Cắt lề 5%",
+    "Distinct owner password": "Mật khẩu chủ sở hữu riêng biệt",
+    "Document owner password": "Mật khẩu chủ sở hữu tài liệu",
+    "Everyday PDF work, made simpler.": "Công việc PDF hằng ngày trở nên đơn giản hơn.",
+    "Export inspection report": "Xuất báo cáo kiểm tra",
+    "Find a PDF tool…": "Tìm công cụ PDF…",
+    "Find a tool…": "Tìm công cụ…",
+    "Free online PDF tools": "Công cụ PDF trực tuyến miễn phí",
+    "How to use this tool": "Cách sử dụng công cụ này",
+    "Image width (%)": "Chiều rộng ảnh (%)",
+    "Label prefix": "Tiền tố nhãn",
+    "Left / right": "Trái / phải",
+    "Left position (%)": "Vị trí từ bên trái (%)",
+    "Levels per RGB channel (2–16)": "Số mức trên mỗi kênh RGB (2–16)",
+    "Lossy image mode": "Chế độ ảnh suy hao",
+    "Low resolution": "Độ phân giải thấp",
+    "Margin on each edge (%)": "Lề ở mỗi cạnh (%)",
+    "Merge and split PDF": "Gộp và tách PDF",
+    "Metadata and thumbnails": "Siêu dữ liệu và hình thu nhỏ",
+    "Number width": "Độ rộng số",
+    "Numbering style": "Kiểu đánh số",
+    "Optimize for web": "Tối ưu cho web",
+    "Overlay text / signature": "Phủ văn bản / chữ ký",
+    "Terms of use": "Điều khoản sử dụng",
+    "Text size (points)": "Cỡ chữ (point)",
+    "Top / bottom": "Trên / dưới",
+    "Top position (%)": "Vị trí từ trên (%)",
+    "Visual image pages (not editable text)": "Trang hình ảnh (không có văn bản chỉnh sửa được)",
+    "Word output mode": "Chế độ đầu ra Word",
+    "Your document workspace": "Không gian làm việc tài liệu của bạn",
+    "PDF conversion tools": "Công cụ chuyển đổi PDF",
+    "PDF editing tools": "Công cụ chỉnh sửa PDF",
+    "PDF security and privacy tools": "Công cụ bảo mật và quyền riêng tư PDF",
+    "PDF tools FAQ": "Câu hỏi thường gặp về công cụ PDF",
+    "Do files leave my device?": "Tệp có rời khỏi thiết bị của tôi không?",
+    "Why did a conversion fail?": "Vì sao chuyển đổi thất bại?",
+    "Will editing preserve a digital signature?": "Chỉnh sửa có giữ được chữ ký số không?",
+    "Can scanned PDFs be converted to editable text?": "Có thể chuyển PDF quét thành văn bản chỉnh sửa được không?",
+    "Processed on your device": "Xử lý trên thiết bị của bạn",
+    "Process files": "Xử lý tệp",
+    "Select the required input files.": "Chọn các tệp đầu vào cần thiết.",
+    "Review file order and any tool settings.": "Kiểm tra thứ tự tệp và thiết lập công cụ.",
+    "Process and download the result. Keep the original files.": "Xử lý và tải kết quả xuống. Giữ các tệp gốc.",
+    "Related tools": "Công cụ liên quan",
+    "Page numbers / ranges": "Số trang / phạm vi",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Để trống = tất cả các trang",
+    "Rotation": "Xoay",
+    "Render scale": "Tỷ lệ kết xuất",
+    "Title": "Tiêu đề",
+    "Author": "Tác giả",
+    "Subject": "Chủ đề",
+    "Keywords (comma-separated)": "Từ khóa (phân cách bằng dấu phẩy)",
+    "Structure only": "Chỉ cấu trúc",
+    "Plain editable text": "Văn bản thuần có thể chỉnh sửa",
+    "Paper size": "Khổ giấy",
+    "Pages per sheet": "Số trang mỗi tờ",
+    "PDF password": "Mật khẩu PDF",
+    "Recognition language": "Ngôn ngữ nhận dạng",
+    "Uploaded to our server for conversion · max 20 MB": "Tải lên máy chủ của chúng tôi để chuyển đổi · tối đa 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "Vị trí bắt đầu cột tùy chọn (point PDF; tự động nếu để trống)",
+    "Page number": "Số trang",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Định nghĩa trường (JSON; tọa độ theo point từ góc dưới bên trái)",
+    "Field values (JSON; or fill controls below)": "Giá trị trường (JSON; hoặc điền các trường bên dưới)",
+    "Bookmarks (JSON; page numbers start at 1)": "Dấu trang (JSON; số trang bắt đầu từ 1)",
+    "Split direction": "Hướng chia",
+    "Starting number": "Số bắt đầu",
+    "Pixel difference threshold (0–254)": "Ngưỡng khác biệt pixel (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Tải lên máy chủ của chúng tôi để chuyển đổi · tối đa 2 MB",
+    "Entries (JSON; original page numbers)": "Mục nhập (JSON; số trang gốc)",
+    "Language": "Ngôn ngữ",
+    "DOCUMENT TOOLS": "CÔNG CỤ TÀI LIỆU",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Chọn một công cụ để sắp xếp, chuyển đổi hoặc chỉnh sửa tài liệu. Hầu hết các công cụ chạy trong trình duyệt của bạn; các công cụ Office, văn bản định dạng, email, sách điện tử, HEIC, XPS, xuất vector và tuân thủ PDF tải tệp lên máy chủ của chúng tôi. Không cần tài khoản.",
+    "Choose an editing, annotation or document inspection tool.": "Chọn một công cụ chỉnh sửa, chú thích hoặc kiểm tra tài liệu.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Bảo vệ tài liệu, kiểm tra cấu trúc và xóa thông tin đã chọn. Giữ lại bản gốc và xem lại mọi kết quả đầu ra.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Liên hệ với chúng tôi để được hỗ trợ công cụ, báo cáo lỗi hoặc vấn đề trợ năng. Bao gồm tên công cụ và chi tiết lỗi; không gửi khóa riêng tư, mật khẩu hoặc tài liệu nhạy cảm.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "Hầu hết các công cụ chạy cục bộ. Các công cụ Office, văn bản định dạng và tuân thủ PDF sử dụng một máy chủ cách ly. Kiểm tra thông báo xử lý trên mỗi công cụ trước khi chọn tệp.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "Các tệp được mã hóa, bị hỏng, có kích thước lớn hoặc không được hỗ trợ có thể thất bại. Hãy thử định dạng được hỗ trợ hoặc tài liệu nhỏ hơn. Giữ lại bản gốc.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Việc chỉnh sửa có thể làm mất hiệu lực chữ ký số hiện có. Giữ lại bản gốc đã ký. Chữ ký hiển thị không phải là chữ ký chứng chỉ.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Sử dụng OCR cho các tài liệu chỉ có hình ảnh. Xem lại văn bản được nhận dạng; việc nhận dạng và bố cục không được đảm bảo.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Các tài liệu được bảo vệ bằng mật khẩu và tệp rất lớn có thể không được hỗ trợ. Việc chỉnh sửa hoặc xây dựng lại PDF có thể làm mất hiệu lực chữ ký số hiện có hoặc thay đổi các tính năng ở cấp độ tài liệu.",
+    "PDF password if required": "Mật khẩu PDF nếu bắt buộc",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Hình chữ nhật bôi đen (vẽ bên dưới hoặc sử dụng JSON; tỷ lệ phần trăm trên cùng bên trái)",
+    "Correction angle (-15 to 15; blank = auto)": "Góc hiệu chỉnh (-15 đến 15; để trống = tự động)",
+    "PDF opening password": "Mật khẩu mở PDF",
+    "Printing": "In ấn",
+    "Page assembly": "Sắp xếp trang",
+    "Text and image extraction": "Trích xuất văn bản và hình ảnh",
+    "Attachment keys to remove (select below or JSON)": "Khóa đính kèm cần xóa (chọn bên dưới hoặc JSON)",
+    "PDF/A profile": "Cấu hình PDF/A",
+    "PDF/UA profile": "Cấu hình PDF/UA",
+    "Step": "Bước",
+    "Skip": "Bỏ qua",
+    "Reverse pages": "Đảo ngược trang",
+    "Rotate 90°": "Xoay 90°",
+    "Rotate 180°": "Xoay 180°",
+    "Rotate 270°": "Xoay 270°",
+    "Remove annotations": "Xóa chú thích",
+    "Remove metadata": "Xóa siêu dữ liệu",
+    "Save layer visibility": "Lưu trạng thái hiển thị lớp",
+    "Layer states (select below or provide JSON)": "Trạng thái lớp (chọn bên dưới hoặc cung cấp JSON)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Chọn chính xác một tệp PDF chưa ký và một chứng chỉ P12/PFX. Không có dấu thời gian đáng tin cậy hoặc kiểm tra độ tin cậy công khai. Giữ lại bản gốc của bạn.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "Tệp được giữ lại trong trình duyệt này. Việc sao chép trang có thể làm thay đổi các tính năng ở cấp độ tài liệu và làm mất hiệu lực chữ ký số. Giữ lại bản gốc.",
+    "Remove JavaScript": "Xóa JavaScript",
+    "Remove attachments": "Xóa tệp đính kèm",
+    "Remove links and external actions": "Xóa liên kết và hành động bên ngoài",
+    "Remove structure tree": "Xóa cây cấu trúc",
+    "Remove MarkInfo": "Xóa MarkInfo",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Hợp nhất các lớp hiển thị và xóa phông chữ (tạo lại chỉ bằng hình ảnh)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "Tính năng tạo lại toàn bộ hình ảnh tùy chọn sẽ xóa tất cả các lớp ẩn, văn bản và cấu trúc tài liệu; văn bản có thể tìm kiếm sẽ bị mất. Giữ nguyên cả tám tùy chọn dọn dẹp đã chọn. Thay vào đó, hãy sử dụng Chuyển phông chữ thành đường viền cho các đường viền vector.",
+    "Confirm image-only output if visual rebuild is selected": "Xác nhận đầu ra chỉ có hình ảnh nếu đã chọn tạo lại hình ảnh",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Sử dụng các tài liệu bạn sở hữu hoặc được phép xử lý. Không tải lên tài liệu bất hợp pháp, lạm dụng dịch vụ hoặc cố gắng phá rối người dùng khác.",
+    "Processing and privacy": "Xử lý và quyền riêng tư",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Kiểm tra thông báo xử lý của từng công cụ trước khi chọn tệp. Xử lý cục bộ diễn ra trong trình duyệt; chuyển đổi trên máy chủ yêu cầu gửi tệp đã chọn tới dịch vụ của chúng tôi.",
+    "Review your results": "Xem lại kết quả của bạn",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Giữ lại tài liệu gốc và xác minh từng đầu ra trước khi sử dụng. Việc chuyển đổi, chỉnh sửa và tạo lại có thể thay đổi bố cục, khả năng truy cập, chữ ký hoặc các tính năng của tài liệu.",
+    "Service availability": "Tính khả dụng của dịch vụ",
+    "Open-source components and licensing": "Các thành phần mã nguồn mở và cấp phép",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools sử dụng mã ứng dụng được phát triển độc lập và các thành phần của bên thứ ba theo giấy phép tương ứng của họ. Các thông báo về thành phần không chuyển giao quyền sở hữu phần mềm của bên thứ ba.",
+    "Home": "Trang chủ",
+    "Get started": "Bắt đầu",
+    "No account required": "Không cần tài khoản",
+    "Most tools run locally": "Hầu hết công cụ chạy cục bộ",
+    "Why choose WWKNOW PDF?": "Vì sao chọn WWKNOW PDF?",
+    "130 document tools": "130 công cụ tài liệu",
+    "Use the tool processing notice to distinguish local and server conversion.": "Xem thông báo xử lý để phân biệt chuyển đổi cục bộ và trên máy chủ.",
+    "Popular Tools": "Công cụ phổ biến",
+    "Edit & Annotate": "Chỉnh sửa và chú thích",
+    "Convert to PDF": "Chuyển sang PDF",
+    "Convert from PDF": "Chuyển từ PDF",
+    "Organize & Manage": "Sắp xếp và quản lý",
+    "Optimize & Repair": "Tối ưu và sửa chữa",
+    "Secure PDF": "Bảo mật PDF",
+    "Batch processing": "Xử lý hàng loạt",
+    "File preview": "Xem trước tệp",
+    "Document protection": "Bảo vệ tài liệu",
+    "Your privacy and document security": "Quyền riêng tư và bảo mật tài liệu của bạn",
+    "Supported document formats": "Định dạng tài liệu được hỗ trợ",
+    "Is WWKNOW PDF free?": "WWKNOW PDF có miễn phí không?",
+    "Does it work on Mac, Windows and mobile?": "Có chạy trên Mac, Windows và điện thoại không?",
+    "How does WWKNOW PDF address GDPR and privacy?": "GDPR và quyền riêng tư được xử lý thế nào?",
+    "Do you store or track files?": "Có lưu trữ hoặc theo dõi tệp không?",
+    "What makes WWKNOW PDF different?": "WWKNOW PDF có gì khác biệt?",
+    "How does browser processing protect files?": "Xử lý trong trình duyệt bảo vệ tệp thế nào?",
+    "Do you use cookies or analytics?": "Có sử dụng cookie hoặc phân tích không?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Dùng trình duyệt hiện đại. Một số công cụ phụ thuộc vào khả năng trình duyệt và bộ nhớ.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Xem chính sách quyền riêng tư. Chúng tôi không tuyên bố có chứng nhận tuân thủ độc lập.",
+    "No Signups": "Không cần đăng ký",
+    "Unlimited Use": "Sử dụng không giới hạn",
+    "Works Offline": "Hoạt động ngoại tuyến",
+    "Used by companies and people working at": "Được sử dụng bởi các công ty và người làm việc tại",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC phát triển công cụ xử lý PDF và chuyển đổi định dạng hằng ngày.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Các điều khoản này áp dụng cho công cụ tài liệu của WWKNOW LLC. Tính năng có thể thay đổi.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Áp dụng giới hạn tệp, định dạng, tài nguyên và yêu cầu. Dịch vụ có thể không khả dụng khi bảo trì. Các quyền pháp lý bắt buộc không bị ảnh hưởng.",
+    "The tools are currently free to use. File and resource limits apply.": "Các công cụ hiện miễn phí, có giới hạn tệp và tài nguyên.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Các công cụ PDF và OCR cục bộ xử lý các tệp đã chọn trong trình duyệt của bạn. Các công cụ Office, văn bản định dạng, email, sách điện tử, HEIC, XPS, xuất vector và tuân thủ PDF sẽ gửi tệp đến trình chuyển đổi máy chủ cô lập của chúng tôi để xử lý tạm thời. Chúng tôi không cố ý giữ lại các tệp chuyển đổi sau khi xử lý; cơ sở hạ tầng có thể giữ lại nhật ký truy cập thông thường. Tùy chọn giao diện được lưu trữ trong trình duyệt. Cloudflare có thể cung cấp tính năng đo lường lưu lượng truy cập.",
+    "The Privacy-First": "Ưu tiên quyền riêng tư:",
+    "PDF Toolkit": "bộ công cụ PDF",
+    "The Privacy-First PDF Toolkit": "Ưu tiên quyền riêng tư: bộ công cụ PDF",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "Công cụ PDF ưu tiên quyền riêng tư để sắp xếp, chỉnh sửa và chuyển đổi tài liệu. Hầu hết chạy trong trình duyệt; một số chuyển đổi dùng máy chủ. Không cần tài khoản.",
+    "No files selected": "Chưa chọn tệp",
+    "Selected files: %n%": "Đã chọn %n% tệp",
+    "Privacy comes first.": "Ưu tiên quyền riêng tư.",
+    "Protect your information": "Bảo vệ thông tin của bạn",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Hầu hết công cụ xử lý cục bộ; một số chuyển đổi sử dụng máy chủ. Các luật sau được giới thiệu nhằm cung cấp thông tin, không phải tuyên bố tuân thủ.",
+    "Protects personal data and privacy in the European Union.": "Bảo vệ dữ liệu cá nhân tại Liên minh châu Âu.",
+    "Provides California residents with rights concerning their personal information.": "Trao cho cư dân California các quyền liên quan đến thông tin cá nhân.",
+    "Sets safeguards for protected health information in the United States.": "Đặt ra biện pháp bảo vệ thông tin sức khỏe tại Hoa Kỳ."
+  },
+  "runtime": {
+    "Choose…": "Chọn…",
+    "Move up": "Di chuyển lên",
+    "Move down": "Di chuyển xuống",
+    "Remove": "Bỏ",
+    "Unsupported file type.": "Loại tệp không được hỗ trợ.",
+    "Uploading for server conversion…": "Đang tải lên để chuyển đổi trên máy chủ…",
+    "Processing locally…": "Đang xử lý cục bộ…",
+    "Processing ": "Đang xử lý ",
+    "Download result": "Tải kết quả",
+    "Done. Your file is ready.": "Hoàn tất. Tệp của bạn đã sẵn sàng.",
+    "Unable to process: ": "Không thể xử lý: ",
+    "Page": "Trang",
+    "Edit": "Chỉnh sửa",
+    "Previous": "Trước",
+    "Next": "Tiếp theo",
+    "Ready": "Sẵn sàng",
+    "Import PDFs": "Nhập PDF",
+    "Blank page": "Trang trống",
+    "Select all": "Chọn tất cả",
+    "Deselect": "Bỏ chọn",
+    "Rotate left": "Xoay trái",
+    "Rotate right": "Xoay phải",
+    "Duplicate": "Nhân bản",
+    "Delete": "Xóa",
+    "Undo": "Hoàn tác",
+    "Redo": "Làm lại",
+    "Reset": "Đặt lại",
+    "Download selected": "Tải phần đã chọn",
+    "Split selected": "Tách phần đã chọn",
+    "Export PDF": "Xuất PDF",
+    "Text color": "Màu chữ",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Trường biểu mẫu hiện có: chỉnh sửa các giá trị được hỗ trợ bên dưới. Chỉ văn bản ASCII Latinh.",
+    "No AcroForm fields found.": "Không tìm thấy trường AcroForm.",
+    "Click the preview to place the top-left corner of the overlay.": "Nhấp vào bản xem trước để đặt góc trên bên trái của lớp phủ.",
+    "The selected compliance check passed. Download the result.": "Kiểm tra tuân thủ đã chọn đạt yêu cầu. Tải kết quả xuống.",
+    "The document is not compliant. Download the report to review the findings.": "Tài liệu không đạt yêu cầu tuân thủ. Tải báo cáo để xem kết quả kiểm tra.",
+    "CMS integrity matched. Certificate trust is not checked.": "Tính toàn vẹn CMS khớp. Không kiểm tra độ tin cậy của chứng thư.",
+    "Download the report: integrity not established.": "Tải báo cáo: chưa xác lập tính toàn vẹn.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Thay đổi khả năng hiển thị mặc định bên dưới. Nội dung lớp ẩn vẫn còn trong PDF.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Tài liệu này không có cấu hình lớp mặc định có thể chỉnh sửa. Bạn có thể xuất báo cáo kiểm tra.",
+    "locked": "đã khóa",
+    "Add text to queue": "Thêm văn bản vào hàng đợi",
+    "Cancel item edit": "Hủy chỉnh sửa",
+    "Clear queued text": "Xóa hàng đợi văn bản",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Nhấp vào bản xem trước PDF để đặt văn bản, rồi thêm vào hàng đợi. Các mục trong hàng đợi được xuất cùng nhau. Nếu hàng đợi trống, văn bản hiện tại được thêm một lần. Văn bản PDF hiện có không bị thay thế.",
+    "Update selected item": "Cập nhật mục đã chọn",
+    "No named attachments.": "Không có tệp đính kèm có tên.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Kéo các hình chữ nhật lên nội dung nhạy cảm. Mọi trang sẽ trở thành ảnh; hãy kiểm tra tài liệu xuất ra.",
+    "Undo last rectangle": "Hoàn tác hình chữ nhật cuối",
+    "Typed signature": "Chữ ký nhập bằng bàn phím",
+    "Draw signature": "Vẽ chữ ký",
+    "Upload signature image": "Tải ảnh chữ ký lên",
+    "Signature appearance": "Hình thức chữ ký",
+    "Draw your signature here": "Vẽ chữ ký của bạn tại đây",
+    "Clear signature": "Xóa chữ ký",
+    "Choose signature image": "Chọn ảnh chữ ký",
+    "Signature preview": "Xem trước chữ ký",
+    "Signature width (% of page)": "Chiều rộng chữ ký (% trang)",
+    "Insert after page": "Chèn sau trang",
+    "Reset the page list? You can undo this.": "Đặt lại danh sách trang? Bạn có thể hoàn tác.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Lớp phủ trên trang hiện tại (tọa độ theo point PDF từ góc dưới bên trái, trang chưa xoay). Không thay thế văn bản hiện có.",
+    "Text / typed signature / stamp": "Văn bản / chữ ký nhập / con dấu",
+    "Size": "Kích thước",
+    "Color": "Màu",
+    "Image width": "Chiều rộng ảnh",
+    "Image height": "Chiều cao ảnh",
+    "Image or signature file": "Tệp ảnh hoặc chữ ký",
+    "Add text": "Thêm văn bản",
+    "Add image or signature": "Thêm ảnh hoặc chữ ký",
+    "Import PDFs to begin.": "Nhập PDF để bắt đầu.",
+    "Select page ": "Chọn trang ",
+    "Page ": "Trang "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Chuyển Word sang PDF",
+      "description": "Chuyển đổi DOCX, DOC, DOTX trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Chuyển Excel sang PDF",
+      "description": "Chuyển đổi XLSX, XLS, XLTX trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "Chuyển PowerPoint sang PDF",
+      "description": "Chuyển đổi PPTX, PPT, PPS, POTX, PPSX trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "Chuyển ODT sang PDF",
+      "description": "Chuyển đổi ODT, OTT, FODT trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "Chuyển ODS sang PDF",
+      "description": "Chuyển đổi ODS, OTS, FODS trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "Chuyển ODP sang PDF",
+      "description": "Chuyển đổi ODP, OTP, FODP trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "Chuyển Bản vẽ OpenDocument sang PDF",
+      "description": "Chuyển đổi ODG, OTG, FODG trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Chuyển Apple Pages sang PDF",
+      "description": "Chuyển đổi PAGES trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại. Chỉ hỗ trợ gói ZIP iWork hiện đại dạng một tệp.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Chuyển Apple Numbers sang PDF",
+      "description": "Chuyển đổi NUMBERS trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại. Chỉ hỗ trợ gói ZIP iWork hiện đại dạng một tệp.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Chuyển Apple Keynote sang PDF",
+      "description": "Chuyển đổi KEY trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại. Chỉ hỗ trợ gói ZIP iWork hiện đại dạng một tệp.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "Chuyển WordPerfect sang PDF",
+      "description": "Chuyển đổi WPD trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Chuyển Publisher sang PDF",
+      "description": "Chuyển đổi PUB trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Chuyển Visio sang PDF",
+      "description": "Chuyển đổi VSD, VSDX trên máy chủ cách ly của chúng tôi. Tối đa 20 MB. Kiểm tra phông chữ và bố cục; các biến thể phức tạp hoặc không được hỗ trợ có thể chuyển đổi thất bại.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "Chuyển RTF sang PDF",
+      "description": "Chuyển RTF sang PDF bằng LibreOffice trên máy chủ của chúng tôi; phông chữ và bố cục có thể khác. Tối đa 20 MB.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "Chuyển CSV sang PDF",
+      "description": "Chuyển CSV sang PDF bằng LibreOffice trên máy chủ của chúng tôi; phông chữ và bố cục có thể khác. Tối đa 20 MB.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Chuyển Văn bản sang PDF",
+      "description": "Chuyển TXT sang PDF bằng LibreOffice trên máy chủ của chúng tôi; phông chữ và bố cục có thể khác. Tối đa 20 MB.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "Chuyển JPG sang PDF",
+      "description": "Gộp các ảnh JPEG thành một tài liệu PDF.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "Chuyển PNG sang PDF",
+      "description": "Gộp các ảnh PNG thành một tài liệu PDF.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "Chuyển WebP sang PDF",
+      "description": "Chuyển ảnh WebP sang PDF, mỗi trang một ảnh.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "Chuyển BMP sang PDF",
+      "description": "Chuyển ảnh BMP sang PDF, mỗi trang một ảnh.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "Chuyển PDF sang JPG",
+      "description": "Kết xuất các trang PDF thành ảnh JPEG trong tệp ZIP.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "Chuyển PDF sang PNG",
+      "description": "Kết xuất các trang PDF thành ảnh PNG trong tệp ZIP.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "Chuyển PDF sang WebP",
+      "description": "Kết xuất các trang PDF thành ảnh WebP trong tệp ZIP.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "Chuyển PDF sang BMP",
+      "description": "Kết xuất các trang PDF thành ảnh BMP 24 bit không nén trong tệp ZIP.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "Chuyển EPUB sang PDF",
+      "description": "Chuyển sách EPUB sang PDF với bố cục chương và hình ảnh.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "Chuyển FB2 sang PDF",
+      "description": "Chuyển sách FictionBook sang PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "Chuyển MOBI sang PDF",
+      "description": "Chuyển sách MOBI được hỗ trợ và không có DRM sang PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "Chuyển XPS sang PDF",
+      "description": "Chuyển tài liệu XPS và OpenXPS sang PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "Chuyển HEIC sang PDF",
+      "description": "Chuyển ảnh HEIC và HEIF sang PDF bằng bộ chuyển đổi cách ly.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Chuyển ảnh sang PDF",
+      "description": "Gộp ảnh JPEG và PNG thành một PDF.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Chuyển chữ thành đường viền",
+      "description": "Tái tạo chữ PDF dưới dạng đường viền vectơ. Có thể mất khả năng tìm kiếm văn bản, liên kết và biểu mẫu.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "Chuyển PDF sang SVG",
+      "description": "Xuất từng trang PDF thành SVG trong tệp ZIP, giữ đường dẫn vectơ khi có thể.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Chuyển Works sang PDF",
+      "description": "Chuyển đổi tài liệu Microsoft Works được hỗ trợ trên máy chủ cách ly của chúng tôi.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "Chuyển email sang PDF",
+      "description": "Chuyển nội dung và tiêu đề thư EML và MSG sang PDF. Chọn khổ giấy và tùy chọn hiển thị CC/BCC cùng danh sách tệp đính kèm.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "Gộp PDF",
+      "description": "Gộp nhiều tệp PDF theo thứ tự bạn chọn.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "Tách PDF",
+      "description": "Tách từng trang thành một tệp PDF riêng trong tệp ZIP.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Trích xuất trang",
+      "description": "Tạo PDF mới từ các trang hoặc phạm vi trang đã chọn.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Xóa trang",
+      "description": "Xóa các trang đã chọn khỏi PDF.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Sắp xếp lại trang",
+      "description": "Tạo PDF theo thứ tự trang bạn chỉ định.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Đảo thứ tự trang",
+      "description": "Đảo thứ tự tất cả các trang của PDF.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "Xoay PDF",
+      "description": "Xoay các trang 90, 180 hoặc 270 độ.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Thêm trang trống",
+      "description": "Thêm trang trống ở cuối có kích thước bằng trang cuối cùng.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Số trang",
+      "description": "Thêm số trang ở giữa phía dưới mỗi trang.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "Gộp PDF xen kẽ",
+      "description": "Xen kẽ các trang từ hai PDF trở lên và giữ lại những trang còn lại.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "Cắt lề PDF",
+      "description": "Điều chỉnh khung cắt hiển thị của từng trang. Nội dung ẩn vẫn còn; đây không phải là xóa thông tin nhạy cảm an toàn.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Nhiều trang PDF trên một tờ",
+      "description": "Sắp xếp 2 hoặc 4 trang trên mỗi tờ. Biểu mẫu tương tác và chú thích không được giữ lại.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "Đổi kích thước trang PDF",
+      "description": "Điều chỉnh nội dung theo A4, Letter hoặc A3, giữ nguyên tỷ lệ khung hình. Biểu mẫu và chú thích không được giữ lại.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "Xoay PDF theo góc tùy chỉnh",
+      "description": "Xoay nội dung trang theo góc bất kỳ và điều chỉnh vừa trang mới. Biểu mẫu và chú thích không được giữ lại.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "Chia trang PDF",
+      "description": "Chia mỗi trang thành hai nửa theo chiều ngang hoặc dọc. Nội dung gốc bị cắt có thể vẫn trích xuất được.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "Dàn trang tập sách PDF",
+      "description": "Sắp xếp trang để in tập sách ghim giữa trên giấy A4 ngang.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Đánh số Bates",
+      "description": "Thêm số tài liệu liên tiếp với tiền tố và số 0 đệm tùy chọn.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "Gộp PDF thành một trang dài",
+      "description": "Xếp các trang PDF theo chiều dọc thành một trang duy nhất. Biểu mẫu và chú thích không được giữ lại.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Xóa trang PDF trống về mặt hiển thị",
+      "description": "Xóa trang kết xuất màu trắng không có văn bản trích xuất hoặc chú thích. Có thể còn nội dung ẩn; giữ bản gốc và kiểm tra kết quả.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "Đặt nhãn trang PDF",
+      "description": "Thay nhãn trang logic bằng kiểu đánh số, tiền tố và số bắt đầu. Nội dung hiển thị không thay đổi.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "Chuyển PDF sang văn bản",
+      "description": "Trích xuất văn bản nhúng; trang quét cần OCR.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "Chuyển PDF sang JSON cho AI",
+      "description": "Xuất văn bản và số trang dưới dạng JSON có cấu trúc cho quy trình AI.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Chỉnh sửa siêu dữ liệu",
+      "description": "Chỉnh sửa tiêu đề, tác giả, chủ đề và từ khóa PDF.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Xem siêu dữ liệu",
+      "description": "Kiểm tra siêu dữ liệu thông dụng và số trang tài liệu.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Kích thước trang",
+      "description": "Xuất kích thước trang theo point và milimét.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "Làm phẳng biểu mẫu PDF",
+      "description": "Chuyển các trường biểu mẫu PDF tương tác thành nội dung trang tĩnh.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "Chuyển PDF sang ZIP",
+      "description": "Đóng gói các PDF thành tệp ZIP mà không thay đổi byte của chúng. Tên trùng lặp được phân biệt.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "Raster hóa PDF",
+      "description": "Kết xuất mỗi trang thành ảnh trong PDF; văn bản có thể tìm kiếm và biểu mẫu tương tác không được giữ lại.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Hình mờ văn bản",
+      "description": "Phủ văn bản hình mờ bằng hệ chữ được trình duyệt hỗ trợ. Hình mờ được thêm là một hình ảnh.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "Nén PDF",
+      "description": "Tối ưu cấu trúc PDF hoặc nén ảnh suy hao. Chế độ ảnh loại bỏ văn bản có thể tìm kiếm và biểu mẫu.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "Chuyển PDF sang Word",
+      "description": "Tạo DOCX với bố cục văn bản gần đúng có thể chỉnh sửa, văn bản thuần hoặc trang ảnh. Bố cục phức tạp, phông gốc và đồ họa có thể chỉnh sửa không được tái tạo. Không OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Thêm đầu trang và chân trang",
+      "description": "Phủ văn bản đầu trang và chân trang đa ngôn ngữ bằng phông trình duyệt. Văn bản được kết xuất thành ảnh.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Xóa siêu dữ liệu tài liệu",
+      "description": "Xóa từ điển thông tin tài liệu và siêu dữ liệu XMP trong danh mục. Không phải công cụ làm sạch quyền riêng tư toàn diện.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "Xóa chú thích PDF",
+      "description": "Xóa chú thích trang trừ widget biểu mẫu, bao gồm nhận xét và liên kết. Giữ widget biểu mẫu. Không phải công cụ xóa an toàn nội dung nhạy cảm.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "Bảo vệ PDF bằng mật khẩu",
+      "description": "Mã hóa PDF bằng AES-256 với mật khẩu người dùng và chủ sở hữu riêng biệt.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "Mở khóa PDF bằng mật khẩu",
+      "description": "Gỡ mã hóa khỏi PDF được phép xử lý bằng mật khẩu đúng.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "Tối ưu PDF cho web",
+      "description": "Tuyến tính hóa PDF để tải dần; kích thước tệp có thể tăng.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "Sửa cấu trúc PDF",
+      "description": "Thử khôi phục cấu trúc PDF; tệp hư hỏng nặng có thể không khôi phục được.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "Chuyển PDF quét sang văn bản (OCR)",
+      "description": "Nhận dạng văn bản trên trang PDF quét và xuất văn bản. Không tạo PDF có thể tìm kiếm.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Chuyển ảnh sang văn bản (OCR)",
+      "description": "Nhận dạng văn bản trong JPG và PNG bằng mô hình OCR cục bộ.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Tạo PDF quét có thể tìm kiếm",
+      "description": "Tái tạo các trang quét với lớp văn bản OCR. Biểu mẫu, chữ ký và nội dung vectơ có thể thay đổi.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Chuyển ảnh sang PDF có thể tìm kiếm",
+      "description": "Chuyển JPG hoặc PNG sang PDF có lớp văn bản OCR tìm kiếm được.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "Chuyển bảng PDF sang CSV",
+      "description": "Trích xuất hàng văn bản căn thẳng từ PDF dạng văn bản. Không OCR hoặc tái tạo ô gộp. Kiểm tra mọi kết quả. Giá trị giống công thức được xử lý để bảo đảm an toàn bảng tính.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "Chuyển bảng PDF sang Excel",
+      "description": "Xuất hàng văn bản căn thẳng sang trang tính XLSX có thể chỉnh sửa. Giá trị là văn bản, không phải công thức; không tái tạo định dạng gốc và bảng phức tạp. Kiểm tra kết quả.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "Thêm văn bản vào PDF",
+      "description": "Đặt nhiều lớp phủ văn bản trên các trang, chỉnh vị trí, kích thước và màu, xem trước rồi xuất cùng nhau. Không thay thế văn bản PDF hiện có.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Thêm chữ ký hiển thị",
+      "description": "Nhập, vẽ hoặc tải ảnh chữ ký lên và đặt trên trang PDF. Đây không phải chữ ký số dựa trên chứng thư.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "Thêm con dấu PDF",
+      "description": "Đặt con dấu tùy chỉnh hiển thị trên trang đã chọn.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "Tạo trường biểu mẫu PDF",
+      "description": "Thêm trường văn bản và ô kiểm bằng tọa độ trang.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "Điền biểu mẫu PDF",
+      "description": "Đọc và điền trường AcroForm hiện có. Không hỗ trợ XFA và biểu mẫu động phức tạp.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "Đính kèm tệp vào PDF",
+      "description": "Chọn PDF trước, sau đó chọn tệp để nhúng làm tệp đính kèm.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "Trích xuất tệp đính kèm PDF",
+      "description": "Tải tệp đính kèm được nhúng trong tài liệu dưới dạng ZIP.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "Tạo dấu trang PDF",
+      "description": "Tạo dấu trang cấp cao nhất trong PDF chưa có cấu trúc dấu trang.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "Văn bản và tọa độ PDF sang JSON",
+      "description": "Xuất kích thước trang và vị trí văn bản nhúng thành JSON có cấu trúc. Không OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "Văn bản PDF sang Markdown",
+      "description": "Xuất văn bản nhúng theo mục từng trang, xử lý ký tự đặc biệt Markdown. Không tái tạo bố cục hoặc tiêu đề.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Trích xuất ảnh nhúng PDF",
+      "description": "Xuất ảnh raster đã giải mã được hỗ trợ thành PNG. Không bao gồm đối tượng vectơ và mặt nạ ảnh phức tạp.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "Chuyển PDF sang TIFF",
+      "description": "Kết xuất mỗi trang PDF thành TIFF RGB không nén trong ZIP.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "Đảo màu PDF",
+      "description": "Đảo màu các trang đã kết xuất. Đầu ra dạng ảnh, không có văn bản chỉnh sửa được, biểu mẫu hoặc chữ ký.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "Chuyển PDF sang thang xám",
+      "description": "Chuyển các trang đã kết xuất thành PDF dạng ảnh thang xám.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "Chỉnh độ sáng và tương phản PDF",
+      "description": "Chỉnh độ sáng và tương phản của trang đã kết xuất. Đầu ra dạng ảnh.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "Giảm mức màu PDF",
+      "description": "Giảm mức màu RGB đã kết xuất để tạo PDF dạng ảnh.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Hiệu ứng quét đơn sắc PDF",
+      "description": "Chuyển trang đã kết xuất thành ảnh đơn sắc tương phản cao. Không thêm dấu hoặc con dấu nhân tạo.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "So sánh trang PDF trực quan",
+      "description": "So sánh hai PDF và tải báo cáo đánh dấu pixel thay đổi. Không so sánh ngữ nghĩa hoặc chữ ký.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "Thêm màu nền PDF",
+      "description": "Đặt màu phía sau vùng trang chưa tô. Nền đục hiện có vẫn giữ nguyên. Không giữ biểu mẫu và chú thích.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "Thêm ảnh vào PDF",
+      "description": "Chọn PDF trước rồi chọn một JPG hoặc PNG, đặt ảnh trên trang.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "Chuyển TIFF sang PDF (định dạng cơ bản)",
+      "description": "Chuyển trang TIFF 8 bit thang xám/RGB không nén hoặc PackBits. Không hỗ trợ mã hóa khác và TIFF đã xoay.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "Chuyển SVG tĩnh sang PDF",
+      "description": "Raster hóa hình dạng và văn bản SVG tự chứa. Từ chối tài nguyên bên ngoài, tập lệnh, CSS và phần tử không được hỗ trợ.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "Chuyển truyện CBZ sang PDF",
+      "description": "Chuyển tối đa 50 ảnh JPG, PNG hoặc WebP trong CBZ theo thứ tự tên tệp tự nhiên.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "Chuyển GIF sang PDF (khung đầu)",
+      "description": "Tạo PDF từ khung GIF đầu tiên được giải mã. Không giữ hoạt ảnh.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "Chuyển AVIF sang PDF",
+      "description": "Chuyển ảnh AVIF bằng bộ giải mã của trình duyệt. Yêu cầu trình duyệt hỗ trợ.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "Chuyển đổi nguồn JSON thành PDF",
+      "description": "Định dạng nguồn JSON mà không thay đổi các chữ số, sau đó chuyển đổi thành PDF trên máy chủ của chúng tôi. Chỉ hỗ trợ UTF-8; tối đa 2 MB.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "Chuyển đổi nguồn XML thành PDF",
+      "description": "In nguồn XML đã được xác thực thành tệp PDF trên máy chủ của chúng tôi. DTD và các thực thể bên ngoài bị từ chối. Chỉ hỗ trợ UTF-8; tối đa 2 MB.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown thành PDF (định dạng cơ bản)",
+      "description": "Chuyển đổi tiêu đề, danh sách, đoạn văn và khối mã qua máy chủ của chúng tôi. Cú pháp Markdown khác được giữ nguyên dạng văn bản; không hỗ trợ hình ảnh từ xa. Chỉ hỗ trợ UTF-8, tối đa 2 MB.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF thành PowerPoint (slide hình ảnh)",
+      "description": "Xuất các trang PDF thành các slide hình ảnh trong tệp PPTX thực tế. Văn bản và các đối tượng riêng lẻ không thể chỉnh sửa.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Chèn mục lục PDF có thể nhấp",
+      "description": "Chèn các trang mục lục ở đầu tài liệu có kèm liên kết đến các trang gốc. Tiêu đề mục hỗ trợ bảng mã Latin ASCII.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "Xuất giá trị biểu mẫu PDF",
+      "description": "Xuất tên trường AcroForm hiện có, các giá trị được hỗ trợ và tùy chọn dưới dạng JSON.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Gỡ bỏ tệp đính kèm PDF có tên",
+      "description": "Xóa chỉ mục tệp đính kèm có tên của tài liệu. Các luồng được nhúng và các tệp liên quan khác có thể vẫn còn lại; đây không phải là tính năng xóa bảo mật.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "Kiểm tra cấu trúc PDF",
+      "description": "Chạy các kiểm tra cấu trúc QPDF và tải xuống báo cáo chẩn đoán. Đây không phải là dịch vụ xác minh chữ ký hoặc phần mềm độc hại.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "Che kín vùng PDF (tái tạo dạng raster)",
+      "description": "Vẽ hình chữ nhật đè lên nội dung nhạy cảm và tái tạo lại tất cả các trang dưới dạng hình ảnh. Các lớp văn bản gốc, tệp đính kèm, biểu mẫu và chữ ký không được giữ lại. Hãy xem xét kỹ mọi trang được xuất trước khi chia sẻ.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Làm thẳng PDF đã quét",
+      "description": "Ước tính độ nghiêng nhỏ của dòng văn bản hoặc nhập góc hiệu chỉnh, sau đó tạo lại các trang hình ảnh. Các ước tính tự động yếu sẽ bị bỏ qua.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "Đặt quyền sử dụng PDF",
+      "description": "Áp dụng AES-256 và các cờ quyền in ấn, chỉnh sửa và trích xuất cho tệp PDF chưa mã hóa. Việc thực thi tùy thuộc vào trình đọc PDF.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "Chọn lọc và xóa tệp đính kèm PDF",
+      "description": "Liệt kê các tệp đính kèm được đặt tên và xóa các mục đã chọn bằng QPDF. Các luồng liên quan có thể vẫn còn; đây không phải là xóa bảo mật.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "Chuyển đổi PDF sang PDF/A",
+      "description": "Chuyển đổi sang cấu hình PDF/A đã chọn trên máy chủ cô lập của chúng tôi và xác thực lại trước khi tải xuống. Giữ nguyên tệp gốc. Tối đa 20 MB.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "Xác thực PDF/A",
+      "description": "Tải lên tệp PDF lên máy chủ cô lập của chúng tôi để kiểm tra cấu hình PDF/A đã chọn. Không phải là chứng nhận độc lập. Tối đa 20 MB.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "Làm cho PDF có thể truy cập (PDF/UA)",
+      "description": "Sửa đổi tệp PDF hướng tới PDF/UA-1 hoặc PDF/UA-2, sau đó xác thực kết quả. Việc gán thẻ tự động không thể tự tạo mô tả hình ảnh chính xác hoặc đảm bảo khả năng truy cập; chỉ tải xuống khi công cụ xác nhận tuân thủ.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "Xác thực khả năng truy cập PDF (PDF/UA)",
+      "description": "Kiểm tra tệp PDF theo tiêu chuẩn PDF/UA-1 hoặc PDF/UA-2 và tải xuống báo cáo chi tiết. Việc xác thực tự động là một kiểm tra kỹ thuật, không thay thế cho việc đánh giá khả năng truy cập của con người.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Xác thực PDF hóa đơn điện tử Factur-X",
+      "description": "Xác thực tệp PDF hóa đơn hỗn hợp Factur-X, bao gồm các quy tắc lưu trữ PDF/A-3b và dữ liệu hóa đơn XML được nhúng. Thao tác này kiểm tra định dạng tài liệu, không phải việc chấp nhận thuế hay tính xác thực của hóa đơn.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "Trích xuất bảng PDF",
+      "description": "Trích xuất các hàng dựa trên văn bản đã căn chỉnh thành CSV, JSON hoặc Markdown. Xem lại các cột được suy luận; các bản quét và bảng gộp phức tạp không được hỗ trợ.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "Quy trình tuần tự PDF",
+      "description": "Liên kết các thao tác PDF cục bộ được hỗ trợ theo thứ tự đã chỉ định và tải xuống tệp PDF cuối cùng. Giữ nguyên bản gốc; các chỉnh sửa có thể làm mất hiệu lực của chữ ký.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "Khả năng hiển thị lớp PDF",
+      "description": "Kiểm tra các nhóm nội dung tùy chọn của PDF, thay đổi khả năng hiển thị lớp mặc định hoặc xuất báo cáo JSON. Nội dung bị ẩn vẫn nằm trong tài liệu. Các cấu hình bị khóa, tự động và mơ hồ bị hạn chế.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "Ký chứng chỉ PDF (PAdES)",
+      "description": "Ký vào tệp PDF chưa ký tại cục bộ bằng chứng chỉ P12/PFX sử dụng PAdES B-B. Không tải lên chứng chỉ hoặc đóng dấu thời gian đáng tin cậy; độ tin cậy của chứng chỉ không được thiết lập.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "Kiểm tra tính toàn vẹn chữ ký PDF",
+      "description": "Kiểm tra một chữ ký CMS tách rời bao trùm toàn bộ tệp PDF hiện tại. Xuất báo cáo; độ tin cậy của chứng thư số, việc thu hồi, dấu thời gian và các thay đổi gia tăng không được đánh giá.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD sang PDF",
+      "description": "Chuyển đổi hình ảnh tổng hợp PSD 8-bit được hỗ trợ sang PDF trên máy chủ cô lập của chúng tôi (tối đa 20 MB). Các lớp có thể chỉnh sửa không được giữ lại.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "Gỡ bỏ hạn chế PDF",
+      "description": "Gỡ bỏ mã hóa và các hạn chế sử dụng bằng mật khẩu chủ sở hữu tài liệu. Các tệp được giữ lại trong trình duyệt này.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "Công cụ tổng hợp PDF",
+      "description": "Nhập, sắp xếp, chỉnh sửa và xuất các trang PDF trong một không gian làm việc cục bộ.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Thay đổi màu văn bản",
+      "description": "Thay đổi màu văn bản PDF gốc tại cục bộ. Các hình ảnh được quét và đồ họa không được tô màu lại.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "Làm sạch PDF",
+      "description": "Chọn các tính năng tài liệu để xóa tại cục bộ. Đây không phải là sự đảm bảo rằng văn bản trang hiển thị hoặc ẩn không chứa thông tin nhạy cảm.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

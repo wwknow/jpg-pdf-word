@@ -1,0 +1,1958 @@
+{
+  "source_language": "en",
+  "target_languages": [
+    "ar",
+    "be",
+    "da",
+    "de",
+    "es",
+    "fr",
+    "id",
+    "it",
+    "nl",
+    "pt",
+    "tr",
+    "vi"
+  ],
+  "ui": {
+    "ASCII prefix": {
+      "line": 104,
+      "zh": "ASCII 前缀"
+    },
+    "About": {
+      "line": 15,
+      "zh": "关于我们"
+    },
+    "Action": {
+      "line": 160,
+      "zh": "操作"
+    },
+    "Add page numbers": {
+      "line": 154,
+      "zh": "添加页码"
+    },
+    "All": {
+      "line": 139,
+      "zh": "全部"
+    },
+    "All PDF tools": {
+      "line": 25,
+      "zh": "全部 PDF 工具"
+    },
+    "All tools": {
+      "line": 170,
+      "zh": "全部工具"
+    },
+    "Allow": {
+      "line": 140,
+      "zh": "允许"
+    },
+    "Annotations": {
+      "line": 139,
+      "zh": "批注"
+    },
+    "Approximate editable layout": {
+      "line": 158,
+      "zh": "近似可编辑排版"
+    },
+    "Attachment keys to remove (select below or JSON)": {
+      "line": 142,
+      "zh": "要移除的附件键（下方选择或 JSON）"
+    },
+    "Authorized use": {
+      "line": 181,
+      "zh": "合法授权使用"
+    },
+    "Background color": {
+      "line": 116,
+      "zh": "背景色"
+    },
+    "Black/white threshold (0–255)": {
+      "line": 113,
+      "zh": "黑白阈值（0–255）"
+    },
+    "Bookmarks (JSON; page numbers start at 1)": {
+      "line": 99,
+      "zh": "书签 JSON（页码从1开始）"
+    },
+    "Brightness (-100 to 100)": {
+      "line": 110,
+      "zh": "亮度（-100 至 100）"
+    },
+    "Browse every available tool.": {
+      "line": 25,
+      "zh": "浏览所有可用工具。"
+    },
+    "Browser components": {
+      "line": 191,
+      "zh": "浏览器组件"
+    },
+    "Can scanned PDFs be converted to editable text?": {
+      "line": 45,
+      "zh": "扫描件能转换为可编辑文字吗？"
+    },
+    "Certificate password (not uploaded)": {
+      "line": 163,
+      "zh": "证书密码（不上传）"
+    },
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": {
+      "line": 182,
+      "zh": "选择文件前请查看工具的处理提示。本地处理在浏览器内完成；服务器转换需要将选定文件发送至本站服务。"
+    },
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": {
+      "line": 21,
+      "zh": "选择工具整理、转换或编辑文档。大部分工具在浏览器内处理；Office、格式化文本、邮件、电子书、HEIC、XPS、矢量导出及 PDF 合规工具上传至本站服务器，无需注册。"
+    },
+    "Choose an editing, annotation or document inspection tool.": {
+      "line": 27,
+      "zh": "选择编辑、批注或文档检查工具。"
+    },
+    "Choose files": {
+      "line": 168,
+      "zh": "选择文件"
+    },
+    "Choose files or drop them here": {
+      "line": 168,
+      "zh": "选择文件或拖放至此"
+    },
+    "Clear files": {
+      "line": 168,
+      "zh": "清空文件"
+    },
+    "Combine, split and organize pages.": {
+      "line": 28,
+      "zh": "合并、拆分及整理页面。"
+    },
+    "Compression mode": {
+      "line": 66,
+      "zh": "压缩模式"
+    },
+    "Confirm image-only output if visual rebuild is selected": {
+      "line": 62,
+      "zh": "选择视觉重建时，我确认接受纯图像输出"
+    },
+    "Contact": {
+      "line": 15,
+      "zh": "联系我们"
+    },
+    "Contact WWKNOW": {
+      "line": 37,
+      "zh": "联系 WWKNOW"
+    },
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": {
+      "line": 38,
+      "zh": "工具支持、故障反馈或无障碍问题请联系我们。请注明工具名称和错误详情，勿发送私钥、密码或敏感文件。"
+    },
+    "Contrast (-100 to 100)": {
+      "line": 111,
+      "zh": "对比度（-100 至 100）"
+    },
+    "Convert": {
+      "line": 16,
+      "zh": "格式转换"
+    },
+    "Convert PDF, images and office documents.": {
+      "line": 26,
+      "zh": "转换 PDF、图片及办公文档。"
+    },
+    "Correction angle (-15 to 15; blank = auto)": {
+      "line": 133,
+      "zh": "校正角度（-15 至 15；留空自动）"
+    },
+    "Counterclockwise angle (-360 to 360)": {
+      "line": 100,
+      "zh": "逆时针角度（-360 至 360）"
+    },
+    "Crop 5% margins": {
+      "line": 154,
+      "zh": "裁切5%边距"
+    },
+    "Dark": {
+      "line": 15,
+      "zh": "夜间"
+    },
+    "Disallow": {
+      "line": 140,
+      "zh": "不允许"
+    },
+    "Distinct owner password": {
+      "line": 137,
+      "zh": "不同的所有者密码"
+    },
+    "Do files leave my device?": {
+      "line": 42,
+      "zh": "文件会离开设备吗？"
+    },
+    "Document language": {
+      "line": 150,
+      "zh": "文档语言"
+    },
+    "Document owner password": {
+      "line": 79,
+      "zh": "文档所有者密码"
+    },
+    "Edit & inspect": {
+      "line": 16,
+      "zh": "编辑与检查"
+    },
+    "Editing": {
+      "line": 139,
+      "zh": "编辑"
+    },
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": {
+      "line": 44,
+      "zh": "编辑可能使原有数字签名失效，请保留签名原件。可见签名不等于证书签名。"
+    },
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": {
+      "line": 43,
+      "zh": "加密、损坏、超大或不受支持的文件可能失败。请使用支持的格式或较小的文档，保留原件。"
+    },
+    "Entries (JSON; original page numbers)": {
+      "line": 123,
+      "zh": "目录条目 JSON（原始页码）"
+    },
+    "Everyday PDF work, made simpler.": {
+      "line": 20,
+      "zh": "让 PDF 文档处理更简单"
+    },
+    "Export inspection report": {
+      "line": 160,
+      "zh": "导出检查报告"
+    },
+    "Field definitions (JSON; coordinates in points from bottom left)": {
+      "line": 95,
+      "zh": "字段定义 JSON（左下角为原点，单位点）"
+    },
+    "Field values (JSON; or fill controls below)": {
+      "line": 97,
+      "zh": "字段值 JSON（或填写下方控件）"
+    },
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": {
+      "line": 170,
+      "zh": "文件在浏览器本地处理。复制页面可能改变文档级功能并使数字签名失效，请保留原文件。"
+    },
+    "Find a PDF tool…": {
+      "line": 22,
+      "zh": "搜索 PDF 工具…"
+    },
+    "Find a tool": {
+      "line": 22,
+      "zh": "搜索工具"
+    },
+    "Find a tool…": {
+      "line": 35,
+      "zh": "搜索工具…"
+    },
+    "Flatten forms": {
+      "line": 58,
+      "zh": "扁平化表单"
+    },
+    "Flatten visible layers and remove fonts (image-only rebuild)": {
+      "line": 60,
+      "zh": "固定可见图层并移除字体（纯图像重建）"
+    },
+    "Footer": {
+      "line": 75,
+      "zh": "页脚"
+    },
+    "Form filling": {
+      "line": 139,
+      "zh": "填写表单"
+    },
+    "Free online PDF tools": {
+      "line": 22,
+      "zh": "免费在线 PDF 工具"
+    },
+    "Full": {
+      "line": 138,
+      "zh": "允许"
+    },
+    "Header": {
+      "line": 74,
+      "zh": "页眉"
+    },
+    "How to use this tool": {
+      "line": 168,
+      "zh": "如何使用"
+    },
+    "Image quality": {
+      "line": 67,
+      "zh": "图像质量"
+    },
+    "Image width (%)": {
+      "line": 121,
+      "zh": "图片宽度 (%)"
+    },
+    "Include CC and BCC": {
+      "line": 55,
+      "zh": "包含抄送及密送"
+    },
+    "Include attachment list": {
+      "line": 55,
+      "zh": "包含附件清单"
+    },
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": {
+      "line": 183,
+      "zh": "请保留原文件，使用前核对输出。转换、编辑和重建可能改变排版、无障碍属性、签名或文档功能。"
+    },
+    "Label prefix": {
+      "line": 127,
+      "zh": "页码前缀"
+    },
+    "Layer states (select below or provide JSON)": {
+      "line": 161,
+      "zh": "图层状态（下方选择或提供 JSON）"
+    },
+    "Left / right": {
+      "line": 102,
+      "zh": "左右"
+    },
+    "Left position (%)": {
+      "line": 119,
+      "zh": "左侧位置 (%)"
+    },
+    "Levels per RGB channel (2–16)": {
+      "line": 112,
+      "zh": "RGB 各通道色阶（2–16）"
+    },
+    "Licensing": {
+      "line": 15,
+      "zh": "授权许可"
+    },
+    "Light": {
+      "line": 15,
+      "zh": "白天"
+    },
+    "Lossy image mode": {
+      "line": 66,
+      "zh": "有损图像模式"
+    },
+    "Low resolution": {
+      "line": 138,
+      "zh": "低分辨率"
+    },
+    "Margin on each edge (%)": {
+      "line": 68,
+      "zh": "每边裁剪比例 (%)"
+    },
+    "Merge and split PDF": {
+      "line": 28,
+      "zh": "PDF 合并与拆分"
+    },
+    "Metadata and thumbnails": {
+      "line": 58,
+      "zh": "元数据及缩略图"
+    },
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": {
+      "line": 42,
+      "zh": "多数工具在本地运行；Office、格式化文本和 PDF 合规工具使用隔离服务器。请先查看工具页面处理提示。"
+    },
+    "No matching tools.": {
+      "line": 22,
+      "zh": "未找到匹配工具。"
+    },
+    "Notice": {
+      "line": 190,
+      "zh": "许可声明"
+    },
+    "Number width": {
+      "line": 106,
+      "zh": "编号位数"
+    },
+    "Numbering style": {
+      "line": 129,
+      "zh": "编号样式"
+    },
+    "Open-source components and licensing": {
+      "line": 187,
+      "zh": "开源组件与许可"
+    },
+    "Optimize for web": {
+      "line": 154,
+      "zh": "网页快速加载"
+    },
+    "Optional column starts (PDF points; auto if empty)": {
+      "line": 85,
+      "zh": "可选列起点（PDF 点，留空自动识别）"
+    },
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": {
+      "line": 61,
+      "zh": "可选完整视觉重建：移除隐藏图层、文字层及文档结构，可搜索文字将丢失。请保留上方八项选项。如需矢量轮廓，使用文字转轮廓工具。"
+    },
+    "Organize PDF": {
+      "line": 16,
+      "zh": "整理 PDF"
+    },
+    "Output format": {
+      "line": 152,
+      "zh": "输出格式"
+    },
+    "Overlay text / signature": {
+      "line": 89,
+      "zh": "叠加文字或签名"
+    },
+    "PDF conversion tools": {
+      "line": 26,
+      "zh": "PDF 格式转换"
+    },
+    "PDF editing tools": {
+      "line": 27,
+      "zh": "PDF 编辑工具"
+    },
+    "PDF opening password": {
+      "line": 136,
+      "zh": "PDF 打开密码"
+    },
+    "PDF password": {
+      "line": 77,
+      "zh": "PDF 密码"
+    },
+    "PDF password if required": {
+      "line": 125,
+      "zh": "如有需要输入 PDF 密码"
+    },
+    "PDF security and privacy tools": {
+      "line": 29,
+      "zh": "PDF 安全与隐私工具"
+    },
+    "PDF tools FAQ": {
+      "line": 40,
+      "zh": "PDF 工具常见问题"
+    },
+    "PDF/A profile": {
+      "line": 145,
+      "zh": "PDF/A 标准"
+    },
+    "PDF/UA profile": {
+      "line": 148,
+      "zh": "PDF/UA 标准"
+    },
+    "Page assembly": {
+      "line": 139,
+      "zh": "页面整理"
+    },
+    "Page number": {
+      "line": 118,
+      "zh": "页码"
+    },
+    "Page numbers / ranges": {
+      "line": 63,
+      "zh": "页码 / 范围"
+    },
+    "Pages per sheet": {
+      "line": 72,
+      "zh": "每张页数"
+    },
+    "Paper size": {
+      "line": 71,
+      "zh": "纸张尺寸"
+    },
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": {
+      "line": 168,
+      "zh": "暂不支持部分加密文档和超大文件。编辑或重建PDF可能使现有数字签名失效或改变文档级功能。"
+    },
+    "Pixel difference threshold (0–254)": {
+      "line": 114,
+      "zh": "像素差异阈值（0–254）"
+    },
+    "Plain editable text": {
+      "line": 158,
+      "zh": "可编辑纯文字"
+    },
+    "Printing": {
+      "line": 138,
+      "zh": "打印"
+    },
+    "Privacy": {
+      "line": 185,
+      "zh": "隐私政策"
+    },
+    "Process and download the result. Keep the original files.": {
+      "line": 168,
+      "zh": "处理并下载结果，保留原始文件。"
+    },
+    "Process files": {
+      "line": 168,
+      "zh": "开始处理"
+    },
+    "Processed on your device": {
+      "line": 168,
+      "zh": "在您的设备内处理"
+    },
+    "Processing and privacy": {
+      "line": 182,
+      "zh": "处理与隐私"
+    },
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": {
+      "line": 29,
+      "zh": "保护文档、检查结构及移除选定信息。请保留原件并复核输出。"
+    },
+    "Recognition language": {
+      "line": 83,
+      "zh": "识别语言"
+    },
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": {
+      "line": 131,
+      "zh": "脱敏区域（下方框选或 JSON；左上角百分比坐标）"
+    },
+    "Related tools": {
+      "line": 168,
+      "zh": "相关工具"
+    },
+    "Remove JavaScript": {
+      "line": 58,
+      "zh": "移除 JavaScript"
+    },
+    "Remove MarkInfo": {
+      "line": 58,
+      "zh": "移除 MarkInfo"
+    },
+    "Remove annotations": {
+      "line": 58,
+      "zh": "移除批注"
+    },
+    "Remove attachments": {
+      "line": 58,
+      "zh": "移除附件"
+    },
+    "Remove links and external actions": {
+      "line": 58,
+      "zh": "移除链接及外部动作"
+    },
+    "Remove metadata": {
+      "line": 154,
+      "zh": "移除元数据"
+    },
+    "Remove structure tree": {
+      "line": 58,
+      "zh": "移除结构树"
+    },
+    "Render scale": {
+      "line": 108,
+      "zh": "渲染倍率"
+    },
+    "Reverse pages": {
+      "line": 154,
+      "zh": "反转页序"
+    },
+    "Review file order and any tool settings.": {
+      "line": 168,
+      "zh": "确认文件顺序及处理设置。"
+    },
+    "Review your results": {
+      "line": 183,
+      "zh": "核对处理结果"
+    },
+    "Rotate 180°": {
+      "line": 154,
+      "zh": "旋转180°"
+    },
+    "Rotate 270°": {
+      "line": 154,
+      "zh": "旋转270°"
+    },
+    "Rotate 90°": {
+      "line": 154,
+      "zh": "旋转90°"
+    },
+    "Rotation": {
+      "line": 64,
+      "zh": "旋转角度"
+    },
+    "Save layer visibility": {
+      "line": 160,
+      "zh": "保存图层可见状态"
+    },
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": {
+      "line": 164,
+      "zh": "选择一份未签名 PDF 及一份 P12/PFX 证书。不含可信时间戳或公共信任检查，保留原件。"
+    },
+    "Select the required input files.": {
+      "line": 168,
+      "zh": "选择需要处理的文件。"
+    },
+    "Service availability": {
+      "line": 184,
+      "zh": "服务可用性"
+    },
+    "Skip": {
+      "line": 154,
+      "zh": "跳过"
+    },
+    "Split direction": {
+      "line": 102,
+      "zh": "分割方向"
+    },
+    "Starting number": {
+      "line": 128,
+      "zh": "起始编号"
+    },
+    "Step": {
+      "line": 156,
+      "zh": "步骤"
+    },
+    "Structure only": {
+      "line": 66,
+      "zh": "仅结构优化"
+    },
+    "System": {
+      "line": 15,
+      "zh": "系统"
+    },
+    "Terms": {
+      "line": 15,
+      "zh": "使用条款"
+    },
+    "Terms of use": {
+      "line": 178,
+      "zh": "使用条款"
+    },
+    "Text and image extraction": {
+      "line": 140,
+      "zh": "文字及图像提取"
+    },
+    "Text color": {
+      "line": 52,
+      "zh": "文字颜色"
+    },
+    "Text size (points)": {
+      "line": 93,
+      "zh": "文字大小（点）"
+    },
+    "Theme": {
+      "line": 15,
+      "zh": "主题"
+    },
+    "Top / bottom": {
+      "line": 102,
+      "zh": "上下"
+    },
+    "Top position (%)": {
+      "line": 120,
+      "zh": "顶部位置 (%)"
+    },
+    "Uploaded to our server for conversion · max 2 MB": {
+      "line": 168,
+      "zh": "上传至本站服务器转换 · 最大 2 MB"
+    },
+    "Uploaded to our server for conversion · max 20 MB": {
+      "line": 168,
+      "zh": "上传至本站服务器转换 · 最大 20 MB"
+    },
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": {
+      "line": 45,
+      "zh": "图片型文档请使用 OCR，并复核识别结果；不保证识别或版式完全正确。"
+    },
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": {
+      "line": 181,
+      "zh": "仅处理您拥有或获授权处理的文件。不得上传违法材料、滥用服务或干扰其他用户。"
+    },
+    "Visual image pages (not editable text)": {
+      "line": 158,
+      "zh": "视觉图片页面（文字不可编辑）"
+    },
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": {
+      "line": 188,
+      "zh": "WWKNOW PDF Tools 使用独立开发的应用代码及按各自许可使用的第三方组件。组件声明不改变第三方软件的权利归属。"
+    },
+    "Watermark text": {
+      "line": 69,
+      "zh": "水印文字"
+    },
+    "Why did a conversion fail?": {
+      "line": 43,
+      "zh": "为什么转换失败？"
+    },
+    "Will editing preserve a digital signature?": {
+      "line": 44,
+      "zh": "编辑后会保留数字签名吗？"
+    },
+    "Word output mode": {
+      "line": 158,
+      "zh": "Word 输出模式"
+    },
+    "Your document workspace": {
+      "line": 22,
+      "zh": "文档效率工具"
+    },
+    "Language": [
+      "build.py"
+    ],
+    "DOCUMENT TOOLS": [
+      "build.py"
+    ],
+    "1,3-5": {
+      "zh": "1,3-5",
+      "zh-TW": "1,3-5"
+    },
+    "Author": {
+      "zh": "作者",
+      "zh-TW": "作者"
+    },
+    "Blank = all pages": {
+      "zh": "留空 = 全部页面",
+      "zh-TW": "留空 = 全部页面"
+    },
+    "Keywords (comma-separated)": {
+      "zh": "关键词（逗号分隔）",
+      "zh-TW": "关键词（逗号分隔）"
+    },
+    "Subject": {
+      "zh": "主题",
+      "zh-TW": "主题"
+    },
+    "Title": {
+      "zh": "标题",
+      "zh-TW": "标题"
+    },
+    "Home": {
+      "zh": "首页",
+      "zh-TW": "首頁",
+      "line": 0
+    },
+    "Get started": {
+      "zh": "立即开始",
+      "zh-TW": "立即開始",
+      "line": 0
+    },
+    "No account required": {
+      "zh": "无需注册",
+      "zh-TW": "無需註冊",
+      "line": 0
+    },
+    "Most tools run locally": {
+      "zh": "多数工具本地处理",
+      "zh-TW": "多數工具在本機處理",
+      "line": 0
+    },
+    "Why choose WWKNOW PDF?": {
+      "zh": "为什么选择 WWKNOW PDF？",
+      "zh-TW": "為什麼選擇 WWKNOW PDF？",
+      "line": 0
+    },
+    "130 document tools": {
+      "zh": "130 项文档工具",
+      "zh-TW": "130 項文件工具",
+      "line": 0
+    },
+    "Use the tool processing notice to distinguish local and server conversion.": {
+      "zh": "请根据工具处理提示区分本地与服务器转换。",
+      "zh-TW": "請依工具處理提示區分本機與伺服器轉換。",
+      "line": 0
+    },
+    "Popular Tools": {
+      "zh": "热门工具",
+      "zh-TW": "熱門工具",
+      "line": 0
+    },
+    "Edit & Annotate": {
+      "zh": "编辑与注释",
+      "zh-TW": "編輯與註解",
+      "line": 0
+    },
+    "Convert to PDF": {
+      "zh": "转换为 PDF",
+      "zh-TW": "轉換為 PDF",
+      "line": 0
+    },
+    "Convert from PDF": {
+      "zh": "从 PDF 转换",
+      "zh-TW": "從 PDF 轉換",
+      "line": 0
+    },
+    "Organize & Manage": {
+      "zh": "组织与管理",
+      "zh-TW": "組織與管理",
+      "line": 0
+    },
+    "Optimize & Repair": {
+      "zh": "优化与修复",
+      "zh-TW": "最佳化與修復",
+      "line": 0
+    },
+    "Secure PDF": {
+      "zh": "PDF 安全",
+      "zh-TW": "PDF 安全",
+      "line": 0
+    },
+    "Batch processing": {
+      "zh": "批量处理",
+      "zh-TW": "批次處理",
+      "line": 0
+    },
+    "File preview": {
+      "zh": "文件预览",
+      "zh-TW": "檔案預覽",
+      "line": 0
+    },
+    "Document protection": {
+      "zh": "文档保护",
+      "zh-TW": "文件保護",
+      "line": 0
+    },
+    "Your privacy and document security": {
+      "zh": "您的隐私与文档安全",
+      "zh-TW": "您的隱私與文件安全",
+      "line": 0
+    },
+    "Supported document formats": {
+      "zh": "支持的文档格式",
+      "zh-TW": "支援的文件格式",
+      "line": 0
+    },
+    "Is WWKNOW PDF free?": {
+      "zh": "WWKNOW PDF 免费吗？",
+      "zh-TW": "WWKNOW PDF 免費嗎？",
+      "line": 0
+    },
+    "Does it work on Mac, Windows and mobile?": {
+      "zh": "支持 Mac、Windows 和手机吗？",
+      "zh-TW": "支援 Mac、Windows 和手機嗎？",
+      "line": 0
+    },
+    "How does WWKNOW PDF address GDPR and privacy?": {
+      "zh": "如何处理 GDPR 和隐私保护问题？",
+      "zh-TW": "如何處理 GDPR 和隱私保護問題？",
+      "line": 0
+    },
+    "Do you store or track files?": {
+      "zh": "会存储或跟踪我的文件吗？",
+      "zh-TW": "會儲存或追蹤我的檔案嗎？",
+      "line": 0
+    },
+    "What makes WWKNOW PDF different?": {
+      "zh": "WWKNOW PDF 与其他工具有什么不同？",
+      "zh-TW": "WWKNOW PDF 與其他工具有何不同？",
+      "line": 0
+    },
+    "How does browser processing protect files?": {
+      "zh": "浏览器处理如何保护文件？",
+      "zh-TW": "瀏覽器處理如何保護檔案？",
+      "line": 0
+    },
+    "Do you use cookies or analytics?": {
+      "zh": "是否使用 Cookie 或分析服务？",
+      "zh-TW": "是否使用 Cookie 或分析服務？",
+      "line": 0
+    },
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": {
+      "zh": "可在 Mac、Windows 和手机的现代浏览器使用，部分工具受浏览器能力及可用内存限制。",
+      "zh-TW": "可在 Mac、Windows 和手機的現代瀏覽器使用，部分工具受瀏覽器能力及可用記憶體限制。",
+      "line": 0
+    },
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": {
+      "zh": "请参阅隐私政策了解数据处理详情，我们不宣称已获得独立合规认证。",
+      "zh-TW": "請參閱隱私政策了解資料處理詳情，我們不宣稱已獲得獨立合規認證。",
+      "line": 0
+    },
+    "No Signups": {
+      "zh": "无需注册",
+      "zh-TW": "無需註冊",
+      "line": 0
+    },
+    "Unlimited Use": {
+      "zh": "无限使用",
+      "zh-TW": "無限使用",
+      "line": 0
+    },
+    "Works Offline": {
+      "zh": "离线可用",
+      "zh-TW": "離線可用",
+      "line": 0
+    },
+    "Used by companies and people working at": {
+      "zh": "被众多公司和个人信赖，包括",
+      "zh-TW": "被眾多公司和個人信賴，包括",
+      "line": 0
+    },
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": {
+      "line": 175,
+      "zh": "WWKNOW LLC 开发用于日常 PDF 处理及格式转换的文档工具。",
+      "zh-TW": "WWKNOW LLC 開發用於日常 PDF 處理及格式轉換的文件工具。"
+    },
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": {
+      "line": 179,
+      "zh": "本条款适用于 WWKNOW LLC 文档工具，功能可能调整。",
+      "zh-TW": "本條款適用於 WWKNOW LLC 文件工具，功能可能調整。"
+    },
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": {
+      "line": 184,
+      "zh": "服务设有文件、格式、资源及请求限制，维护期间可能不可用。适用法律规定的强制性权利不受影响。",
+      "zh-TW": "服務設有檔案、格式、資源及請求限制，維護期間可能無法使用。適用法律規定的強制性權利不受影響。"
+    },
+    "The tools are currently free to use. File and resource limits apply.": {
+      "zh": "目前工具免费使用，但存在文件与资源限制。",
+      "zh-TW": "目前工具免費使用，但存在檔案與資源限制。",
+      "line": 0
+    },
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": {
+      "line": 175,
+      "zh": "本地 PDF 和 OCR 工具在浏览器内处理文件。Office、格式化文本、邮件、电子书、HEIC、XPS、矢量导出及 PDF 合规工具将文件上传至本站隔离服务临时处理，不主动长期保留转换文件；基础设施可能保留普通访问日志。主题偏好保存在浏览器中。Cloudflare 可能提供访问统计。",
+      "zh-TW": "本機 PDF 和 OCR 工具在瀏覽器內處理檔案。Office、格式化文字、郵件、電子書、HEIC、XPS、向量匯出及 PDF 合規工具將檔案上傳至本站隔離服務暫時處理，不主動長期保留轉換檔案；基礎設施可能保留一般存取記錄。主題偏好儲存在瀏覽器中。Cloudflare 可能提供流量統計。"
+    },
+    "The Privacy-First": {
+      "zh": "专为隐私打造的",
+      "zh-TW": "專為隱私打造的",
+      "line": 0
+    },
+    "PDF Toolkit": {
+      "zh": "PDF 工具箱",
+      "zh-TW": "PDF 工具箱",
+      "line": 0
+    },
+    "The Privacy-First PDF Toolkit": {
+      "zh": "专为隐私打造的 PDF 工具箱",
+      "zh-TW": "專為隱私打造的 PDF 工具箱",
+      "line": 0
+    },
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": {
+      "zh": "专为隐私打造的 PDF 工具箱，支持整理、编辑及转换文档。多数工具在浏览器本地处理，部分转换使用服务器，无需注册。",
+      "zh-TW": "專為隱私打造的 PDF 工具箱，支援整理、編輯及轉換文件。多數工具在瀏覽器本機處理，部分轉換使用伺服器，無需註冊。",
+      "line": 0
+    },
+    "No files selected": {
+      "zh": "尚未选择文件",
+      "zh-TW": "尚未選擇檔案",
+      "line": 0
+    },
+    "Selected files: %n%": {
+      "zh": "已选择 %n% 个文件",
+      "zh-TW": "已選擇 %n% 個檔案",
+      "line": 0
+    },
+    "Privacy comes first.": {
+      "zh": "重视您的隐私，守护",
+      "zh-TW": "重視您的隱私，守護",
+      "line": 0
+    },
+    "Protect your information": {
+      "zh": "您的信息安全",
+      "zh-TW": "您的資訊安全",
+      "line": 0
+    },
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": {
+      "zh": "多数工具在设备上本地处理，部分转换使用服务器。以下为相关法规介绍，不代表本服务符合全部要求。",
+      "zh-TW": "多數工具在裝置上本機處理，部分轉換使用伺服器。以下為相關法規介紹，不代表本服務符合全部要求。",
+      "line": 0
+    },
+    "Protects personal data and privacy in the European Union.": {
+      "zh": "保护欧盟境内个人的数据和隐私。",
+      "zh-TW": "保護歐盟境內個人的資料與隱私。",
+      "line": 0
+    },
+    "Provides California residents with rights concerning their personal information.": {
+      "zh": "赋予加州居民有关个人信息的权利。",
+      "zh-TW": "賦予加州居民有關個人資訊的權利。",
+      "line": 0
+    },
+    "Sets safeguards for protected health information in the United States.": {
+      "zh": "规定美国受保护健康信息的保障措施。",
+      "zh-TW": "規定美國受保護健康資訊的保障措施。",
+      "line": 0
+    }
+  },
+  "runtime": {
+    "Existing form fields: edit supported values below. Latin ASCII text only.": [
+      "advanced-ui.js"
+    ],
+    "Choose…": [
+      "advanced-ui.js"
+    ],
+    "No AcroForm fields found.": [
+      "advanced-ui.js"
+    ],
+    "Click the preview to place the top-left corner of the overlay.": [
+      "advanced-ui.js"
+    ],
+    "Move up": [
+      "app.js"
+    ],
+    "Move down": [
+      "app.js"
+    ],
+    "Remove": [
+      "app.js",
+      "multi-edit-ui.js"
+    ],
+    "Unsupported file type.": [
+      "app.js"
+    ],
+    "Uploading for server conversion…": [
+      "app.js"
+    ],
+    "Processing locally…": [
+      "app.js"
+    ],
+    "Processing ": [
+      "app.js"
+    ],
+    "Download result": [
+      "app.js"
+    ],
+    "The selected compliance check passed. Download the result.": [
+      "app.js"
+    ],
+    "The document is not compliant. Download the report to review the findings.": [
+      "app.js"
+    ],
+    "CMS integrity matched. Certificate trust is not checked.": [
+      "app.js"
+    ],
+    "Download the report: integrity not established.": [
+      "app.js"
+    ],
+    "Done. Your file is ready.": [
+      "app.js"
+    ],
+    "Unable to process: ": [
+      "app.js",
+      "workbench-ui.mjs"
+    ],
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": [
+      "layer-ui.js"
+    ],
+    "This document has no editable default layer configuration. You can export the inspection report.": [
+      "layer-ui.js"
+    ],
+    "locked": [
+      "layer-ui.js"
+    ],
+    "Text color": [
+      "multi-edit-ui.js"
+    ],
+    "Add text to queue": [
+      "multi-edit-ui.js",
+      "multi-edit-ui.js"
+    ],
+    "Cancel item edit": [
+      "multi-edit-ui.js"
+    ],
+    "Clear queued text": [
+      "multi-edit-ui.js"
+    ],
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": [
+      "multi-edit-ui.js"
+    ],
+    "Update selected item": [
+      "multi-edit-ui.js"
+    ],
+    "Page": [
+      "multi-edit-ui.js"
+    ],
+    "Edit": [
+      "multi-edit-ui.js"
+    ],
+    "No named attachments.": [
+      "redact-ui.js"
+    ],
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": [
+      "redact-ui.js"
+    ],
+    "Previous": [
+      "redact-ui.js"
+    ],
+    "Next": [
+      "redact-ui.js"
+    ],
+    "Undo last rectangle": [
+      "redact-ui.js"
+    ],
+    "Typed signature": [
+      "signature-ui.js"
+    ],
+    "Draw signature": [
+      "signature-ui.js"
+    ],
+    "Upload signature image": [
+      "signature-ui.js"
+    ],
+    "Signature appearance": [
+      "signature-ui.js"
+    ],
+    "Draw your signature here": [
+      "signature-ui.js"
+    ],
+    "Clear signature": [
+      "signature-ui.js"
+    ],
+    "Choose signature image": [
+      "signature-ui.js"
+    ],
+    "Signature preview": [
+      "signature-ui.js"
+    ],
+    "Signature width (% of page)": [
+      "signature-ui.js"
+    ],
+    "Ready": [
+      "workbench-ui.mjs"
+    ],
+    "Import PDFs": [
+      "workbench-ui.mjs"
+    ],
+    "Insert after page": [
+      "workbench-ui.mjs"
+    ],
+    "Blank page": [
+      "workbench-ui.mjs"
+    ],
+    "Select all": [
+      "workbench-ui.mjs"
+    ],
+    "Deselect": [
+      "workbench-ui.mjs"
+    ],
+    "Rotate left": [
+      "workbench-ui.mjs"
+    ],
+    "Rotate right": [
+      "workbench-ui.mjs"
+    ],
+    "Duplicate": [
+      "workbench-ui.mjs"
+    ],
+    "Delete": [
+      "workbench-ui.mjs"
+    ],
+    "Undo": [
+      "workbench-ui.mjs"
+    ],
+    "Redo": [
+      "workbench-ui.mjs"
+    ],
+    "Reset": [
+      "workbench-ui.mjs"
+    ],
+    "Reset the page list? You can undo this.": [
+      "workbench-ui.mjs"
+    ],
+    "Download selected": [
+      "workbench-ui.mjs"
+    ],
+    "Split selected": [
+      "workbench-ui.mjs"
+    ],
+    "Export PDF": [
+      "workbench-ui.mjs"
+    ],
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": [
+      "workbench-ui.mjs"
+    ],
+    "Text / typed signature / stamp": [
+      "workbench-ui.mjs"
+    ],
+    "Size": [
+      "workbench-ui.mjs"
+    ],
+    "Color": [
+      "workbench-ui.mjs"
+    ],
+    "Image width": [
+      "workbench-ui.mjs"
+    ],
+    "Image height": [
+      "workbench-ui.mjs"
+    ],
+    "Image or signature file": [
+      "workbench-ui.mjs"
+    ],
+    "Add text": [
+      "workbench-ui.mjs"
+    ],
+    "Add image or signature": [
+      "workbench-ui.mjs"
+    ],
+    "Import PDFs to begin.": [
+      "workbench-ui.mjs"
+    ],
+    "Select page ": [
+      "workbench-ui.mjs"
+    ],
+    "Page ": [
+      "workbench-ui.mjs"
+    ]
+  },
+  "catalog": {
+    "merge-pdf": {
+      "title": "Merge PDF",
+      "description": "Combine multiple PDF files in your chosen order.",
+      "zh_title": "合并 PDF",
+      "zh_description": "按指定顺序合并多个PDF文件。"
+    },
+    "split-pdf": {
+      "title": "Split PDF",
+      "description": "Split every page into a separate PDF, delivered in a ZIP.",
+      "zh_title": "拆分 PDF",
+      "zh_description": "将每页拆分为单独的PDF，打包为ZIP。"
+    },
+    "extract-pages": {
+      "title": "Extract pages",
+      "description": "Create a new PDF from selected pages or ranges.",
+      "zh_title": "提取页面",
+      "zh_description": "从指定页码或范围创建新PDF。"
+    },
+    "delete-pages": {
+      "title": "Delete pages",
+      "description": "Remove selected pages from a PDF.",
+      "zh_title": "删除页面",
+      "zh_description": "删除PDF中指定页面。"
+    },
+    "organize-pdf": {
+      "title": "Reorder pages",
+      "description": "Create a PDF in the page order you specify.",
+      "zh_title": "重排页面",
+      "zh_description": "按输入的页码顺序重新排列PDF。"
+    },
+    "reverse-pages": {
+      "title": "Reverse pages",
+      "description": "Reverse the order of all pages in a PDF.",
+      "zh_title": "反转页序",
+      "zh_description": "反转PDF中所有页面的顺序。"
+    },
+    "rotate-pdf": {
+      "title": "Rotate PDF",
+      "description": "Rotate pages by 90, 180 or 270 degrees.",
+      "zh_title": "旋转 PDF",
+      "zh_description": "将PDF页面旋转90、180或270度。"
+    },
+    "add-blank-page": {
+      "title": "Add blank page",
+      "description": "Append a blank page matching the last page size.",
+      "zh_title": "添加空白页",
+      "zh_description": "追加与末页尺寸相同的空白页。"
+    },
+    "jpg-to-pdf": {
+      "title": "JPG to PDF",
+      "description": "Combine JPEG images into a PDF document.",
+      "zh_title": "JPG 转 PDF",
+      "zh_description": "将多张JPEG图片合成PDF文档。"
+    },
+    "png-to-pdf": {
+      "title": "PNG to PDF",
+      "description": "Combine PNG images into a PDF document.",
+      "zh_title": "PNG 转 PDF",
+      "zh_description": "将多张PNG图片合成PDF文档。"
+    },
+    "image-to-pdf": {
+      "title": "Image to PDF",
+      "description": "Combine JPEG and PNG images into one PDF.",
+      "zh_title": "图片转 PDF",
+      "zh_description": "将JPEG和PNG图片合并为一个PDF。"
+    },
+    "pdf-to-jpg": {
+      "title": "PDF to JPG",
+      "description": "Render PDF pages as JPEG images in a ZIP archive.",
+      "zh_title": "PDF 转 JPG",
+      "zh_description": "将PDF页面渲染为JPEG图片并打包。"
+    },
+    "pdf-to-png": {
+      "title": "PDF to PNG",
+      "description": "Render PDF pages as PNG images in a ZIP archive.",
+      "zh_title": "PDF 转 PNG",
+      "zh_description": "将PDF页面渲染为PNG图片并打包。"
+    },
+    "pdf-to-text": {
+      "title": "PDF to Text",
+      "description": "Extract embedded text; scanned pages require OCR.",
+      "zh_title": "PDF 转文本",
+      "zh_description": "提取内嵌文本；扫描件需要OCR。"
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF to AI JSON",
+      "description": "Export page text and page numbers as structured JSON for AI workflows.",
+      "zh_title": "PDF 转 AI JSON",
+      "zh_description": "将文本和页码导出为AI工作流所需的JSON。"
+    },
+    "add-watermark": {
+      "title": "Text watermark",
+      "description": "Overlay watermark text in browser-supported scripts. Added watermark is an image.",
+      "zh_title": "文字水印",
+      "zh_description": "支持浏览器字体的多语言水印文字，新增水印为图像。"
+    },
+    "page-numbers": {
+      "title": "Page numbers",
+      "description": "Add centered page numbers at the bottom of each page.",
+      "zh_title": "添加页码",
+      "zh_description": "在每页底部居中添加页码。"
+    },
+    "edit-metadata": {
+      "title": "Edit metadata",
+      "description": "Edit PDF title, author, subject and keywords.",
+      "zh_title": "编辑元数据",
+      "zh_description": "编辑PDF标题、作者、主题和关键词。"
+    },
+    "view-metadata": {
+      "title": "View metadata",
+      "description": "Inspect common document metadata and page count.",
+      "zh_title": "查看元数据",
+      "zh_description": "查看常用文档元数据和页数。"
+    },
+    "page-dimensions": {
+      "title": "Page dimensions",
+      "description": "Export page sizes in points and millimeters.",
+      "zh_title": "页面尺寸",
+      "zh_description": "导出页面尺寸，单位为点和毫米。"
+    },
+    "flatten-pdf": {
+      "title": "Flatten forms",
+      "description": "Turn interactive PDF form fields into static page content.",
+      "zh_title": "扁平化表单",
+      "zh_description": "将交互式PDF表单字段转换为静态页面内容。"
+    },
+    "compress-pdf": {
+      "title": "Compress PDF",
+      "description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms.",
+      "zh_title": "压缩 PDF",
+      "zh_description": "结构优化，或有损图像压缩；图像模式会移除可搜索文字与表单。"
+    },
+    "rasterize-pdf": {
+      "title": "Rasterize PDF",
+      "description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved.",
+      "zh_title": "PDF 栅格化",
+      "zh_description": "将每页渲染为图片型 PDF，不保留可搜索文字和交互表单。"
+    },
+    "pdf-to-docx": {
+      "title": "PDF to Word",
+      "description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR.",
+      "zh_title": "PDF 转 Word",
+      "zh_description": "生成近似可编辑排版、纯文字或视觉图片版 DOCX。不能完整还原复杂版式、原字体及可编辑图形，不含 OCR。"
+    },
+    "pdf-to-webp": {
+      "title": "PDF to WebP",
+      "description": "Render pages to WebP images in a ZIP file.",
+      "zh_title": "PDF 转 WebP",
+      "zh_description": "将 PDF 页面渲染为 WebP 图片并打包。"
+    },
+    "alternate-merge": {
+      "title": "Interleave PDFs",
+      "description": "Interleave pages from two or more PDFs in order, keeping remaining pages.",
+      "zh_title": "交替合并 PDF",
+      "zh_description": "按顺序交替合并多个 PDF 的页面，保留剩余页面。"
+    },
+    "crop-pdf": {
+      "title": "Crop PDF margins",
+      "description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction.",
+      "zh_title": "裁剪 PDF 页边",
+      "zh_description": "裁剪每页可视边界；隐藏内容仍保留，不是安全涂黑。"
+    },
+    "n-up-pdf": {
+      "title": "N-up PDF",
+      "description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained.",
+      "zh_title": "PDF 多页合版",
+      "zh_description": "每张纸合并 2 或 4 页；不保留交互表单和批注。"
+    },
+    "fix-page-size": {
+      "title": "Resize PDF pages",
+      "description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained.",
+      "zh_title": "统一 PDF 页面尺寸",
+      "zh_description": "等比例适配 A4、Letter 或 A3 纸张；不保留交互表单与批注。"
+    },
+    "webp-to-pdf": {
+      "title": "WebP to PDF",
+      "description": "Convert WebP images to a PDF, one image per page.",
+      "zh_title": "WebP 转 PDF",
+      "zh_description": "将 WebP 图片转为 PDF，每张图片一页。"
+    },
+    "bmp-to-pdf": {
+      "title": "BMP to PDF",
+      "description": "Convert BMP images to a PDF, one image per page.",
+      "zh_title": "BMP 转 PDF",
+      "zh_description": "将 BMP 图片转为 PDF，每张图片一页。"
+    },
+    "pdf-to-bmp": {
+      "title": "PDF to BMP",
+      "description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive.",
+      "zh_title": "PDF 转 BMP",
+      "zh_description": "将页面渲染为未压缩的 24 位 BMP 图片并打包。"
+    },
+    "header-footer": {
+      "title": "Add header and footer",
+      "description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image.",
+      "zh_title": "添加页眉页脚",
+      "zh_description": "使用浏览器字体叠加多语言页眉页脚，新增文字为图像。"
+    },
+    "remove-metadata": {
+      "title": "Remove document metadata",
+      "description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer.",
+      "zh_title": "移除文档元数据",
+      "zh_description": "移除文档信息字典及文档级 XMP 元数据；并非完整隐私清理。"
+    },
+    "remove-annotations": {
+      "title": "Remove PDF annotations",
+      "description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool.",
+      "zh_title": "移除 PDF 批注",
+      "zh_description": "移除评论、链接等非表单页面批注，保留表单控件；不是安全涂黑。"
+    },
+    "encrypt-pdf": {
+      "title": "Protect PDF with password",
+      "description": "Encrypt PDF with AES-256 using distinct user and owner passwords.",
+      "zh_title": "PDF 密码加密",
+      "zh_description": "使用 AES-256 加密 PDF，分别设置打开密码及所有者密码。"
+    },
+    "decrypt-pdf": {
+      "title": "Unlock PDF with password",
+      "description": "Remove encryption from an authorized PDF using the correct password.",
+      "zh_title": "PDF 密码解密",
+      "zh_description": "使用正确密码解密有权修改的 PDF。"
+    },
+    "linearize-pdf": {
+      "title": "Optimize PDF for web",
+      "description": "Linearize a PDF for progressive loading; file size may increase.",
+      "zh_title": "PDF 网页加载优化",
+      "zh_description": "线性化 PDF，支持渐进加载；文件大小可能增加。"
+    },
+    "repair-pdf": {
+      "title": "Repair PDF structure",
+      "description": "Attempt PDF structural recovery; severely damaged files may not be recoverable.",
+      "zh_title": "PDF 结构修复",
+      "zh_description": "尝试恢复 PDF 文档结构，严重损坏的文件可能无法修复。"
+    },
+    "ocr-pdf": {
+      "title": "Scanned PDF to text (OCR)",
+      "description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs.",
+      "zh_title": "扫描 PDF 转文字（OCR）",
+      "zh_description": "识别扫描 PDF 页面并导出文字，不生成可搜索 PDF。"
+    },
+    "image-to-text": {
+      "title": "Image to text (OCR)",
+      "description": "Recognize text in JPG and PNG using local OCR models.",
+      "zh_title": "图片转文字（OCR）",
+      "zh_description": "使用本地 OCR 模型识别 JPG 和 PNG 图片中的文字。"
+    },
+    "searchable-pdf": {
+      "title": "Make scanned PDF searchable",
+      "description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change.",
+      "zh_title": "扫描 PDF 转可搜索 PDF",
+      "zh_description": "重建带 OCR 文字层的扫描 PDF，表单、签名及矢量内容可能改变。"
+    },
+    "image-to-searchable-pdf": {
+      "title": "Image to searchable PDF",
+      "description": "Convert JPG or PNG into a PDF with a searchable OCR text layer.",
+      "zh_title": "图片转可搜索 PDF",
+      "zh_description": "将 JPG 或 PNG 转为带可搜索 OCR 文字层的 PDF。"
+    },
+    "word-to-pdf": {
+      "title": "Word to PDF",
+      "description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "Word 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 DOCX, DOC, DOTX，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "excel-to-pdf": {
+      "title": "Excel to PDF",
+      "description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "Excel 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 XLSX, XLS, XLTX，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint to PDF",
+      "description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "PowerPoint 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 PPTX, PPT, PPS, POTX, PPSX，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "rtf-to-pdf": {
+      "title": "RTF to PDF",
+      "description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB.",
+      "zh_title": "RTF 转 PDF",
+      "zh_description": "在本站服务器使用 LibreOffice 转换 RTF，字体及版式可能有差异。最大 20 MB。"
+    },
+    "csv-to-pdf": {
+      "title": "CSV to PDF",
+      "description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB.",
+      "zh_title": "CSV 转 PDF",
+      "zh_description": "在本站服务器使用 LibreOffice 转换 CSV，字体及版式可能有差异。最大 20 MB。"
+    },
+    "txt-to-pdf": {
+      "title": "Text to PDF",
+      "description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB.",
+      "zh_title": "TXT 转 PDF",
+      "zh_description": "在本站服务器使用 LibreOffice 转换 TXT，字体及版式可能有差异。最大 20 MB。"
+    },
+    "odt-to-pdf": {
+      "title": "ODT to PDF",
+      "description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "ODT 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 ODT, OTT, FODT，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "ods-to-pdf": {
+      "title": "ODS to PDF",
+      "description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "ODS 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 ODS, OTS, FODS，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "odp-to-pdf": {
+      "title": "ODP to PDF",
+      "description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "ODP 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 ODP, OTP, FODP，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "pdf-to-csv": {
+      "title": "PDF tables to CSV",
+      "description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety.",
+      "zh_title": "PDF 表格转 CSV",
+      "zh_description": "从文本型 PDF 提取对齐的文字行；不含 OCR 或合并单元格还原。请核对全部结果；可能被解释为公式的值会被转义。"
+    },
+    "pdf-to-excel": {
+      "title": "PDF tables to Excel",
+      "description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output.",
+      "zh_title": "PDF 表格转 Excel",
+      "zh_description": "从对齐文字行生成可编辑 XLSX；数据以文本保存，不还原原样式、公式及复杂表格，请核对结果。"
+    },
+    "edit-pdf": {
+      "title": "Add text to PDF",
+      "description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced.",
+      "zh_title": "PDF 文字编辑",
+      "zh_description": "在多页添加文字叠加，调整位置、大小和颜色，预览队列并统一导出。不替换原 PDF 文字。"
+    },
+    "sign-pdf": {
+      "title": "Add a visible signature",
+      "description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature.",
+      "zh_title": "PDF 签名外观",
+      "zh_description": "键入、手写或上传签名图片并定位至 PDF 页面。属于可见签名外观，不是证书数字签名。"
+    },
+    "add-stamps": {
+      "title": "Add PDF stamps",
+      "description": "Place a visible custom stamp on a selected page.",
+      "zh_title": "PDF 添加印章",
+      "zh_description": "在选定页面添加自定义可见印章。"
+    },
+    "form-creator": {
+      "title": "Create PDF form fields",
+      "description": "Add text and checkbox fields using page coordinates.",
+      "zh_title": "创建 PDF 表单字段",
+      "zh_description": "通过页面坐标添加文本框及复选框。"
+    },
+    "form-filler": {
+      "title": "Fill PDF forms",
+      "description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported.",
+      "zh_title": "填写 PDF 表单",
+      "zh_description": "读取并填写现有 AcroForm 字段，不支持 XFA 和复杂动态表单。"
+    },
+    "add-attachments": {
+      "title": "Attach files to PDF",
+      "description": "Choose the PDF first, then files to embed as attachments.",
+      "zh_title": "PDF 添加附件",
+      "zh_description": "先选择 PDF，再选择要嵌入的附件。"
+    },
+    "extract-attachments": {
+      "title": "Extract PDF attachments",
+      "description": "Download embedded document attachments in a ZIP file.",
+      "zh_title": "提取 PDF 附件",
+      "zh_description": "将文档内嵌附件打包下载。"
+    },
+    "bookmark": {
+      "title": "Create PDF bookmarks",
+      "description": "Create top-level bookmarks in a PDF without an existing outline.",
+      "zh_title": "创建 PDF 书签",
+      "zh_description": "为尚无书签的 PDF 创建一级书签。"
+    },
+    "rotate-custom": {
+      "title": "Rotate PDF by custom angle",
+      "description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained.",
+      "zh_title": "PDF 任意角度旋转",
+      "zh_description": "按任意角度旋转页面内容并适配新页面，不保留表单与批注。"
+    },
+    "divide-pages": {
+      "title": "Divide PDF pages",
+      "description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable.",
+      "zh_title": "分割 PDF 页面",
+      "zh_description": "将每页左右或上下分为两页；裁切的原始内容可能仍可提取。"
+    },
+    "pdf-booklet": {
+      "title": "PDF booklet imposition",
+      "description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets.",
+      "zh_title": "PDF 册子排版",
+      "zh_description": "按骑马订小册子顺序在 A4 横向纸张排版。"
+    },
+    "bates-numbering": {
+      "title": "Bates numbering",
+      "description": "Add sequential document numbers with an optional prefix and zero padding.",
+      "zh_title": "PDF Bates 编号",
+      "zh_description": "添加带可选前缀和补零的连续文档编号。"
+    },
+    "pdf-to-json": {
+      "title": "PDF text and coordinates to JSON",
+      "description": "Export page dimensions and embedded text positions as structured JSON. No OCR.",
+      "zh_title": "PDF 文字坐标转 JSON",
+      "zh_description": "导出页面尺寸和内嵌文字坐标为 JSON，不含 OCR。"
+    },
+    "pdf-to-markdown": {
+      "title": "PDF text to Markdown",
+      "description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction.",
+      "zh_title": "PDF 转 Markdown",
+      "zh_description": "按页导出内嵌文字并转义 Markdown 字符，不重建版式或标题结构。"
+    },
+    "combine-single-page": {
+      "title": "Combine PDF into one long page",
+      "description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved.",
+      "zh_title": "PDF 合成长页",
+      "zh_description": "纵向合并为单一长页，不保留表单及批注。"
+    },
+    "extract-images": {
+      "title": "Extract embedded PDF images",
+      "description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included.",
+      "zh_title": "提取 PDF 内嵌图片",
+      "zh_description": "提取支持的内嵌位图并导出 PNG，不包含矢量对象及复杂蒙版。"
+    },
+    "pdf-to-tiff": {
+      "title": "PDF to TIFF",
+      "description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive.",
+      "zh_title": "PDF 转 TIFF",
+      "zh_description": "每页生成未压缩 RGB TIFF 图片并打包。"
+    },
+    "invert-colors": {
+      "title": "Invert PDF colors",
+      "description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures.",
+      "zh_title": "PDF 颜色反转",
+      "zh_description": "反转渲染页面颜色；输出为图片型 PDF，不保留可编辑文字、表单及签名。"
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF to grayscale",
+      "description": "Convert rendered pages to grayscale image-based PDF.",
+      "zh_title": "PDF 转灰度",
+      "zh_description": "将页面转换为灰度图片型 PDF。"
+    },
+    "adjust-colors": {
+      "title": "Adjust PDF brightness and contrast",
+      "description": "Adjust brightness and contrast of rendered pages. Output is image-based.",
+      "zh_title": "调整 PDF 亮度及对比度",
+      "zh_description": "调整渲染页面亮度及对比度，输出图片型 PDF。"
+    },
+    "posterize-pdf": {
+      "title": "Reduce PDF color levels",
+      "description": "Reduce rendered RGB color levels to produce an image-based PDF.",
+      "zh_title": "PDF 色阶简化",
+      "zh_description": "减少渲染页面 RGB 色阶，生成图片型 PDF。"
+    },
+    "scanner-effect": {
+      "title": "PDF monochrome scan effect",
+      "description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added.",
+      "zh_title": "PDF 黑白扫描效果",
+      "zh_description": "将页面转为高对比黑白图像，不添加虚假印记或印章。"
+    },
+    "remove-blank-pages": {
+      "title": "Remove visually blank PDF pages",
+      "description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result.",
+      "zh_title": "PDF 移除可见空白页",
+      "zh_description": "移除渲染为纯白且没有可提取文字或批注的页面；仍可能存在隐藏内容，请保留原件并复核。"
+    },
+    "compare-pdfs": {
+      "title": "Compare PDF pages visually",
+      "description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison.",
+      "zh_title": "PDF 页面视觉对比",
+      "zh_description": "对比两个 PDF 并下载含差异像素标记的报告，不属于语义或签名比较。"
+    },
+    "background-color": {
+      "title": "Add PDF background color",
+      "description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained.",
+      "zh_title": "PDF 添加背景色",
+      "zh_description": "在未绘制区域背后添加颜色，原有不透明背景保持不变，不保留表单和批注。"
+    },
+    "add-image-to-pdf": {
+      "title": "Add an image to PDF",
+      "description": "Choose the PDF first and one JPG or PNG second, then place the image on a page.",
+      "zh_title": "PDF 添加图片",
+      "zh_description": "先选择 PDF，再选择一张 JPG 或 PNG，并在指定页面定位图片。"
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF to PDF (baseline)",
+      "description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported.",
+      "zh_title": "TIFF 转 PDF",
+      "zh_description": "转换 8 位未压缩或 PackBits 灰度/RGB TIFF，不支持其他编码及旋转 TIFF。"
+    },
+    "svg-to-pdf": {
+      "title": "Static SVG to PDF",
+      "description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected.",
+      "zh_title": "静态 SVG 转 PDF",
+      "zh_description": "将独立 SVG 图形及文字栅格化，拒绝外部资源、脚本、CSS及不支持的元素。"
+    },
+    "cbz-to-pdf": {
+      "title": "CBZ comic to PDF",
+      "description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order.",
+      "zh_title": "CBZ 漫画转 PDF",
+      "zh_description": "按文件名自然顺序转换 CBZ 内最多50张 JPG、PNG 或 WebP 图片。"
+    },
+    "gif-to-pdf": {
+      "title": "GIF to PDF (first frame)",
+      "description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved.",
+      "zh_title": "GIF 转 PDF（首帧）",
+      "zh_description": "将 GIF 首个解码帧转换成 PDF，不保留动画。"
+    },
+    "avif-to-pdf": {
+      "title": "AVIF to PDF",
+      "description": "Convert an AVIF image using your browser decoder. Browser support is required.",
+      "zh_title": "AVIF 转 PDF",
+      "zh_description": "使用浏览器解码器转换 AVIF 图片，需要浏览器支持。"
+    },
+    "json-to-pdf": {
+      "title": "JSON source to PDF",
+      "description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB.",
+      "zh_title": "JSON 源码转 PDF",
+      "zh_description": "格式化 JSON 源码并保留数字字面值，再上传至本站转换。仅 UTF-8，最大2 MB。"
+    },
+    "xml-to-pdf": {
+      "title": "XML source to PDF",
+      "description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB.",
+      "zh_title": "XML 源码转 PDF",
+      "zh_description": "将通过校验的 XML 源码在本站转换为 PDF，拒绝 DTD 与外部实体。仅 UTF-8，最大2 MB。"
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown to PDF (basic formatting)",
+      "description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB.",
+      "zh_title": "Markdown 转 PDF",
+      "zh_description": "通过本站转换标题、列表、段落及代码块；其他 Markdown 语法保留原文，不加载远程图片。仅 UTF-8，最大2 MB。"
+    },
+    "pdf-to-pptx": {
+      "title": "PDF to PowerPoint (image slides)",
+      "description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable.",
+      "zh_title": "PDF 转 PowerPoint（图片幻灯片）",
+      "zh_description": "将 PDF 页面导出为真实 PPTX 图片幻灯片，文字及单个对象不可编辑。"
+    },
+    "table-of-contents": {
+      "title": "Insert clickable PDF contents",
+      "description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII.",
+      "zh_title": "PDF 插入可点击目录",
+      "zh_description": "在 PDF 前部插入目录页并链接原始页，条目标题支持拉丁 ASCII。"
+    },
+    "pdf-form-export": {
+      "title": "Export PDF form values",
+      "description": "Export existing AcroForm field names, supported values and options as JSON.",
+      "zh_title": "PDF 表单数据导出",
+      "zh_description": "将现有 AcroForm 字段名称、支持的值及选项导出为 JSON。"
+    },
+    "remove-attachments": {
+      "title": "Detach named PDF attachments",
+      "description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion.",
+      "zh_title": "PDF 移除命名附件",
+      "zh_description": "移除文档命名附件索引；内嵌数据流及其他关联文件可能仍存在，不属于安全删除。"
+    },
+    "pdf-structure-check": {
+      "title": "Check PDF structure",
+      "description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service.",
+      "zh_title": "PDF 结构检查",
+      "zh_description": "运行 QPDF 结构检查并下载诊断报告，不属于恶意代码扫描或签名验证。"
+    },
+    "page-labels": {
+      "title": "Set PDF page labels",
+      "description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change.",
+      "zh_title": "PDF 设置逻辑页码",
+      "zh_description": "使用编号样式、前缀与起始编号替换 PDF 逻辑页码，不改变页面可见内容。"
+    },
+    "redact-pdf": {
+      "title": "Redact PDF regions (raster rebuild)",
+      "description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing.",
+      "zh_title": "PDF 区域脱敏",
+      "zh_description": "框选敏感区域并将所有页面重建为图片。原文字层、附件、表单及签名不保留；分享前请检查导出的所有页面。"
+    },
+    "deskew-pdf": {
+      "title": "Deskew scanned PDF",
+      "description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped.",
+      "zh_title": "扫描 PDF 纠斜",
+      "zh_description": "估算文字行小角度倾斜或手动输入校正角度，并重建图片页面；低置信度自动结果跳过。"
+    },
+    "change-permissions": {
+      "title": "Set PDF usage permissions",
+      "description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader.",
+      "zh_title": "PDF 使用权限设置",
+      "zh_description": "为未加密 PDF 设置 AES-256 保护及打印、编辑、提取权限标记；实际限制取决于阅读器。"
+    },
+    "edit-attachments": {
+      "title": "Selectively remove PDF attachments",
+      "description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure.",
+      "zh_title": "PDF 选择性移除附件",
+      "zh_description": "列出命名内嵌附件并通过 QPDF 移除选中条目；其他关联数据流可能仍存在，并非安全擦除。"
+    },
+    "pdf-to-pdfa": {
+      "title": "Convert PDF to PDF/A",
+      "description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB.",
+      "zh_title": "PDF 转 PDF/A",
+      "zh_description": "上传至隔离服务并转换为所选 PDF/A 标准，通过重新验证后下载。请保留原件，最大20 MB。"
+    },
+    "validate-pdfa": {
+      "title": "Validate PDF/A",
+      "description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB.",
+      "zh_title": "PDF/A 合规验证",
+      "zh_description": "上传至隔离服务检查所选 PDF/A 标准，不属于独立认证。最大20 MB。"
+    },
+    "pdfua-remediate": {
+      "title": "Make PDF accessible (PDF/UA)",
+      "description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance.",
+      "zh_title": "PDF 无障碍修复",
+      "zh_description": "尝试修复为 PDF/UA-1 或 PDF/UA-2，并重新验证。自动标记不能代替准确的图片描述，也不保证完全无障碍；仅在引擎确认合规后提供下载。"
+    },
+    "validate-pdfua": {
+      "title": "Validate PDF accessibility (PDF/UA)",
+      "description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review.",
+      "zh_title": "PDF 无障碍合规验证",
+      "zh_description": "检查 PDF 是否符合 PDF/UA-1 或 PDF/UA-2，并下载详细报告。自动验证属于技术检查，不能替代人工无障碍审查。"
+    },
+    "validate-facturx": {
+      "title": "Validate Factur-X e-invoice PDF",
+      "description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity.",
+      "zh_title": "Factur-X 电子发票验证",
+      "zh_description": "验证 Factur-X 混合式电子发票 PDF，包括 PDF/A-3b 归档规范及内嵌 XML 发票数据。此检查不代表税务机构接受或发票真实。"
+    },
+    "pdf-to-zip": {
+      "title": "Package PDFs as ZIP",
+      "description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated.",
+      "zh_title": "PDF 打包 ZIP",
+      "zh_description": "将 PDF 文件原样打包为 ZIP，自动区分重名文件。"
+    },
+    "extract-tables": {
+      "title": "Extract PDF tables",
+      "description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported.",
+      "zh_title": "PDF 表格提取",
+      "zh_description": "将对齐的文字表格提取为 CSV、JSON 或 Markdown。请复核推断的列，不支持扫描件或复杂合并表格。"
+    },
+    "pdf-workflow": {
+      "title": "PDF sequential workflow",
+      "description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures.",
+      "zh_title": "PDF 顺序工作流",
+      "zh_description": "按指定顺序连续运行支持的本地 PDF 操作，下载最终 PDF。保留原件，编辑可能使数字签名失效。"
+    },
+    "pdf-layers": {
+      "title": "PDF layer visibility",
+      "description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted.",
+      "zh_title": "PDF 图层管理",
+      "zh_description": "检查 PDF 可选内容图层，调整默认可见状态或导出 JSON 报告。隐藏内容仍保留；限制锁定、自动规则及不明确的配置。"
+    },
+    "digital-sign-pdf": {
+      "title": "Certificate sign PDF (PAdES)",
+      "description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established.",
+      "zh_title": "PDF 证书数字签名",
+      "zh_description": "使用 P12/PFX 证书在本地为未签名 PDF 添加 PAdES B-B 签名。不上传证书，不含可信时间戳，不代表证书已受信任。"
+    },
+    "validate-signature-pdf": {
+      "title": "Check PDF signature integrity",
+      "description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed.",
+      "zh_title": "PDF 签名完整性检查",
+      "zh_description": "检查覆盖整个当前 PDF 的单一分离式 CMS 签名并导出报告。不评估公共证书信任、吊销、可信时间戳或增量修改。"
+    },
+    "odg-to-pdf": {
+      "title": "OpenDocument drawing to PDF",
+      "description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "ODG 绘图转 PDF",
+      "zh_description": "通过本站隔离服务器转换 ODG, OTG, FODG，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages to PDF",
+      "description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only.",
+      "zh_title": "Apple Pages 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 PAGES，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。 仅支持现代 iWork 平面 ZIP 包。"
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers to PDF",
+      "description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only.",
+      "zh_title": "Apple Numbers 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 NUMBERS，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。 仅支持现代 iWork 平面 ZIP 包。"
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote to PDF",
+      "description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only.",
+      "zh_title": "Apple Keynote 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 KEY，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。 仅支持现代 iWork 平面 ZIP 包。"
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect to PDF",
+      "description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "WordPerfect 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 WPD，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "pub-to-pdf": {
+      "title": "Publisher to PDF",
+      "description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "Publisher 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 PUB，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "vsd-to-pdf": {
+      "title": "Visio to PDF",
+      "description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail.",
+      "zh_title": "Visio 转 PDF",
+      "zh_description": "通过本站隔离服务器转换 VSD, VSDX，最大20 MB。请复核字体及版式，复杂或不支持的文件可能失败。"
+    },
+    "psd-to-pdf": {
+      "title": "PSD to PDF",
+      "description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved.",
+      "zh_title": "PSD 转 PDF",
+      "zh_description": "在本站隔离服务器将支持的8位PSD合成图转为PDF（最大20 MB），不保留可编辑图层。"
+    },
+    "remove-restrictions": {
+      "title": "Remove PDF restrictions",
+      "description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser.",
+      "zh_title": "解除 PDF 限制",
+      "zh_description": "使用文档所有者密码解除加密和使用限制。文件在浏览器本地处理。"
+    },
+    "pdf-multi-tool": {
+      "title": "PDF multi-tool",
+      "description": "Import, arrange, edit and export PDF pages in one local workspace.",
+      "zh_title": "PDF 综合工作台",
+      "zh_description": "在同一个本地工作台导入、整理、编辑和导出 PDF 页面。"
+    },
+    "epub-to-pdf": {
+      "title": "EPUB to PDF",
+      "description": "Convert EPUB books to PDF with chapter layout and images.",
+      "zh_title": "EPUB 转 PDF",
+      "zh_description": "转换 EPUB 电子书为 PDF，保留章节排版及图片。"
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 to PDF",
+      "description": "Convert FictionBook books to PDF.",
+      "zh_title": "FB2 转 PDF",
+      "zh_description": "将 FictionBook 电子书转换为 PDF。"
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI to PDF",
+      "description": "Convert supported DRM-free MOBI books to PDF.",
+      "zh_title": "MOBI 转 PDF",
+      "zh_description": "转换受支持的无 DRM MOBI 电子书。"
+    },
+    "xps-to-pdf": {
+      "title": "XPS to PDF",
+      "description": "Convert XPS and OpenXPS documents to PDF.",
+      "zh_title": "XPS 转 PDF",
+      "zh_description": "将 XPS 和 OpenXPS 文档转换为 PDF。"
+    },
+    "heic-to-pdf": {
+      "title": "HEIC to PDF",
+      "description": "Convert HEIC and HEIF images to PDF on the isolated converter.",
+      "zh_title": "HEIC 转 PDF",
+      "zh_description": "通过隔离转换服务将 HEIC 和 HEIF 图片转换为 PDF。"
+    },
+    "font-to-outline": {
+      "title": "Font to outline",
+      "description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost.",
+      "zh_title": "文字转轮廓",
+      "zh_description": "将 PDF 文字重建为矢量轮廓。文字搜索、链接和表单可能丢失。"
+    },
+    "pdf-to-svg": {
+      "title": "PDF to SVG",
+      "description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible.",
+      "zh_title": "PDF 转 SVG",
+      "zh_description": "将每页 PDF 导出为 SVG，并打包为 ZIP，尽可能保留矢量路径。"
+    },
+    "text-color": {
+      "title": "Change text color",
+      "description": "Change native PDF text colors locally. Scanned images and graphics are not recolored.",
+      "zh_title": "更改文字颜色",
+      "zh_description": "在本地更改 PDF 原生文字颜色，不修改扫描图片或图形颜色。"
+    },
+    "sanitize-pdf": {
+      "title": "Sanitize PDF",
+      "description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information.",
+      "zh_title": "净化 PDF",
+      "zh_description": "在本地选择并清理文档属性。此功能不保证可见或隐藏页面文字不含敏感信息。"
+    },
+    "wps-to-pdf": {
+      "title": "Works to PDF",
+      "description": "Convert supported Microsoft Works word processor documents on our isolated server.",
+      "zh_title": "Works 转 PDF",
+      "zh_description": "在隔离服务器转换受支持的 Microsoft Works 文字处理文档。"
+    },
+    "email-to-pdf": {
+      "title": "Email to PDF",
+      "description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list.",
+      "zh_title": "邮件转 PDF",
+      "zh_description": "将 EML 和 MSG 邮件正文及邮件头转换为 PDF，支持纸张尺寸、抄送密送和附件清单。"
+    }
+  },
+  "status": "source_inventory_not_translation"
+}

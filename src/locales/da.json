@@ -1,0 +1,1084 @@
+{
+  "language": "da",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Om",
+    "Action": "Handling",
+    "All": "Alle",
+    "All PDF tools": "Alle PDF-værktøjer",
+    "All tools": "Alle værktøjer",
+    "Allow": "Tillad",
+    "Annotations": "Kommentarer",
+    "Background color": "Baggrundsfarve",
+    "Choose files": "Vælg filer",
+    "Choose files or drop them here": "Vælg filer, eller træk dem hertil",
+    "Clear files": "Ryd filer",
+    "Compression mode": "Komprimeringstilstand",
+    "Contact": "Kontakt",
+    "Convert": "Konvertér",
+    "Dark": "Mørk",
+    "Disallow": "Tillad ikke",
+    "Document language": "Dokumentsprog",
+    "Edit & inspect": "Redigér og undersøg",
+    "Editing": "Redigering",
+    "Find a tool": "Find et værktøj",
+    "Flatten forms": "Gør formularfelter statiske",
+    "Footer": "Sidefod",
+    "Form filling": "Formularudfyldning",
+    "Full": "Fuld",
+    "Header": "Sidehoved",
+    "Image quality": "Billedkvalitet",
+    "Include CC and BCC": "Medtag CC og BCC",
+    "Include attachment list": "Medtag liste over vedhæftede filer",
+    "Licensing": "Licenser",
+    "Light": "Lys",
+    "No matching tools.": "Ingen matchende værktøjer.",
+    "Notice": "Meddelelse",
+    "Organize PDF": "Organisér PDF",
+    "Output format": "Outputformat",
+    "Privacy": "Privatliv",
+    "System": "System",
+    "Terms": "Vilkår",
+    "Text color": "Tekstfarve",
+    "Theme": "Tema",
+    "Watermark text": "Vandmærketekst",
+    "ASCII prefix": "ASCII-præfiks",
+    "Add page numbers": "Tilføj sidenumre",
+    "Approximate editable layout": "Omtrentlig redigerbar layout",
+    "Authorized use": "Autoriseret brug",
+    "Black/white threshold (0–255)": "Sort-hvid-tærskel (0–255)",
+    "Brightness (-100 to 100)": "Lysstyrke (-100 til 100)",
+    "Browse every available tool.": "Gennemse alle tilgængelige værktøjer.",
+    "Browser components": "Browserkomponenter",
+    "Certificate password (not uploaded)": "Certifikatadgangskode (uploades ikke)",
+    "Combine, split and organize pages.": "Saml, opdel og organisér sider.",
+    "Contact WWKNOW": "Kontakt WWKNOW",
+    "Contrast (-100 to 100)": "Kontrast (-100 til 100)",
+    "Convert PDF, images and office documents.": "Konvertér PDF, billeder og kontordokumenter.",
+    "Counterclockwise angle (-360 to 360)": "Vinkel mod uret (-360 til 360)",
+    "Crop 5% margins": "Beskær 5% margener",
+    "Distinct owner password": "Særskilt ejeradgangskode",
+    "Document owner password": "Dokumentets ejeradgangskode",
+    "Everyday PDF work, made simpler.": "Dagligt PDF-arbejde gjort enklere.",
+    "Export inspection report": "Eksportér inspektionsrapport",
+    "Find a PDF tool…": "Find et PDF-værktøj…",
+    "Find a tool…": "Find et værktøj…",
+    "Free online PDF tools": "Gratis online PDF-værktøjer",
+    "How to use this tool": "Sådan bruges værktøjet",
+    "Image width (%)": "Billedbredde (%)",
+    "Label prefix": "Mærkatpræfiks",
+    "Left / right": "Venstre / højre",
+    "Left position (%)": "Position fra venstre (%)",
+    "Levels per RGB channel (2–16)": "Niveauer pr. RGB-kanal (2–16)",
+    "Lossy image mode": "Billedtilstand med kvalitetstab",
+    "Low resolution": "Lav opløsning",
+    "Margin on each edge (%)": "Margen ved hver kant (%)",
+    "Merge and split PDF": "Flet og opdel PDF",
+    "Metadata and thumbnails": "Metadata og miniaturebilleder",
+    "Number width": "Nummerbredde",
+    "Numbering style": "Nummereringsstil",
+    "Optimize for web": "Optimér til web",
+    "Overlay text / signature": "Overlejring af tekst / underskrift",
+    "Terms of use": "Brugsvilkår",
+    "Text size (points)": "Tekststørrelse (punkter)",
+    "Top / bottom": "Top / bund",
+    "Top position (%)": "Position fra toppen (%)",
+    "Visual image pages (not editable text)": "Visuelle billedsider (ikke redigerbar tekst)",
+    "Word output mode": "Word-outputtilstand",
+    "Your document workspace": "Dit dokumentarbejdsområde",
+    "PDF conversion tools": "PDF-konverteringsværktøjer",
+    "PDF editing tools": "PDF-redigeringsværktøjer",
+    "PDF security and privacy tools": "PDF-sikkerheds- og privatlivsværktøjer",
+    "PDF tools FAQ": "Ofte stillede spørgsmål om PDF-værktøjer",
+    "Do files leave my device?": "Forlader filerne min enhed?",
+    "Why did a conversion fail?": "Hvorfor mislykkedes en konvertering?",
+    "Will editing preserve a digital signature?": "Bevarer redigering en digital signatur?",
+    "Can scanned PDFs be converted to editable text?": "Kan scannede PDF-filer konverteres til redigerbar tekst?",
+    "Processed on your device": "Behandles på din enhed",
+    "Process files": "Behandl filer",
+    "Select the required input files.": "Vælg de nødvendige inputfiler.",
+    "Review file order and any tool settings.": "Kontrollér filrækkefølgen og værktøjets indstillinger.",
+    "Process and download the result. Keep the original files.": "Behandl og download resultatet. Behold originalfilerne.",
+    "Related tools": "Relaterede værktøjer",
+    "Page numbers / ranges": "Sidetal / intervaller",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Tomt = alle sider",
+    "Rotation": "Rotation",
+    "Render scale": "Gengivelsesskala",
+    "Title": "Titel",
+    "Author": "Forfatter",
+    "Subject": "Emne",
+    "Keywords (comma-separated)": "Nøgleord (kommaseparerede)",
+    "Structure only": "Kun struktur",
+    "Plain editable text": "Ren redigerbar tekst",
+    "Paper size": "Papirformat",
+    "Pages per sheet": "Sider pr. ark",
+    "PDF password": "PDF-adgangskode",
+    "Recognition language": "Genkendelsessprog",
+    "Uploaded to our server for conversion · max 20 MB": "Uploades til vores server til konvertering · maks. 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "Valgfrie kolonnestarter (PDF-punkter; automatisk hvis tomt)",
+    "Page number": "Sidetal",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Feltdefinitioner (JSON; koordinater i punkter fra nederste venstre hjørne)",
+    "Field values (JSON; or fill controls below)": "Feltværdier (JSON; eller udfyld felterne nedenfor)",
+    "Bookmarks (JSON; page numbers start at 1)": "Bogmærker (JSON; sidetal starter ved 1)",
+    "Split direction": "Opdelingsretning",
+    "Starting number": "Startnummer",
+    "Pixel difference threshold (0–254)": "Tærskel for pixelforskel (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Uploades til vores server til konvertering · maks. 2 MB",
+    "Entries (JSON; original page numbers)": "Poster (JSON; oprindelige sidetal)",
+    "Language": "Sprog",
+    "DOCUMENT TOOLS": "DOKUMENTVÆRKTØJER",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Vælg et værktøj til at organisere, konvertere eller redigere dokumenter. De fleste værktøjer kører i din browser; Office-, formaterede tekst-, e-mail-, e-bog-, HEIC-, XPS-, vektoreksport- og PDF-overholdelsesværktøjer uploader filer til vores server. Ingen konto er påkrævet.",
+    "Choose an editing, annotation or document inspection tool.": "Vælg et redigerings-, annoterings- eller dokumentinspektionsværktøj.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Beskyt dokumenter, inspicer struktur og fjern udvalgte oplysninger. Bevar originalen og gennemgå hvert enkelt output.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Kontakt os for værktøjssupport, fejlrapporter eller tilgængelighedsproblemer. Inkluder værktøjsnavnet og fejldetaljer; send ikke private nøgler, adgangskoder eller følsomme dokumenter.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "De fleste værktøjer kører lokalt. Office-, formaterede tekst- og PDF-overholdelsesværktøjer bruger en isoleret server. Tjek behandlingsmeddelelsen på hvert værktøj, før du vælger en fil.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "Krypterede, beskadigede, store eller ikke-understøttede filer kan mislykkes. Prøv et understøttet format eller et mindre dokument. Bevar originalen.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Redigering kan gøre en eksisterende digital signatur ugyldig. Bevar den signerede original. En synlig signatur er ikke en certifikatsignatur.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Brug OCR til billedbaserede dokumenter. Gennemgå den genkendte tekst; genkendelse og layout garanteres ikke.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Adgangskodebeskyttede dokumenter og meget store filer understøttes muligvis ikke. Redigering eller genopbygning af en PDF kan gøre eksisterende digitale signaturer ugyldige eller ændre dokumentspecifikke funktioner.",
+    "PDF password if required": "PDF-adgangskode hvis påkrævet",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Sløringrektangler (tegn nedenunder eller brug JSON; øverste venstre procentdele)",
+    "Correction angle (-15 to 15; blank = auto)": "Korrigeringsvinkel (-15 til 15; tom = auto)",
+    "PDF opening password": "PDF-åbningsadgangskode",
+    "Printing": "Udskrivning",
+    "Page assembly": "Sidesamling",
+    "Text and image extraction": "Tekst- og billedekstraktion",
+    "Attachment keys to remove (select below or JSON)": "Vedhæftningsnøgler der skal fjernes (vælg nedenfor eller JSON)",
+    "PDF/A profile": "PDF/A-profil",
+    "PDF/UA profile": "PDF/UA-profil",
+    "Step": "Trin",
+    "Skip": "Spring over",
+    "Reverse pages": "Omvendte sider",
+    "Rotate 90°": "Roter 90°",
+    "Rotate 180°": "Roter 180°",
+    "Rotate 270°": "Rotér 270°",
+    "Remove annotations": "Fjern annotationer",
+    "Remove metadata": "Fjern metadata",
+    "Save layer visibility": "Gem lagvisibilitet",
+    "Layer states (select below or provide JSON)": "Lagtilstande (vælg nedenfor eller angiv JSON)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Vælg nøjagtigt én usigneret PDF og ét P12/PFX-certifikat. Ingen betroet tidsstempel- eller offentlig tillidskontrol. Behold din originale.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "Filer forbliver i denne browser. Sideskopiering kan ændre dokumentniveau-funktioner og gøre digitale signaturer ugyldige. Behold originalen.",
+    "Remove JavaScript": "Fjern JavaScript",
+    "Remove attachments": "Fjern vedhæftede filer",
+    "Remove links and external actions": "Fjern links og eksterne handlinger",
+    "Remove structure tree": "Fjern strukturtræ",
+    "Remove MarkInfo": "Fjern MarkInfo",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Reducer synlige lag og fjern skrifttyper (Genskabelse kun med billeder)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "Valgfri fuld visuel genskabelse fjerner alle skjulte lag, tekst- og dokumentstrukturer; søgbar tekst mistes. Hold alle otte oprydningsmuligheder valgt. Brug i stedet Skrifttype til omrids for vekturomrids.",
+    "Confirm image-only output if visual rebuild is selected": "Bekræft output kun med billeder, hvis visuel genskabelse er valgt",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Brug dokumenter, som du ejer eller er autoriseret til at behandle. Upload ikke ulovligt materiale, misbrug ikke tjenesten, og forsøg ikke at forstyrre andre brugere.",
+    "Processing and privacy": "Behandling og anonymitet",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Tjek hvert værktøjs behandlingsmeddelelse, før du vælger en fil. Lokal behandling forbliver i browseren; serverkonvertering kræver afsendelse af den valgte fil til vores tjeneste.",
+    "Review your results": "Gennemse dine resultater",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Behold originale dokumenter, og bekræft hvert output, før du baserer dig på det. Konvertering, redigering og genskabelse kan ændre layout, tilgængelighed, signaturer eller dokumentfunktioner.",
+    "Service availability": "Tjenestetilgængelighed",
+    "Open-source components and licensing": "Open source-komponenter og licensering",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools anvender uafhængigt udviklet applikationskode og tredjepartskomponenter under deres respektive licenser. Komponentmeddelelser overdrager ikke ejerskabet af tredjepartssoftware.",
+    "Home": "Forside",
+    "Get started": "Kom i gang",
+    "No account required": "Ingen konto nødvendig",
+    "Most tools run locally": "De fleste værktøjer kører lokalt",
+    "Why choose WWKNOW PDF?": "Hvorfor vælge WWKNOW PDF?",
+    "130 document tools": "130 dokumentværktøjer",
+    "Use the tool processing notice to distinguish local and server conversion.": "Se værktøjets behandlingsoplysninger for lokal eller serverbaseret konvertering.",
+    "Popular Tools": "Populære værktøjer",
+    "Edit & Annotate": "Redigering og kommentarer",
+    "Convert to PDF": "Konvertér til PDF",
+    "Convert from PDF": "Konvertér fra PDF",
+    "Organize & Manage": "Organisering og administration",
+    "Optimize & Repair": "Optimering og reparation",
+    "Secure PDF": "PDF-sikkerhed",
+    "Batch processing": "Batchbehandling",
+    "File preview": "Filforhåndsvisning",
+    "Document protection": "Dokumentbeskyttelse",
+    "Your privacy and document security": "Dit privatliv og din dokumentsikkerhed",
+    "Supported document formats": "Understøttede dokumentformater",
+    "Is WWKNOW PDF free?": "Er WWKNOW PDF gratis?",
+    "Does it work on Mac, Windows and mobile?": "Virker det på Mac, Windows og mobil?",
+    "How does WWKNOW PDF address GDPR and privacy?": "Hvordan håndteres GDPR og privatliv?",
+    "Do you store or track files?": "Gemmer eller sporer I filer?",
+    "What makes WWKNOW PDF different?": "Hvad gør WWKNOW PDF anderledes?",
+    "How does browser processing protect files?": "Hvordan beskytter browserbehandling filer?",
+    "Do you use cookies or analytics?": "Bruger I cookies eller analyse?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Brug en moderne browser. Nogle værktøjer afhænger af browserens funktioner og hukommelse.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Se privatlivspolitikken. Vi påstår ikke at have uafhængig certificering.",
+    "No Signups": "Ingen tilmelding",
+    "Unlimited Use": "Ubegrænset brug",
+    "Works Offline": "Virker offline",
+    "Used by companies and people working at": "Bruges af virksomheder og personer hos",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC udvikler dokumentværktøjer til daglig PDF-behandling og formatkonvertering.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Disse vilkår gælder dokumentværktøjerne fra WWKNOW LLC. Funktioner kan ændres.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Der gælder fil-, format-, ressource- og anmodningsgrænser. Tjenesten kan være utilgængelig under vedligeholdelse. Ufravigelige lovbestemte rettigheder påvirkes ikke.",
+    "The tools are currently free to use. File and resource limits apply.": "Værktøjerne er gratis i øjeblikket med fil- og ressourcegrænser.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Lokale PDF- og OCR-værktøjer behandler udvalgte filer i din browser. Office-, formateret tekst-, e-mail-, e-bog-, HEIC-, XPS-, vektoreksport- og PDF-overensstemmelsesværktøjer sender en fil til vores isolerede servertjeneste til midlertidig behandling. Vi opbevarer ikke konverteringsfiler med vilje efter behandling; infrastrukturen kan beholde almindelige adgangslogge. Temapræference gemmes i browseren. Cloudflare kan levere trafikmåling.",
+    "The Privacy-First": "Privatliv først:",
+    "PDF Toolkit": "PDF-værktøjer",
+    "The Privacy-First PDF Toolkit": "Privatliv først: PDF-værktøjer",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "PDF-værktøjer til organisering, redigering og konvertering med fokus på privatliv. De fleste kører i browseren; visse konverteringer bruger serveren. Ingen konto nødvendig.",
+    "No files selected": "Ingen filer valgt",
+    "Selected files: %n%": "Valgte filer: %n%",
+    "Privacy comes first.": "Privatliv først.",
+    "Protect your information": "Beskyt dine oplysninger",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "De fleste værktøjer arbejder lokalt; visse konverteringer bruger serveren. Lovene beskrives til orientering, ikke som en erklæring om overholdelse.",
+    "Protects personal data and privacy in the European Union.": "Beskytter personoplysninger og privatliv i EU.",
+    "Provides California residents with rights concerning their personal information.": "Giver californiske borgere rettigheder over deres personoplysninger.",
+    "Sets safeguards for protected health information in the United States.": "Fastlægger beskyttelse af helbredsoplysninger i USA."
+  },
+  "runtime": {
+    "Choose…": "Vælg…",
+    "Move up": "Flyt op",
+    "Move down": "Flyt ned",
+    "Remove": "Fjern",
+    "Unsupported file type.": "Filtypen understøttes ikke.",
+    "Uploading for server conversion…": "Uploader til serverkonvertering…",
+    "Processing locally…": "Behandler lokalt…",
+    "Processing ": "Behandler ",
+    "Download result": "Download resultat",
+    "Done. Your file is ready.": "Færdig. Din fil er klar.",
+    "Unable to process: ": "Kunne ikke behandle: ",
+    "Page": "Side",
+    "Edit": "Redigér",
+    "Previous": "Forrige",
+    "Next": "Næste",
+    "Ready": "Klar",
+    "Import PDFs": "Importér PDF-filer",
+    "Blank page": "Tom side",
+    "Select all": "Vælg alle",
+    "Deselect": "Fravælg",
+    "Rotate left": "Rotér til venstre",
+    "Rotate right": "Rotér til højre",
+    "Duplicate": "Duplikér",
+    "Delete": "Slet",
+    "Undo": "Fortryd",
+    "Redo": "Gentag",
+    "Reset": "Nulstil",
+    "Download selected": "Download valgte",
+    "Split selected": "Opdel valgte",
+    "Export PDF": "Eksportér PDF",
+    "Text color": "Tekstfarve",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Eksisterende formularfelter: redigér understøttede værdier nedenfor. Kun latinsk ASCII-tekst.",
+    "No AcroForm fields found.": "Ingen AcroForm-felter fundet.",
+    "Click the preview to place the top-left corner of the overlay.": "Klik på forhåndsvisningen for at placere overlejringens øverste venstre hjørne.",
+    "The selected compliance check passed. Download the result.": "Den valgte overensstemmelseskontrol er bestået. Download resultatet.",
+    "The document is not compliant. Download the report to review the findings.": "Dokumentet overholder ikke kravene. Download rapporten for at gennemgå resultaterne.",
+    "CMS integrity matched. Certificate trust is not checked.": "CMS-integriteten stemmer overens. Certifikattillid kontrolleres ikke.",
+    "Download the report: integrity not established.": "Download rapporten: integriteten er ikke fastslået.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Skift standardsynligheden nedenfor. Indhold i skjulte lag forbliver i PDF-filen.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Dette dokument har ingen redigerbar standardlagkonfiguration. Du kan eksportere inspektionsrapporten.",
+    "locked": "låst",
+    "Add text to queue": "Føj tekst til kø",
+    "Cancel item edit": "Annullér redigering",
+    "Clear queued text": "Ryd tekstkø",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Klik på PDF-forhåndsvisningen for at placere teksten, og føj den til køen. Elementer i køen eksporteres sammen. Er køen tom, tilføjes den aktuelle tekst én gang. Eksisterende PDF-tekst erstattes ikke.",
+    "Update selected item": "Opdatér valgt element",
+    "No named attachments.": "Ingen navngivne vedhæftede filer.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Træk rektangler hen over følsomt indhold. Alle sider bliver billeder; kontrollér det eksporterede dokument.",
+    "Undo last rectangle": "Fortryd sidste rektangel",
+    "Typed signature": "Indtastet underskrift",
+    "Draw signature": "Tegn underskrift",
+    "Upload signature image": "Upload underskriftsbillede",
+    "Signature appearance": "Underskriftens udseende",
+    "Draw your signature here": "Tegn din underskrift her",
+    "Clear signature": "Ryd underskrift",
+    "Choose signature image": "Vælg underskriftsbillede",
+    "Signature preview": "Forhåndsvisning af underskrift",
+    "Signature width (% of page)": "Underskriftsbredde (% af siden)",
+    "Insert after page": "Indsæt efter side",
+    "Reset the page list? You can undo this.": "Nulstil sidelisten? Du kan fortryde dette.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Overlejring på aktuel side (koordinater i PDF-punkter fra nederste venstre hjørne, ikke-roteret side). Eksisterende tekst erstattes ikke.",
+    "Text / typed signature / stamp": "Tekst / indtastet underskrift / stempel",
+    "Size": "Størrelse",
+    "Color": "Farve",
+    "Image width": "Billedbredde",
+    "Image height": "Billedhøjde",
+    "Image or signature file": "Billed- eller underskriftsfil",
+    "Add text": "Tilføj tekst",
+    "Add image or signature": "Tilføj billede eller underskrift",
+    "Import PDFs to begin.": "Importér PDF-filer for at begynde.",
+    "Select page ": "Vælg side ",
+    "Page ": "Side "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word til PDF",
+      "description": "Konverter DOCX, DOC, DOTX på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel til PDF",
+      "description": "Konverter XLSX, XLS, XLTX på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint til PDF",
+      "description": "Konverter PPTX, PPT, PPS, POTX, PPSX på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT til PDF",
+      "description": "Konverter ODT, OTT, FODT på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS til PDF",
+      "description": "Konverter ODS, OTS, FODS på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP til PDF",
+      "description": "Konverter ODP, OTP, FODP på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "OpenDocument-tegning til PDF",
+      "description": "Konverter ODG, OTG, FODG på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages til PDF",
+      "description": "Konverter PAGES på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes. Understøtter kun moderne iWork-filer som enkelte ZIP-pakker.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers til PDF",
+      "description": "Konverter NUMBERS på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes. Understøtter kun moderne iWork-filer som enkelte ZIP-pakker.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote til PDF",
+      "description": "Konverter KEY på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes. Understøtter kun moderne iWork-filer som enkelte ZIP-pakker.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect til PDF",
+      "description": "Konverter WPD på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher til PDF",
+      "description": "Konverter PUB på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio til PDF",
+      "description": "Konverter VSD, VSDX på vores isolerede server. Maks. 20 MB. Kontrollér skrifttyper og layout; komplekse eller ikke-understøttede varianter kan mislykkes.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF til PDF",
+      "description": "Konverter RTF til PDF med LibreOffice på vores server; skrifttyper og layout kan afvige. Maks. 20 MB.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV til PDF",
+      "description": "Konverter CSV til PDF med LibreOffice på vores server; skrifttyper og layout kan afvige. Maks. 20 MB.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Tekst til PDF",
+      "description": "Konverter TXT til PDF med LibreOffice på vores server; skrifttyper og layout kan afvige. Maks. 20 MB.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG til PDF",
+      "description": "Saml JPEG-billeder i ét PDF-dokument.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG til PDF",
+      "description": "Saml PNG-billeder i ét PDF-dokument.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP til PDF",
+      "description": "Konverter WebP-billeder til PDF, ét billede pr. side.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP til PDF",
+      "description": "Konverter BMP-billeder til PDF, ét billede pr. side.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF til JPG",
+      "description": "Gengiv PDF-sider som JPEG-billeder i et ZIP-arkiv.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF til PNG",
+      "description": "Gengiv PDF-sider som PNG-billeder i et ZIP-arkiv.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF til WebP",
+      "description": "Gengiv PDF-sider som WebP-billeder i et ZIP-arkiv.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF til BMP",
+      "description": "Gengiv PDF-sider som ukomprimerede 24-bit BMP-billeder i et ZIP-arkiv.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB til PDF",
+      "description": "Konverter EPUB-bøger til PDF med kapitelinddeling og billeder.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 til PDF",
+      "description": "Konverter FictionBook-bøger til PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI til PDF",
+      "description": "Konverter understøttede DRM-frie MOBI-bøger til PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS til PDF",
+      "description": "Konverter XPS- og OpenXPS-dokumenter til PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC til PDF",
+      "description": "Konverter HEIC- og HEIF-billeder til PDF i den isolerede konverter.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Billeder til PDF",
+      "description": "Saml JPEG- og PNG-billeder i én PDF.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Tekst til konturer",
+      "description": "Gendan PDF-tekst som vektorkonturer. Tekstsøgning, links og formularer kan gå tabt.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF til SVG",
+      "description": "Eksportér hver PDF-side som SVG i et ZIP-arkiv, og bevar vektorstier, hvor det er muligt.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works til PDF",
+      "description": "Konverter understøttede Microsoft Works-dokumenter på vores isolerede server.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "E-mail til PDF",
+      "description": "Konverter brødtekst og brevhoveder fra EML og MSG til PDF. Vælg papirformat samt valgfri visning af CC/BCC og en liste over vedhæftede filer.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "Flet PDF",
+      "description": "Saml flere PDF-filer i den rækkefølge, du vælger.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "Opdel PDF",
+      "description": "Opdel hver side i en separat PDF i et ZIP-arkiv.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Udtræk sider",
+      "description": "Opret en ny PDF fra valgte sider eller sideintervaller.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Slet sider",
+      "description": "Fjern valgte sider fra en PDF.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Omarrangér sider",
+      "description": "Opret en PDF i den siderækkefølge, du angiver.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Vend siderækkefølge",
+      "description": "Vend rækkefølgen af alle sider i en PDF.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "Rotér PDF",
+      "description": "Rotér sider 90, 180 eller 270 grader.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Tilføj tom side",
+      "description": "Tilføj en tom side med samme størrelse som den sidste side.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Sidenumre",
+      "description": "Tilføj centrerede sidenumre nederst på hver side.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "Flet PDF skiftevis",
+      "description": "Flet sider fra to eller flere PDF-filer skiftevis, og behold resterende sider.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "Beskær PDF-margener",
+      "description": "Justér den synlige beskæringsramme på hver side. Skjult indhold bevares; dette er ikke sikker fjernelse af indhold.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Flere PDF-sider pr. ark",
+      "description": "Placér 2 eller 4 sider pr. ark. Interaktive formularer og kommentarer bevares ikke.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "Skift PDF-sidestørrelse",
+      "description": "Tilpas sideindhold til A4, Letter eller A3 med bevarede proportioner. Formularer og kommentarer bevares ikke.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "Rotér PDF i valgfri vinkel",
+      "description": "Rotér sideindhold i en vilkårlig vinkel og tilpas det til en ny side. Formularer og kommentarer bevares ikke.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "Del PDF-sider",
+      "description": "Del hver side i to halvdele, vandret eller lodret. Beskåret kildeindhold kan stadig udtrækkes.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "PDF-hæfteimposition",
+      "description": "Arrangér sider til et ryghæftet hæfte på liggende A4-ark.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Bates-nummerering",
+      "description": "Tilføj fortløbende dokumentnumre med valgfrit præfiks og foranstillede nuller.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "Saml PDF på én lang side",
+      "description": "Stabl PDF-sider lodret på én side. Formularer og kommentarer bevares ikke.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Fjern visuelt tomme PDF-sider",
+      "description": "Fjern hvidt gengivne sider uden udtrukket tekst eller kommentarer. Skjult indhold kan forekomme; behold originalen og kontrollér resultatet.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "Angiv PDF-sidelabels",
+      "description": "Erstat logiske sidemærkater med nummereringsstil, præfiks og startnummer. Synligt indhold ændres ikke.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF til tekst",
+      "description": "Udtræk indlejret tekst; scannede sider kræver OCR.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF til AI-JSON",
+      "description": "Eksportér sidetekst og sidetal som struktureret JSON til AI-arbejdsgange.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Redigér metadata",
+      "description": "Redigér PDF-titel, forfatter, emne og nøgleord.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Vis metadata",
+      "description": "Undersøg almindelige dokumentmetadata og sideantal.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Sidedimensioner",
+      "description": "Eksportér sidestørrelser i punkter og millimeter.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "Gør PDF-formularer statiske",
+      "description": "Konvertér interaktive PDF-formularfelter til statisk sideindhold.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF til ZIP",
+      "description": "Pak PDF-filer i et ZIP-arkiv uden at ændre deres bytes. Ens filnavne gøres entydige.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "Rasterisér PDF",
+      "description": "Gengiv hver side som et billede i en PDF; søgbar tekst og interaktive formularer bevares ikke.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Tekstvandmærke",
+      "description": "Overlejring af vandmærketekst i skriftsystemer, som browseren understøtter. Det tilføjede vandmærke er et billede.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "Komprimér PDF",
+      "description": "Optimér PDF-strukturen eller brug billedkomprimering med kvalitetstab. Billedtilstand fjerner søgbar tekst og formularer.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF til Word",
+      "description": "Opret DOCX med omtrentligt redigerbart tekstlayout, ren tekst eller billedsider. Komplekse layouts, originale skrifttyper og redigerbar grafik genskabes ikke. Ingen OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Tilføj sidehoved og sidefod",
+      "description": "Overlejring af flersproget sidehoved- og sidefodstekst med browserens skrifttyper. Tekst gengives som billede.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Fjern dokumentmetadata",
+      "description": "Fjern dokumentets informationsordbog og katalogets XMP-metadata. Ikke fuldstændig privatlivsrensning.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "Fjern PDF-annotationer",
+      "description": "Fjern sideannotationer bortset fra formularwidgets, herunder kommentarer og links. Formularwidgets bevares. Ikke sikker fjernelse af følsomt indhold.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "Beskyt PDF med adgangskode",
+      "description": "Kryptér PDF med AES-256 og separate bruger- og ejeradgangskoder.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "Lås PDF op med adgangskode",
+      "description": "Fjern kryptering fra en autoriseret PDF med den korrekte adgangskode.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "Optimér PDF til web",
+      "description": "Linearisér PDF til progressiv indlæsning; filstørrelsen kan stige.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "Reparér PDF-struktur",
+      "description": "Forsøg at gendanne PDF-strukturen; alvorligt beskadigede filer kan være umulige at gendanne.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "Scannet PDF til tekst (OCR)",
+      "description": "Genkend tekst på scannede PDF-sider og eksportér den. Opretter ikke søgbare PDF-filer.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Billede til tekst (OCR)",
+      "description": "Genkend tekst i JPG og PNG med lokale OCR-modeller.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Gør scannet PDF søgbar",
+      "description": "Genopbyg scannede sider med OCR-tekstlag. Formularer, underskrifter og vektorindhold kan ændres.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Billede til søgbar PDF",
+      "description": "Konvertér JPG eller PNG til PDF med et søgbart OCR-tekstlag.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "PDF-tabeller til CSV",
+      "description": "Udtræk justerede tekstrækker fra tekstbaserede PDF-filer. Ingen OCR eller genskabelse af flettede celler. Kontrollér alle resultater. Formellignende værdier escapes af hensyn til regnearkssikkerhed.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "PDF-tabeller til Excel",
+      "description": "Eksportér justerede tekstrækker til redigerbare XLSX-regneark. Værdier er tekst, ikke formler; original formatering og komplekse tabeller genskabes ikke. Kontrollér outputtet.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "Føj tekst til PDF",
+      "description": "Placér flere tekstoverlejringer på sider, justér position, størrelse og farve, se tilføjelserne og eksportér dem samlet. Eksisterende PDF-tekst erstattes ikke.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Tilføj synlig underskrift",
+      "description": "Indtast, tegn eller upload et underskriftsbillede, og placér det på en PDF-side. Ikke en certifikatbaseret digital signatur.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "Tilføj PDF-stempler",
+      "description": "Placér et synligt brugerdefineret stempel på en valgt side.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "Opret PDF-formularfelter",
+      "description": "Tilføj tekstfelter og afkrydsningsfelter med sidekoordinater.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "Udfyld PDF-formularer",
+      "description": "Læs og udfyld eksisterende AcroForm-felter. XFA og komplekse dynamiske formularer understøttes ikke.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "Vedhæft filer til PDF",
+      "description": "Vælg først PDF-filen og derefter filer, der skal indlejres som vedhæftninger.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "Udtræk PDF-vedhæftninger",
+      "description": "Download indlejrede vedhæftninger i en ZIP-fil.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "Opret PDF-bogmærker",
+      "description": "Opret bogmærker på øverste niveau i en PDF uden eksisterende disposition.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "PDF-tekst og koordinater til JSON",
+      "description": "Eksportér sidedimensioner og indlejrede tekstpositioner som struktureret JSON. Ingen OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "PDF-tekst til Markdown",
+      "description": "Eksportér indlejret tekst med sideafsnit og escaped Markdown-tegn. Ingen genskabelse af layout eller overskrifter.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Udtræk indlejrede PDF-billeder",
+      "description": "Eksportér understøttede afkodede rasterbilleder som PNG. Vektorobjekter og komplekse billedmasker medtages ikke.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF til TIFF",
+      "description": "Gengiv hver PDF-side som ukomprimeret RGB-TIFF i et ZIP-arkiv.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "Invertér PDF-farver",
+      "description": "Invertér farverne på gengivne sider. Billedbaseret output uden redigerbar tekst, formularer eller underskrifter.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF til gråtoner",
+      "description": "Konvertér gengivne sider til en billedbaseret PDF i gråtoner.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "Justér PDF-lysstyrke og kontrast",
+      "description": "Justér lysstyrke og kontrast på gengivne sider. Output er billedbaseret.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "Reducér PDF-farveniveauer",
+      "description": "Reducér gengivne RGB-farveniveauer for at skabe en billedbaseret PDF.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Monokrom PDF-scanningseffekt",
+      "description": "Konvertér gengivne sider til monokrome billeder med høj kontrast. Ingen kunstige mærker eller segl tilføjes.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "Sammenlign PDF-sider visuelt",
+      "description": "Sammenlign to PDF-filer og download en rapport med markerede ændrede pixels. Ingen semantisk sammenligning eller signatursammenligning.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "Tilføj PDF-baggrundsfarve",
+      "description": "Placér en farve bag umalede sideområder. Eksisterende uigennemsigtige baggrunde bevares. Formularer og annotationer bevares ikke.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "Føj billede til PDF",
+      "description": "Vælg først PDF-filen og derefter ét JPG eller PNG, og placér billedet på en side.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF til PDF (basisformater)",
+      "description": "Konvertér ukomprimerede eller PackBits-kodede 8-bit gråtone/RGB-TIFF-sider. Andre kodninger og roterede TIFF understøttes ikke.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "Statisk SVG til PDF",
+      "description": "Rasterisér selvstændige SVG-former og tekst. Eksterne ressourcer, scripts, CSS og ikke-understøttede elementer afvises.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "CBZ-tegneserie til PDF",
+      "description": "Konvertér op til 50 JPG-, PNG- eller WebP-billeder i et CBZ-arkiv i naturlig filnavnerækkefølge.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF til PDF (første billede)",
+      "description": "Opret en PDF fra det første afkodede GIF-billede. Animation bevares ikke.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF til PDF",
+      "description": "Konvertér et AVIF-billede med browserens dekoder. Browserunderstøttelse kræves.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "JSON-kilde til PDF",
+      "description": "Formater JSON-kilde uden at ændre numeriske litteraler, og konverter derefter til PDF på vores server. Kun UTF-8; maks. 2 MB.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "XML-kilde til PDF",
+      "description": "Udskriv valideret XML-kilde som en PDF på vores server. DTD og eksterne enheder afvises. Kun UTF-8; maks. 2 MB.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown til PDF (grundlæggende formatering)",
+      "description": "Konverter overskrifter, lister, afsnit og kodeblokke via vores server. Anden Markdown-syntaks forbliver uændret; ingen eksterne billeder. UTF-8, maks. 2 MB.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF til PowerPoint (billeddias)",
+      "description": "Eksporter PDF-sider som billeddias i en rigtig PPTX. Tekst og individuelle objekter kan ikke redigeres.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Indsæt klikbar PDF-indholdsfortegnelse",
+      "description": "Indsæt indholdsfortegnelsessider forrest i dokumentet med links til de originale sider. Posttitler understøtter latinsk ASCII.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "Eksporter PDF-formulardata",
+      "description": "Eksporter eksisterende AcroForm-feltnavne, understøttede værdier og indstillinger som JSON.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Frigør navngivne PDF-vedhæftninger",
+      "description": "Fjern dokumentets indeks over navngivne vedhæftninger. Indlejrede strømme og andre tilknyttede filer kan forblive; ikke sikker sletning.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "Kontroller PDF-struktur",
+      "description": "Kør QPDF-strukturkontroller og download en diagnostisk rapport. Dette er ikke en tjeneste til malware- eller signaturverificering.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "Rediger PDF-områder (rastergenopbygning)",
+      "description": "Tegn rektangler over følsomt indhold, og genopbyg alle sider som billeder. Oprindelige tekstlag, vedhæftninger, formularer og signaturer bevares ikke. Gennemgå hver eksporteret side før deling.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Ret skannet PDF op",
+      "description": "Estimer lille tekstlinjehældning eller indtast en korrektionsvinkel, og genopbyg derefter billedsider. Svage automatiske estimater springes over.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "Indstil PDF-brugstilladelser",
+      "description": "Anvend AES-256 samt tilladelsesflag for udskrivning, redigering og ekstraktion på en ukrypteret PDF. Håndhævelse afhænger af PDF-læseren.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "Fjern PDF-vedhæftninger selektivt",
+      "description": "Vis navngivne indlejrede vedhæftninger og fjern valgte poster med QPDF. Tilknyttede datastrømme kan forblive; ikke sikker sletning.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "Konverter PDF til PDF/A",
+      "description": "Konverter til den valgte PDF/A-profil på vores isolerede server og revalider før download. Behold originalen. Maks. 20 MB.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "Valider PDF/A",
+      "description": "Upload en PDF til vores isolerede server for at kontrollere den valgte PDF/A-profil. Ikke uafhængig certificering. Maks. 20 MB.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "Gør PDF tilgængelig (PDF/UA)",
+      "description": "Udbedr en PDF mod PDF/UA-1 eller PDF/UA-2, og valider derefter resultatet. Automatisk mærkning kan ikke opfinde nøjagtige billedbeskrivelser eller garantere tilgængelighed; download kun, når motoren bekræfter overensstemmelse.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "Valider PDF-tilgængelighed (PDF/UA)",
+      "description": "Tjek en PDF op mod PDF/UA-1 eller PDF/UA-2 og download en detaljeret rapport. Automatisk validering er et teknisk tjek, ikke en erstatning for menneskelig gennemgang af tilgængelighed.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Valider Factur-X e-faktura-PDF",
+      "description": "Valider en Factur-X hybridfaktura-PDF, herunder dens PDF/A-3b-arkiveringsregler og indlejrede XML-fakturadata. Dette kontrollerer dokumentformatet, ikke skattemæssig godkendelse eller fakturaens ægthed.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "Uddrag PDF-tabeller",
+      "description": "Uddrag justerede tekstbaserede rækker til CSV, JSON eller Markdown. Gennemgå udledte kolonner; scanninger og komplekse flettede tabeller understøttes ikke.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "Sekventiel PDF-arbejdsproces",
+      "description": "Kæde understøttede lokale PDF-handlinger i den angivne rækkefølge, og download den endelige PDF. Bevar originalen; redigeringer kan gøre signaturer ugyldige.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "Synlighed af PDF-lag",
+      "description": "Undersøg valgfrie PDF-indholdsgrupper, ændr standardlagets synlighed, eller eksporter en JSON-rapport. Skjult indhold forbliver i dokumentet. Låste, automatiske og tvetydige konfigurationer er begrænsede.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "Certifikatsigner PDF (PAdES)",
+      "description": "Signer en usigneret PDF lokalt med et P12/PFX-certifikat ved hjælp af PAdES B-B. Ingen certifikatudloadning eller betroet tidsstempel; certifikattillid er ikke etableret.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "Kontrollér PDF-signaturintegritet",
+      "description": "Kontrollér én fristående CMS-signatur, der dækker hele den aktuelle PDF. Eksporter en rapport; certifikattillid, tilbagekaldelse, tidsstempler og inkrementelle ændringer vurderes ikke.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD til PDF",
+      "description": "Konverter et understøttet 8-bit PSD-sammensat billede til PDF på vores isolerede server (maks. 20 MB). Redigerbare lag bevares ikke.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "Fjern PDF-begrænsninger",
+      "description": "Fjern kryptering og brugsbegrænsninger ved hjælp af dokumentets ejeradgangskode. Filer forbliver i denne browser.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "PDF-multiværktøj",
+      "description": "Importer, arrangér, rediger og eksporter PDF-sider i ét lokalt arbejdsområde.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Skift tekstfarve",
+      "description": "Skift oprindelige PDF-tekstfarver lokalt. Scannede billeder og grafik indfarves ikke igen.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "Rens PDF",
+      "description": "Vælg dokumentfunktioner, der skal fjernes lokalt. Dette er ikke en garanti for, at synlig eller skjult sidetekst ikke indeholder følsomme oplysninger.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

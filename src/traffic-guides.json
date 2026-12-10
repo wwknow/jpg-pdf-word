@@ -1,0 +1,222 @@
+{
+  "merge-pdf": {
+    "en": [
+      "Select the PDFs that should form a single document, such as an invoice and its supporting receipts.",
+      "Review the order of the selected files before processing; that order determines the order of pages in the output.",
+      "Download the combined PDF and check the page sequence, page count and any existing form fields.",
+      "For a signed document, preserve the signed original separately: merging can invalidate digital signatures."
+    ],
+    "zh": [
+      "选择需要合成一个文档的 PDF，例如发票及其附件。",
+      "处理前确认文件顺序，输出文档的页面顺序取决于所选文件的排列。",
+      "下载合并结果，检查页数、页面顺序及原有表单。",
+      "已签署文件应单独保留原件，合并可能使数字签名失效。"
+    ],
+    "zh-TW": [
+      "選擇要合成一份文件的 PDF，例如發票及其附件。",
+      "處理前確認檔案順序，輸出頁面順序取決於所選檔案的排列。",
+      "下載合併結果，檢查頁數、頁面順序及原有表單。",
+      "已簽署文件應另外保留原件，合併可能使數位簽章失效。"
+    ]
+  },
+  "split-pdf": {
+    "en": [
+      "Select the PDF whose individual pages you need as separate documents.",
+      "Process the file; the tool creates one PDF per page and packages the results into a ZIP archive.",
+      "Extract the ZIP and check that each expected page has its own PDF.",
+      "Use this tool for one-page files, such as individual scanned receipts. For a selected range rather than every page, use Extract pages."
+    ],
+    "zh": [
+      "选择需要将每页独立保存的 PDF。",
+      "开始处理；工具会为每一页生成独立 PDF，并将结果打包为 ZIP。",
+      "解压 ZIP，确认各个页面均已生成对应的 PDF 文件。",
+      "适合拆分单页收据等文档；若只需要指定页码范围，请使用提取页面工具。"
+    ],
+    "zh-TW": [
+      "選擇需要將每頁獨立儲存的 PDF。",
+      "開始處理；工具會為每一頁產生獨立 PDF，並將結果打包為 ZIP。",
+      "解壓縮 ZIP，確認各頁面均已產生對應的 PDF 檔案。",
+      "適合拆分單頁收據等文件；若只需要指定頁碼範圍，請使用擷取頁面工具。"
+    ]
+  },
+  "compress-pdf": {
+    "en": [
+      "Choose your PDF and start with Structure only if preserving selectable text and forms is important.",
+      "For image-heavy documents, try Lossy image mode; adjust render scale and image quality to balance size and readability.",
+      "Download the output, compare its size with the original and zoom in to inspect small print.",
+      "Lossy image mode rasterizes pages, removing selectable text and forms. File size reduction is not guaranteed; keep the source when quality or accessibility matters."
+    ],
+    "zh": [
+      "选择 PDF；如需保留可选中文本和表单，优先尝试仅结构优化模式。",
+      "对于图片较多的文档，可尝试有损图片模式，通过渲染比例和图片质量权衡体积及清晰度。",
+      "下载结果并比较文件大小，放大检查小字号文字是否清晰。",
+      "有损图片模式会将页面栅格化，移除可选中文本和表单；不保证每个文件都能缩小，重视质量或无障碍时应保留原件。"
+    ],
+    "zh-TW": [
+      "選擇 PDF；如需保留可選取文字及表單，優先嘗試僅結構最佳化模式。",
+      "對於圖片較多的文件，可嘗試失真影像模式，透過繪製比例與影像品質平衡大小及清晰度。",
+      "下載結果並比較檔案大小，放大檢查小字是否清晰。",
+      "失真影像模式會將頁面點陣化，移除可選取文字與表單；不保證每個檔案都會縮小，重視品質或無障礙時應保留原件。"
+    ]
+  },
+  "pdf-to-docx": {
+    "en": [
+      "Select a PDF and decide whether you need editable text or a visual copy.",
+      "Choose approximate editable layout, plain editable text, or visual image pages. The last mode preserves page appearance as images rather than editable text.",
+      "Download the DOCX, open it in a word processor and check headings, paragraphs, fonts and page breaks.",
+      "Scanned pages are not recognized by this converter. Use OCR first if text is only present in images. Complex layouts, original fonts and editable graphics are not reconstructed exactly."
+    ],
+    "zh": [
+      "选择 PDF，先确定需要可编辑文字还是视觉副本。",
+      "选择近似可编辑布局、纯可编辑文本或图片页面；图片页面中的文字不能直接编辑。",
+      "下载 DOCX，在文字处理软件中打开并核对标题、段落、字体及分页。",
+      "此转换工具不进行 OCR；纯扫描件需先识别文字。复杂版式、原字体及可编辑图形不会被精确还原。"
+    ],
+    "zh-TW": [
+      "選擇 PDF，先確定需要可編輯文字或視覺副本。",
+      "選擇近似可編輯版面、純可編輯文字或影像頁面；影像頁面的文字無法直接編輯。",
+      "下載 DOCX，在文書處理軟體中開啟並核對標題、段落、字型及分頁。",
+      "此轉換工具不執行 OCR；純掃描文件需先辨識文字。複雜版面、原始字型及可編輯圖形不會被精確還原。"
+    ]
+  },
+  "word-to-pdf": {
+    "en": [
+      "Select a DOCX, DOC or DOTX file up to 20 MB. Unlike local PDF editing tools, this conversion sends the file to our isolated server.",
+      "Process the document and download the converted PDF when available.",
+      "Open the PDF and compare it with your Word original, especially tables, page breaks and unusual fonts.",
+      "Server font availability and unsupported document features can affect the result. Do not upload confidential material unless you are authorized to use server-based processing."
+    ],
+    "zh": [
+      "选择不超过 20 MB 的 DOCX、DOC 或 DOTX 文件；与本地 PDF 编辑不同，此转换需要上传至本站隔离服务器。",
+      "开始转换，完成后下载生成的 PDF。",
+      "打开 PDF 与 Word 原件对比，重点检查表格、分页及特殊字体。",
+      "服务器字体及不支持的文档功能可能影响结果；没有权限使用服务器处理时，不应上传保密资料。"
+    ],
+    "zh-TW": [
+      "選擇不超過 20 MB 的 DOCX、DOC 或 DOTX 檔案；與本機 PDF 編輯不同，此轉換需上傳至本站隔離伺服器。",
+      "開始轉換，完成後下載產生的 PDF。",
+      "開啟 PDF 與 Word 原件比對，重點檢查表格、分頁及特殊字型。",
+      "伺服器字型及不支援的文件功能可能影響結果；未獲授權使用伺服器處理時，不應上傳機密資料。"
+    ]
+  },
+  "pdf-to-jpg": {
+    "en": [
+      "Select a PDF containing the pages you want to use as pictures.",
+      "Choose a render scale: a larger scale produces more pixels but generally increases output size and memory use.",
+      "Process the file and extract the ZIP archive containing JPEG images of the pages.",
+      "JPEG is a lossy image format. The exported images do not retain searchable text, interactive links or forms; keep the PDF for document use."
+    ],
+    "zh": [
+      "选择需要转换为图片的 PDF。",
+      "选择渲染比例；比例越大通常像素越多，但文件大小和内存占用也会增加。",
+      "开始处理，解压下载的 ZIP，获取各页面的 JPEG 图片。",
+      "JPEG 是有损图片格式，输出不会保留可搜索文字、交互链接或表单，文档用途请保留原 PDF。"
+    ],
+    "zh-TW": [
+      "選擇需要轉換為圖片的 PDF。",
+      "選擇繪製比例；比例越大通常像素越多，但檔案大小與記憶體使用量也會增加。",
+      "開始處理，解壓縮下載的 ZIP，取得各頁面的 JPEG 圖片。",
+      "JPEG 是失真影像格式，輸出不會保留可搜尋文字、互動連結或表單，文件用途請保留原 PDF。"
+    ]
+  },
+  "jpg-to-pdf": {
+    "en": [
+      "Select the JPEG photographs or scanned page images you want in one PDF.",
+      "Review their order before processing so that the resulting document follows the intended sequence.",
+      "Download the PDF and check page orientation, readability and the number of images included.",
+      "This tool packages images into a PDF; it does not recognize text. For searchable scans, use the searchable PDF or image-to-searchable-PDF tool."
+    ],
+    "zh": [
+      "选择要整合到同一 PDF 的 JPEG 照片或扫描图片。",
+      "处理前确认图片顺序，使输出文档按照预期排列。",
+      "下载 PDF，检查页面方向、可读性及图片数量。",
+      "此工具将图片组合成 PDF，不识别文字；如需可搜索扫描件，请使用可搜索 PDF 或图片转可搜索 PDF 工具。"
+    ],
+    "zh-TW": [
+      "選擇要整合至同一 PDF 的 JPEG 照片或掃描圖片。",
+      "處理前確認圖片順序，讓輸出文件依預期排列。",
+      "下載 PDF，檢查頁面方向、可讀性及圖片數量。",
+      "此工具將圖片組合成 PDF，不辨識文字；如需可搜尋掃描文件，請使用可搜尋 PDF 或圖片轉可搜尋 PDF 工具。"
+    ]
+  },
+  "ocr-pdf": {
+    "en": [
+      "Select a scanned PDF or a PDF whose text is embedded in page images.",
+      "Choose a recognition language from English, simplified Chinese, traditional Chinese or the supported English-Chinese combinations.",
+      "Process the scan and review the exported text, especially numbers, names and tables.",
+      "OCR accuracy depends on scan quality and language. This tool exports text rather than a searchable PDF; use Make scanned PDF searchable for a PDF output."
+    ],
+    "zh": [
+      "选择扫描版 PDF 或文字嵌在页面图片中的 PDF。",
+      "按原文选择英语、简体中文、繁体中文或支持的中英组合识别语言。",
+      "开始识别并检查导出的文字，尤其是数字、姓名和表格。",
+      "识别准确率取决于扫描质量及语言；本工具输出文本而不是可搜索 PDF，如需 PDF 输出请使用扫描 PDF 转可搜索 PDF。"
+    ],
+    "zh-TW": [
+      "選擇掃描版 PDF 或文字嵌入頁面影像中的 PDF。",
+      "依原文選擇英文、簡體中文、繁體中文或支援的中英組合辨識語言。",
+      "開始辨識並檢查匯出文字，尤其是數字、姓名及表格。",
+      "辨識準確率取決於掃描品質及語言；本工具輸出文字而非可搜尋 PDF，如需 PDF 輸出請使用掃描 PDF 轉可搜尋 PDF。"
+    ]
+  },
+  "searchable-pdf": {
+    "en": [
+      "Select a scan that needs a selectable and searchable text layer.",
+      "Choose the supported recognition language that matches the document, then process the file.",
+      "Download the rebuilt PDF and test searching for several known words and copying a passage.",
+      "OCR may misread characters, and rebuilding pages can change forms, signatures and vector content. Retain the original scan and review the output before relying on it."
+    ],
+    "zh": [
+      "选择需要增加可选中、可搜索文本层的扫描文档。",
+      "选择与文档一致的受支持识别语言并开始处理。",
+      "下载重建的 PDF，搜索几个已知词语并测试复制一段文字。",
+      "OCR 可能误识别字符；页面重建也可能改变表单、签名和矢量内容。保留原始扫描件并核对输出。"
+    ],
+    "zh-TW": [
+      "選擇需要增加可選取、可搜尋文字層的掃描文件。",
+      "選擇與文件一致的受支援辨識語言並開始處理。",
+      "下載重建的 PDF，搜尋數個已知詞語並測試複製一段文字。",
+      "OCR 可能誤辨字元；頁面重建也可能改變表單、簽章與向量內容。保留原始掃描文件並核對輸出。"
+    ]
+  },
+  "prepare-pdf-for-ai": {
+    "en": [
+      "Select a digital PDF containing selectable text; for image-only scans, recognize the text with OCR first.",
+      "Process the file to export page text and page numbers as structured JSON.",
+      "Inspect the JSON for missing text, unexpected reading order or confidential information before importing it into an AI workflow.",
+      "Page numbers help trace extracted text to its source. The export is not a full layout reconstruction, a summary or an upload to an AI model; it does not guarantee downstream AI accuracy."
+    ],
+    "zh": [
+      "选择包含可选中文本的数字版 PDF；纯图片扫描件应先进行 OCR。",
+      "处理文档，将每页文字及页码导出为结构化 JSON。",
+      "导入 AI 工作流前检查缺失文字、阅读顺序及敏感信息。",
+      "页码便于追溯内容来源；导出不是完整版式还原或摘要，也不会上传到 AI 模型，不能保证后续 AI 分析准确。"
+    ],
+    "zh-TW": [
+      "選擇含有可選取文字的數位版 PDF；純影像掃描文件應先執行 OCR。",
+      "處理文件，將每頁文字及頁碼匯出為結構化 JSON。",
+      "匯入 AI 工作流程前檢查缺漏文字、閱讀順序及敏感資訊。",
+      "頁碼便於追溯內容來源；匯出不是完整版面重建或摘要，也不會上傳至 AI 模型，不能保證後續 AI 分析準確。"
+    ]
+  },
+  "remove-metadata": {
+    "en": [
+      "Select a PDF whose document information and catalog metadata should be removed before sharing.",
+      "Process the file to remove its document information dictionary and catalog XMP metadata.",
+      "Download the result and use View metadata to check the remaining document information.",
+      "This is not complete document sanitization. Visible text, annotations, attachments or metadata elsewhere may still expose information; inspect the file and use appropriate redaction or sanitization tools if needed."
+    ],
+    "zh": [
+      "选择分享前需要移除文档信息和目录元数据的 PDF。",
+      "处理文件，移除文档信息字典及文档目录中的 XMP 元数据。",
+      "下载结果，使用查看元数据工具检查剩余文档信息。",
+      "这不是完整的文档净化；可见文字、批注、附件及其他位置的元数据仍可能泄露信息，需要时请检查文件并使用适当的遮盖或净化工具。"
+    ],
+    "zh-TW": [
+      "選擇分享前需要移除文件資訊和目錄中繼資料的 PDF。",
+      "處理檔案，移除文件資訊字典及文件目錄中的 XMP 中繼資料。",
+      "下載結果，使用檢視中繼資料工具檢查剩餘文件資訊。",
+      "這不是完整的文件清理；可見文字、註解、附件及其他位置的中繼資料仍可能洩露資訊，需要時請檢查檔案並使用適當的遮蔽或清理工具。"
+    ]
+  }
+}

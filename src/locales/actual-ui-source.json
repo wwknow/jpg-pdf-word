@@ -1,0 +1,888 @@
+{
+  "All tools": {
+    "zh": "全部工具",
+    "zh-TW": "全部工具"
+  },
+  "Organize PDF": {
+    "zh": "整理 PDF",
+    "zh-TW": "整理 PDF"
+  },
+  "Convert": {
+    "zh": "格式转换",
+    "zh-TW": "格式轉換"
+  },
+  "Edit & inspect": {
+    "zh": "编辑与检查",
+    "zh-TW": "編輯與檢查"
+  },
+  "Everyday PDF work, made simpler.": {
+    "zh": "让 PDF 文档处理更简单",
+    "zh-TW": "讓 PDF 文件處理更簡單"
+  },
+  "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": {
+    "zh": "选择工具整理、转换或编辑文档。大部分工具在浏览器内处理；Office、格式化文本、邮件、电子书、HEIC、XPS、矢量导出及 PDF 合规工具上传至本站服务器，无需注册。",
+    "zh-TW": "選擇工具整理、轉換或編輯文件。大部分工具在瀏覽器內處理；Office、格式化文字、郵件、電子書、HEIC、XPS、向量匯出及 PDF 合規工具上傳至本站伺服器，無需註冊。"
+  },
+  "Free online PDF tools": {
+    "zh": "免费在线 PDF 工具",
+    "zh-TW": "免費線上 PDF 工具"
+  },
+  "Your document workspace": {
+    "zh": "文档效率工具",
+    "zh-TW": "文件效率工具"
+  },
+  "Find a tool": {
+    "zh": "搜索工具",
+    "zh-TW": "搜尋工具"
+  },
+  "Find a PDF tool…": {
+    "zh": "搜索 PDF 工具…",
+    "zh-TW": "搜尋 PDF 工具…"
+  },
+  "No matching tools.": {
+    "zh": "未找到匹配工具。",
+    "zh-TW": "未找到匹配工具。"
+  },
+  "Theme": {
+    "zh": "主题",
+    "zh-TW": "主題"
+  },
+  "Light": {
+    "zh": "白天",
+    "zh-TW": "白天"
+  },
+  "Dark": {
+    "zh": "夜间",
+    "zh-TW": "夜間"
+  },
+  "System": {
+    "zh": "系统",
+    "zh-TW": "系統"
+  },
+  "About": {
+    "zh": "关于我们",
+    "zh-TW": "關於我們"
+  },
+  "Privacy": {
+    "zh": "隐私政策",
+    "zh-TW": "隱私政策"
+  },
+  "Terms": {
+    "zh": "使用条款",
+    "zh-TW": "使用條款"
+  },
+  "Licensing": {
+    "zh": "授权许可",
+    "zh-TW": "授權許可"
+  },
+  "Contact": {
+    "zh": "联系我们",
+    "zh-TW": "聯絡我們"
+  },
+  "All PDF tools": {
+    "zh": "全部 PDF 工具",
+    "zh-TW": "全部 PDF 工具"
+  },
+  "Browse every available tool.": {
+    "zh": "浏览所有可用工具。",
+    "zh-TW": "瀏覽所有可用工具。"
+  },
+  "PDF conversion tools": {
+    "zh": "PDF 格式转换",
+    "zh-TW": "PDF 格式轉換"
+  },
+  "Convert PDF, images and office documents.": {
+    "zh": "转换 PDF、图片及办公文档。",
+    "zh-TW": "轉換 PDF、影像及辦公文件。"
+  },
+  "PDF editing tools": {
+    "zh": "PDF 编辑工具",
+    "zh-TW": "PDF 編輯工具"
+  },
+  "Choose an editing, annotation or document inspection tool.": {
+    "zh": "选择编辑、批注或文档检查工具。",
+    "zh-TW": "選擇編輯、註解或文件檢查工具。"
+  },
+  "Merge and split PDF": {
+    "zh": "PDF 合并与拆分",
+    "zh-TW": "PDF 合併與分割"
+  },
+  "Combine, split and organize pages.": {
+    "zh": "合并、拆分及整理页面。",
+    "zh-TW": "合併、分割及整理頁面。"
+  },
+  "PDF security and privacy tools": {
+    "zh": "PDF 安全与隐私工具",
+    "zh-TW": "PDF 安全與隱私工具"
+  },
+  "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": {
+    "zh": "保护文档、检查结构及移除选定信息。请保留原件并复核输出。",
+    "zh-TW": "保護文件、檢查結構及移除選定資訊。請保留原件並複核輸出。"
+  },
+  "Find a tool…": {
+    "zh": "搜索工具…",
+    "zh-TW": "搜尋工具…"
+  },
+  "Contact WWKNOW": {
+    "zh": "联系 WWKNOW",
+    "zh-TW": "聯絡 WWKNOW"
+  },
+  "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": {
+    "zh": "工具支持、故障反馈或无障碍问题请联系我们。请注明工具名称和错误详情，勿发送私钥、密码或敏感文件。",
+    "zh-TW": "工具支援、錯誤回報或無障礙問題請聯絡我們。請註明工具名稱及錯誤詳情，勿傳送私鑰、密碼或敏感文件。"
+  },
+  "PDF tools FAQ": {
+    "zh": "PDF 工具常见问题",
+    "zh-TW": "PDF 工具常見問題"
+  },
+  "Do files leave my device?": {
+    "zh": "文件会离开设备吗？",
+    "zh-TW": "檔案會離開裝置嗎？"
+  },
+  "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": {
+    "zh": "多数工具在本地运行；Office、格式化文本和 PDF 合规工具使用隔离服务器。请先查看工具页面处理提示。",
+    "zh-TW": "多數工具在本機運行；Office、格式化文字及 PDF 合規工具使用隔離伺服器。請先查看工具頁面的處理提示。"
+  },
+  "Why did a conversion fail?": {
+    "zh": "为什么转换失败？",
+    "zh-TW": "為什麼轉換失敗？"
+  },
+  "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": {
+    "zh": "加密、损坏、超大或不受支持的文件可能失败。请使用支持的格式或较小的文档，保留原件。",
+    "zh-TW": "加密、損壞、超大或不受支援的檔案可能失敗。請使用支援的格式或較小的文件，保留原件。"
+  },
+  "Will editing preserve a digital signature?": {
+    "zh": "编辑后会保留数字签名吗？",
+    "zh-TW": "編輯後會保留數位簽章嗎？"
+  },
+  "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": {
+    "zh": "编辑可能使原有数字签名失效，请保留签名原件。可见签名不等于证书签名。",
+    "zh-TW": "編輯可能使原有數位簽章失效，請保留簽署原件。可見簽名不等於憑證簽章。"
+  },
+  "Can scanned PDFs be converted to editable text?": {
+    "zh": "扫描件能转换为可编辑文字吗？",
+    "zh-TW": "掃描件能轉換為可編輯文字嗎？"
+  },
+  "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": {
+    "zh": "图片型文档请使用 OCR，并复核识别结果；不保证识别或版式完全正确。",
+    "zh-TW": "影像型文件請使用 OCR 並複核辨識結果；不保證辨識或版面完全正確。"
+  },
+  "Choose files or drop them here": {
+    "zh": "选择文件或拖放至此",
+    "zh-TW": "選擇檔案或拖放至此"
+  },
+  "Processed on your device": {
+    "zh": "在您的设备内处理",
+    "zh-TW": "在您的裝置內處理"
+  },
+  "Choose files": {
+    "zh": "选择文件",
+    "zh-TW": "選擇檔案"
+  },
+  "Clear files": {
+    "zh": "清空文件",
+    "zh-TW": "清除檔案"
+  },
+  "Process files": {
+    "zh": "开始处理",
+    "zh-TW": "開始處理"
+  },
+  "How to use this tool": {
+    "zh": "如何使用",
+    "zh-TW": "如何使用"
+  },
+  "Select the required input files.": {
+    "zh": "选择需要处理的文件。",
+    "zh-TW": "選擇需要處理的檔案。"
+  },
+  "Review file order and any tool settings.": {
+    "zh": "确认文件顺序及处理设置。",
+    "zh-TW": "確認檔案順序及處理設定。"
+  },
+  "Process and download the result. Keep the original files.": {
+    "zh": "处理并下载结果，保留原始文件。",
+    "zh-TW": "處理並下載結果，保留原始檔案。"
+  },
+  "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": {
+    "zh": "暂不支持部分加密文档和超大文件。编辑或重建PDF可能使现有数字签名失效或改变文档级功能。",
+    "zh-TW": "暫不支援部分加密文件和超大檔案。編輯或重建PDF可能使現有數位簽章失效或改變文件級功能。"
+  },
+  "Related tools": {
+    "zh": "相关工具",
+    "zh-TW": "相關工具"
+  },
+  "Page numbers / ranges": {
+    "zh": "页码 / 范围",
+    "zh-TW": "頁碼 / 範圍"
+  },
+  "1,3-5": {
+    "zh": "1,3-5",
+    "zh-TW": "1,3-5"
+  },
+  "Blank = all pages": {
+    "zh": "留空 = 全部页面",
+    "zh-TW": "留空 = 全部页面"
+  },
+  "Rotation": {
+    "zh": "旋转角度",
+    "zh-TW": "旋轉角度"
+  },
+  "Render scale": {
+    "zh": "渲染倍率",
+    "zh-TW": "渲染倍率"
+  },
+  "Watermark text": {
+    "zh": "水印文字",
+    "zh-TW": "浮水印文字"
+  },
+  "Title": {
+    "zh": "标题",
+    "zh-TW": "标题"
+  },
+  "Author": {
+    "zh": "作者",
+    "zh-TW": "作者"
+  },
+  "Subject": {
+    "zh": "主题",
+    "zh-TW": "主题"
+  },
+  "Keywords (comma-separated)": {
+    "zh": "关键词（逗号分隔）",
+    "zh-TW": "关键词（逗号分隔）"
+  },
+  "Compression mode": {
+    "zh": "压缩模式",
+    "zh-TW": "壓縮模式"
+  },
+  "Structure only": {
+    "zh": "仅结构优化",
+    "zh-TW": "僅結構最佳化"
+  },
+  "Lossy image mode": {
+    "zh": "有损图像模式",
+    "zh-TW": "有損影像模式"
+  },
+  "Image quality": {
+    "zh": "图像质量",
+    "zh-TW": "影像品質"
+  },
+  "Word output mode": {
+    "zh": "Word 输出模式",
+    "zh-TW": "Word 輸出模式"
+  },
+  "Approximate editable layout": {
+    "zh": "近似可编辑排版",
+    "zh-TW": "近似可編輯版面"
+  },
+  "Plain editable text": {
+    "zh": "可编辑纯文字",
+    "zh-TW": "可編輯純文字"
+  },
+  "Visual image pages (not editable text)": {
+    "zh": "视觉图片页面（文字不可编辑）",
+    "zh-TW": "視覺影像頁面（文字不可編輯）"
+  },
+  "Margin on each edge (%)": {
+    "zh": "每边裁剪比例 (%)",
+    "zh-TW": "每邊裁剪比例 (%)"
+  },
+  "Paper size": {
+    "zh": "纸张尺寸",
+    "zh-TW": "紙張尺寸"
+  },
+  "Pages per sheet": {
+    "zh": "每张页数",
+    "zh-TW": "每張頁數"
+  },
+  "Header": {
+    "zh": "页眉",
+    "zh-TW": "頁首"
+  },
+  "Footer": {
+    "zh": "页脚",
+    "zh-TW": "頁尾"
+  },
+  "PDF password": {
+    "zh": "PDF 密码",
+    "zh-TW": "PDF 密碼"
+  },
+  "Distinct owner password": {
+    "zh": "不同的所有者密码",
+    "zh-TW": "不同的擁有者密碼"
+  },
+  "Recognition language": {
+    "zh": "识别语言",
+    "zh-TW": "辨識語言"
+  },
+  "Uploaded to our server for conversion · max 20 MB": {
+    "zh": "上传至本站服务器转换 · 最大 20 MB",
+    "zh-TW": "上傳至本站伺服器轉換 · 最大 20 MB"
+  },
+  "Optional column starts (PDF points; auto if empty)": {
+    "zh": "可选列起点（PDF 点，留空自动识别）",
+    "zh-TW": "選填欄起點（PDF 點，留空自動辨識）"
+  },
+  "Overlay text / signature": {
+    "zh": "叠加文字或签名",
+    "zh-TW": "疊加文字或簽名"
+  },
+  "Page number": {
+    "zh": "页码",
+    "zh-TW": "頁碼"
+  },
+  "Left position (%)": {
+    "zh": "左侧位置 (%)",
+    "zh-TW": "左側位置 (%)"
+  },
+  "Top position (%)": {
+    "zh": "顶部位置 (%)",
+    "zh-TW": "頂部位置 (%)"
+  },
+  "Text size (points)": {
+    "zh": "文字大小（点）",
+    "zh-TW": "文字大小（點）"
+  },
+  "Field definitions (JSON; coordinates in points from bottom left)": {
+    "zh": "字段定义 JSON（左下角为原点，单位点）",
+    "zh-TW": "欄位定義 JSON（左下角為原點，單位點）"
+  },
+  "Field values (JSON; or fill controls below)": {
+    "zh": "字段值 JSON（或填写下方控件）",
+    "zh-TW": "欄位值 JSON（或填寫下方控制項）"
+  },
+  "Bookmarks (JSON; page numbers start at 1)": {
+    "zh": "书签 JSON（页码从1开始）",
+    "zh-TW": "書籤 JSON（頁碼從1開始）"
+  },
+  "Counterclockwise angle (-360 to 360)": {
+    "zh": "逆时针角度（-360 至 360）",
+    "zh-TW": "逆時針角度（-360 至 360）"
+  },
+  "Split direction": {
+    "zh": "分割方向",
+    "zh-TW": "分割方向"
+  },
+  "Left / right": {
+    "zh": "左右",
+    "zh-TW": "左右"
+  },
+  "Top / bottom": {
+    "zh": "上下",
+    "zh-TW": "上下"
+  },
+  "ASCII prefix": {
+    "zh": "ASCII 前缀",
+    "zh-TW": "ASCII 前綴"
+  },
+  "Starting number": {
+    "zh": "起始编号",
+    "zh-TW": "起始編號"
+  },
+  "Number width": {
+    "zh": "编号位数",
+    "zh-TW": "編號位數"
+  },
+  "Brightness (-100 to 100)": {
+    "zh": "亮度（-100 至 100）",
+    "zh-TW": "亮度（-100 至 100）"
+  },
+  "Contrast (-100 to 100)": {
+    "zh": "对比度（-100 至 100）",
+    "zh-TW": "對比度（-100 至 100）"
+  },
+  "Levels per RGB channel (2–16)": {
+    "zh": "RGB 各通道色阶（2–16）",
+    "zh-TW": "RGB 各通道色階（2–16）"
+  },
+  "Black/white threshold (0–255)": {
+    "zh": "黑白阈值（0–255）",
+    "zh-TW": "黑白閾值（0–255）"
+  },
+  "Pixel difference threshold (0–254)": {
+    "zh": "像素差异阈值（0–254）",
+    "zh-TW": "像素差異閾值（0–254）"
+  },
+  "Background color": {
+    "zh": "背景色",
+    "zh-TW": "背景色"
+  },
+  "Image width (%)": {
+    "zh": "图片宽度 (%)",
+    "zh-TW": "影像寬度 (%)"
+  },
+  "Uploaded to our server for conversion · max 2 MB": {
+    "zh": "上传至本站服务器转换 · 最大 2 MB",
+    "zh-TW": "上傳至本站伺服器轉換 · 最大 2 MB"
+  },
+  "Entries (JSON; original page numbers)": {
+    "zh": "目录条目 JSON（原始页码）",
+    "zh-TW": "目錄條目 JSON（原始頁碼）"
+  },
+  "PDF password if required": {
+    "zh": "如有需要输入 PDF 密码",
+    "zh-TW": "如有需要輸入 PDF 密碼"
+  },
+  "Label prefix": {
+    "zh": "页码前缀",
+    "zh-TW": "頁碼前綴"
+  },
+  "Numbering style": {
+    "zh": "编号样式",
+    "zh-TW": "編號樣式"
+  },
+  "Redaction rectangles (draw below or use JSON; top-left percentages)": {
+    "zh": "脱敏区域（下方框选或 JSON；左上角百分比坐标）",
+    "zh-TW": "去識別化區域（下方框選或 JSON；左上角百分比座標）"
+  },
+  "Correction angle (-15 to 15; blank = auto)": {
+    "zh": "校正角度（-15 至 15；留空自动）",
+    "zh-TW": "校正角度（-15 至 15；留空自動）"
+  },
+  "PDF opening password": {
+    "zh": "PDF 打开密码",
+    "zh-TW": "PDF 開啟密碼"
+  },
+  "Printing": {
+    "zh": "打印",
+    "zh-TW": "列印"
+  },
+  "Disallow": {
+    "zh": "不允许",
+    "zh-TW": "不允許"
+  },
+  "Low resolution": {
+    "zh": "低分辨率",
+    "zh-TW": "低解析度"
+  },
+  "Full": {
+    "zh": "允许",
+    "zh-TW": "允許"
+  },
+  "Editing": {
+    "zh": "编辑",
+    "zh-TW": "編輯"
+  },
+  "Page assembly": {
+    "zh": "页面整理",
+    "zh-TW": "頁面整理"
+  },
+  "Form filling": {
+    "zh": "填写表单",
+    "zh-TW": "填寫表單"
+  },
+  "Annotations": {
+    "zh": "批注",
+    "zh-TW": "註解"
+  },
+  "All": {
+    "zh": "全部",
+    "zh-TW": "全部"
+  },
+  "Text and image extraction": {
+    "zh": "文字及图像提取",
+    "zh-TW": "文字及影像擷取"
+  },
+  "Allow": {
+    "zh": "允许",
+    "zh-TW": "允許"
+  },
+  "Attachment keys to remove (select below or JSON)": {
+    "zh": "要移除的附件键（下方选择或 JSON）",
+    "zh-TW": "要移除的附件鍵（下方選取或 JSON）"
+  },
+  "PDF/A profile": {
+    "zh": "PDF/A 标准",
+    "zh-TW": "PDF/A 標準"
+  },
+  "PDF/UA profile": {
+    "zh": "PDF/UA 标准",
+    "zh-TW": "PDF/UA 標準"
+  },
+  "Document language": {
+    "zh": "文档语言",
+    "zh-TW": "文件語言"
+  },
+  "Output format": {
+    "zh": "输出格式",
+    "zh-TW": "輸出格式"
+  },
+  "Step": {
+    "zh": "步骤",
+    "zh-TW": "步驟"
+  },
+  "Skip": {
+    "zh": "跳过",
+    "zh-TW": "略過"
+  },
+  "Reverse pages": {
+    "zh": "反转页序",
+    "zh-TW": "反轉頁序"
+  },
+  "Rotate 90°": {
+    "zh": "旋转90°",
+    "zh-TW": "旋轉90°"
+  },
+  "Rotate 180°": {
+    "zh": "旋转180°",
+    "zh-TW": "旋轉180°"
+  },
+  "Rotate 270°": {
+    "zh": "旋转270°",
+    "zh-TW": "旋轉270°"
+  },
+  "Crop 5% margins": {
+    "zh": "裁切5%边距",
+    "zh-TW": "裁切5%邊距"
+  },
+  "Flatten forms": {
+    "zh": "表单扁平化",
+    "zh-TW": "表單扁平化"
+  },
+  "Remove annotations": {
+    "zh": "移除批注",
+    "zh-TW": "移除註解"
+  },
+  "Remove metadata": {
+    "zh": "移除元数据",
+    "zh-TW": "移除中繼資料"
+  },
+  "Add page numbers": {
+    "zh": "添加页码",
+    "zh-TW": "新增頁碼"
+  },
+  "Optimize for web": {
+    "zh": "网页快速加载",
+    "zh-TW": "網頁快速載入"
+  },
+  "Action": {
+    "zh": "操作",
+    "zh-TW": "操作"
+  },
+  "Save layer visibility": {
+    "zh": "保存图层可见状态",
+    "zh-TW": "儲存圖層可見狀態"
+  },
+  "Export inspection report": {
+    "zh": "导出检查报告",
+    "zh-TW": "匯出檢查報告"
+  },
+  "Layer states (select below or provide JSON)": {
+    "zh": "图层状态（下方选择或提供 JSON）",
+    "zh-TW": "圖層狀態（下方選取或提供 JSON）"
+  },
+  "Certificate password (not uploaded)": {
+    "zh": "证书密码（不上传）",
+    "zh-TW": "憑證密碼（不上傳）"
+  },
+  "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": {
+    "zh": "选择一份未签名 PDF 及一份 P12/PFX 证书。不含可信时间戳或公共信任检查，保留原件。",
+    "zh-TW": "選擇一份未簽署 PDF 及一份 P12/PFX 憑證。不含可信時間戳或公開信任檢查，保留原件。"
+  },
+  "Document owner password": {
+    "zh": "文档所有者密码",
+    "zh-TW": "文件擁有者密碼"
+  },
+  "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": {
+    "zh": "文件在浏览器本地处理。复制页面可能改变文档级功能并使数字签名失效，请保留原文件。",
+    "zh-TW": "檔案在瀏覽器本機處理。複製頁面可能改變文件級功能並使數位簽章失效，請保留原檔。"
+  },
+  "Text color": {
+    "zh": "文字颜色",
+    "zh-TW": "文字顏色"
+  },
+  "Metadata and thumbnails": {
+    "zh": "元数据及缩略图",
+    "zh-TW": "中繼資料及縮圖"
+  },
+  "Remove JavaScript": {
+    "zh": "移除 JavaScript",
+    "zh-TW": "移除 JavaScript"
+  },
+  "Remove attachments": {
+    "zh": "移除附件",
+    "zh-TW": "移除附件"
+  },
+  "Remove links and external actions": {
+    "zh": "移除链接及外部动作",
+    "zh-TW": "移除連結及外部動作"
+  },
+  "Remove structure tree": {
+    "zh": "移除结构树",
+    "zh-TW": "移除結構樹"
+  },
+  "Remove MarkInfo": {
+    "zh": "移除 MarkInfo",
+    "zh-TW": "移除 MarkInfo"
+  },
+  "Flatten visible layers and remove fonts (image-only rebuild)": {
+    "zh": "固定可见图层并移除字体（纯图像重建）",
+    "zh-TW": "固定可見圖層並移除字型（純影像重建）"
+  },
+  "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": {
+    "zh": "可选完整视觉重建：移除隐藏图层、文字层及文档结构，可搜索文字将丢失。请保留上方八项选项。如需矢量轮廓，使用文字转轮廓工具。",
+    "zh-TW": "可選完整視覺重建：移除隱藏圖層、文字層及文件結構，可搜尋文字將遺失。請保留上方八項選項。如需向量輪廓，使用文字轉輪廓工具。"
+  },
+  "Confirm image-only output if visual rebuild is selected": {
+    "zh": "选择视觉重建时，我确认接受纯图像输出",
+    "zh-TW": "選取視覺重建時，我確認接受純影像輸出"
+  },
+  "Include CC and BCC": {
+    "zh": "包含抄送及密送",
+    "zh-TW": "包含副本及密件副本"
+  },
+  "Include attachment list": {
+    "zh": "包含附件清单",
+    "zh-TW": "包含附件清單"
+  },
+  "Terms of use": {
+    "zh": "使用条款",
+    "zh-TW": "使用條款"
+  },
+  "Authorized use": {
+    "zh": "合法授权使用",
+    "zh-TW": "合法授權使用"
+  },
+  "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": {
+    "zh": "仅处理您拥有或获授权处理的文件。不得上传违法材料、滥用服务或干扰其他用户。",
+    "zh-TW": "僅處理您擁有或獲授權處理的檔案。不得上傳違法材料、濫用服務或干擾其他使用者。"
+  },
+  "Processing and privacy": {
+    "zh": "处理与隐私",
+    "zh-TW": "處理與隱私"
+  },
+  "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": {
+    "zh": "选择文件前请查看工具的处理提示。本地处理在浏览器内完成；服务器转换需要将选定文件发送至本站服务。",
+    "zh-TW": "選取檔案前請查看工具的處理提示。本機處理在瀏覽器內完成；伺服器轉換需要將選定檔案傳送至本站服務。"
+  },
+  "Review your results": {
+    "zh": "核对处理结果",
+    "zh-TW": "核對處理結果"
+  },
+  "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": {
+    "zh": "请保留原文件，使用前核对输出。转换、编辑和重建可能改变排版、无障碍属性、签名或文档功能。",
+    "zh-TW": "請保留原檔案，使用前核對輸出。轉換、編輯和重建可能改變版面、無障礙屬性、簽章或文件功能。"
+  },
+  "Service availability": {
+    "zh": "服务可用性",
+    "zh-TW": "服務可用性"
+  },
+  "Open-source components and licensing": {
+    "zh": "开源组件与许可",
+    "zh-TW": "開源元件與授權"
+  },
+  "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": {
+    "zh": "WWKNOW PDF Tools 使用独立开发的应用代码及按各自许可使用的第三方组件。组件声明不改变第三方软件的权利归属。",
+    "zh-TW": "WWKNOW PDF Tools 使用獨立開發的應用程式碼及按各自授權使用的第三方元件。元件聲明不改變第三方軟體的權利歸屬。"
+  },
+  "Notice": {
+    "zh": "许可声明",
+    "zh-TW": "授權聲明"
+  },
+  "Browser components": {
+    "zh": "浏览器组件",
+    "zh-TW": "瀏覽器元件"
+  },
+  "Language": [
+    "build.py"
+  ],
+  "DOCUMENT TOOLS": [
+    "build.py"
+  ],
+  "Home": {
+    "zh": "首页",
+    "zh-TW": "首頁"
+  },
+  "Get started": {
+    "zh": "立即开始",
+    "zh-TW": "立即開始"
+  },
+  "No account required": {
+    "zh": "无需注册",
+    "zh-TW": "無需註冊"
+  },
+  "Most tools run locally": {
+    "zh": "多数工具本地处理",
+    "zh-TW": "多數工具在本機處理"
+  },
+  "Why choose WWKNOW PDF?": {
+    "zh": "为什么选择 WWKNOW PDF？",
+    "zh-TW": "為什麼選擇 WWKNOW PDF？"
+  },
+  "130 document tools": {
+    "zh": "130 项文档工具",
+    "zh-TW": "130 項文件工具"
+  },
+  "Use the tool processing notice to distinguish local and server conversion.": {
+    "zh": "请根据工具处理提示区分本地与服务器转换。",
+    "zh-TW": "請依工具處理提示區分本機與伺服器轉換。"
+  },
+  "Popular Tools": {
+    "zh": "热门工具",
+    "zh-TW": "熱門工具"
+  },
+  "Edit & Annotate": {
+    "zh": "编辑与注释",
+    "zh-TW": "編輯與註解"
+  },
+  "Convert to PDF": {
+    "zh": "转换为 PDF",
+    "zh-TW": "轉換為 PDF"
+  },
+  "Convert from PDF": {
+    "zh": "从 PDF 转换",
+    "zh-TW": "從 PDF 轉換"
+  },
+  "Organize & Manage": {
+    "zh": "组织与管理",
+    "zh-TW": "組織與管理"
+  },
+  "Optimize & Repair": {
+    "zh": "优化与修复",
+    "zh-TW": "最佳化與修復"
+  },
+  "Secure PDF": {
+    "zh": "PDF 安全",
+    "zh-TW": "PDF 安全"
+  },
+  "Batch processing": {
+    "zh": "批量处理",
+    "zh-TW": "批次處理"
+  },
+  "File preview": {
+    "zh": "文件预览",
+    "zh-TW": "檔案預覽"
+  },
+  "Document protection": {
+    "zh": "文档保护",
+    "zh-TW": "文件保護"
+  },
+  "Your privacy and document security": {
+    "zh": "您的隐私与文档安全",
+    "zh-TW": "您的隱私與文件安全"
+  },
+  "Supported document formats": {
+    "zh": "支持的文档格式",
+    "zh-TW": "支援的文件格式"
+  },
+  "Is WWKNOW PDF free?": {
+    "zh": "WWKNOW PDF 免费吗？",
+    "zh-TW": "WWKNOW PDF 免費嗎？"
+  },
+  "Does it work on Mac, Windows and mobile?": {
+    "zh": "支持 Mac、Windows 和手机吗？",
+    "zh-TW": "支援 Mac、Windows 和手機嗎？"
+  },
+  "How does WWKNOW PDF address GDPR and privacy?": {
+    "zh": "如何处理 GDPR 和隐私保护问题？",
+    "zh-TW": "如何處理 GDPR 和隱私保護問題？"
+  },
+  "Do you store or track files?": {
+    "zh": "会存储或跟踪我的文件吗？",
+    "zh-TW": "會儲存或追蹤我的檔案嗎？"
+  },
+  "What makes WWKNOW PDF different?": {
+    "zh": "WWKNOW PDF 与其他工具有什么不同？",
+    "zh-TW": "WWKNOW PDF 與其他工具有何不同？"
+  },
+  "How does browser processing protect files?": {
+    "zh": "浏览器处理如何保护文件？",
+    "zh-TW": "瀏覽器處理如何保護檔案？"
+  },
+  "Do you use cookies or analytics?": {
+    "zh": "是否使用 Cookie 或分析服务？",
+    "zh-TW": "是否使用 Cookie 或分析服務？"
+  },
+  "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": {
+    "zh": "可在 Mac、Windows 和手机的现代浏览器使用，部分工具受浏览器能力及可用内存限制。",
+    "zh-TW": "可在 Mac、Windows 和手機的現代瀏覽器使用，部分工具受瀏覽器能力及可用記憶體限制。"
+  },
+  "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": {
+    "zh": "请参阅隐私政策了解数据处理详情，我们不宣称已获得独立合规认证。",
+    "zh-TW": "請參閱隱私政策了解資料處理詳情，我們不宣稱已獲得獨立合規認證。"
+  },
+  "No Signups": {
+    "zh": "无需注册",
+    "zh-TW": "無需註冊"
+  },
+  "Unlimited Use": {
+    "zh": "无限使用",
+    "zh-TW": "無限使用"
+  },
+  "Works Offline": {
+    "zh": "离线可用",
+    "zh-TW": "離線可用"
+  },
+  "Used by companies and people working at": {
+    "zh": "被众多公司和个人信赖，包括",
+    "zh-TW": "被眾多公司和個人信賴，包括"
+  },
+  "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": {
+    "zh": "WWKNOW LLC 开发用于日常 PDF 处理及格式转换的文档工具。",
+    "zh-TW": "WWKNOW LLC 開發用於日常 PDF 處理及格式轉換的文件工具。"
+  },
+  "These terms apply to the WWKNOW LLC document tools. Features may change.": {
+    "zh": "本条款适用于 WWKNOW LLC 文档工具，功能可能调整。",
+    "zh-TW": "本條款適用於 WWKNOW LLC 文件工具，功能可能調整。"
+  },
+  "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": {
+    "zh": "服务设有文件、格式、资源及请求限制，维护期间可能不可用。适用法律规定的强制性权利不受影响。",
+    "zh-TW": "服務設有檔案、格式、資源及請求限制，維護期間可能無法使用。適用法律規定的強制性權利不受影響。"
+  },
+  "The tools are currently free to use. File and resource limits apply.": {
+    "zh": "目前工具免费使用，但存在文件与资源限制。",
+    "zh-TW": "目前工具免費使用，但存在檔案與資源限制。"
+  },
+  "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": {
+    "zh": "本地 PDF 和 OCR 工具在浏览器内处理文件。Office、格式化文本、邮件、电子书、HEIC、XPS、矢量导出及 PDF 合规工具将文件上传至本站隔离服务临时处理，不主动长期保留转换文件；基础设施可能保留普通访问日志。主题偏好保存在浏览器中。Cloudflare 可能提供访问统计。",
+    "zh-TW": "本機 PDF 和 OCR 工具在瀏覽器內處理檔案。Office、格式化文字、郵件、電子書、HEIC、XPS、向量匯出及 PDF 合規工具將檔案上傳至本站隔離服務暫時處理，不主動長期保留轉換檔案；基礎設施可能保留一般存取記錄。主題偏好儲存在瀏覽器中。Cloudflare 可能提供流量統計。"
+  },
+  "The Privacy-First": {
+    "zh": "专为隐私打造的",
+    "zh-TW": "專為隱私打造的"
+  },
+  "PDF Toolkit": {
+    "zh": "PDF 工具箱",
+    "zh-TW": "PDF 工具箱"
+  },
+  "The Privacy-First PDF Toolkit": {
+    "zh": "专为隐私打造的 PDF 工具箱",
+    "zh-TW": "專為隱私打造的 PDF 工具箱"
+  },
+  "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": {
+    "zh": "专为隐私打造的 PDF 工具箱，支持整理、编辑及转换文档。多数工具在浏览器本地处理，部分转换使用服务器，无需注册。",
+    "zh-TW": "專為隱私打造的 PDF 工具箱，支援整理、編輯及轉換文件。多數工具在瀏覽器本機處理，部分轉換使用伺服器，無需註冊。"
+  },
+  "No files selected": {
+    "zh": "尚未选择文件",
+    "zh-TW": "尚未選擇檔案"
+  },
+  "Selected files: %n%": {
+    "zh": "已选择 %n% 个文件",
+    "zh-TW": "已選擇 %n% 個檔案"
+  },
+  "Privacy comes first.": {
+    "zh": "重视您的隐私，守护",
+    "zh-TW": "重視您的隱私，守護"
+  },
+  "Protect your information": {
+    "zh": "您的信息安全",
+    "zh-TW": "您的資訊安全"
+  },
+  "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": {
+    "zh": "多数工具在设备上本地处理，部分转换使用服务器。以下为相关法规介绍，不代表本服务符合全部要求。",
+    "zh-TW": "多數工具在裝置上本機處理，部分轉換使用伺服器。以下為相關法規介紹，不代表本服務符合全部要求。"
+  },
+  "Protects personal data and privacy in the European Union.": {
+    "zh": "保护欧盟境内个人的数据和隐私。",
+    "zh-TW": "保護歐盟境內個人的資料與隱私。"
+  },
+  "Provides California residents with rights concerning their personal information.": {
+    "zh": "赋予加州居民有关个人信息的权利。",
+    "zh-TW": "賦予加州居民有關個人資訊的權利。"
+  },
+  "Sets safeguards for protected health information in the United States.": {
+    "zh": "规定美国受保护健康信息的保障措施。",
+    "zh-TW": "規定美國受保護健康資訊的保障措施。"
+  }
+}

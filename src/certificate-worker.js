@@ -1,0 +1,2 @@
+import {signPDF,verifyPDF} from './vendor/certificate-core.mjs';
+self.onmessage=async e=>{const {mode,bytes,cert,password}=e.data;try{if(mode==='sign'){const out=await signPDF(bytes,cert,password);self.postMessage({bytes:out},[out.buffer])}else if(mode==='verify'){self.postMessage({report:await verifyPDF(bytes)})}else throw Error('Unsupported certificate operation')}catch(err){self.postMessage({error:String(err.message||err).slice(0,250)})}finally{cert?.fill(0)}};

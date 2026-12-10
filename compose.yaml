@@ -1,0 +1,193 @@
+{
+  "services": {
+    "socket-init": {
+      "image": "nginx@sha256:8b1e78743a03dbb2c95171cc58639fef29abc8816598e27fb910ed2e621e589a",
+      "network_mode": "none",
+      "restart": "no",
+      "user": "0:0",
+      "entrypoint": [
+        "/bin/sh",
+        "-ec"
+      ],
+      "command": [
+        "chown 1000:1000 /office && chmod 0755 /office && chown 65534:101 /advanced && chmod 0750 /advanced"
+      ],
+      "volumes": [
+        "office-socket:/office",
+        "advanced-socket:/advanced"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "mem_limit": "32m"
+    },
+    "office": {
+      "image": "gotenberg/gotenberg@sha256:b0f364e7dbb06901a48d3663dbd332d0f87d7cdfb45c024a01bba5bb771fdb62",
+      "network_mode": "none",
+      "cpus": 1,
+      "mem_limit": "1g",
+      "memswap_limit": "1g",
+      "pids_limit": 192,
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "restart": "unless-stopped",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "environment": {
+        "API_TIMEOUT": "60s",
+        "API_BODY_LIMIT": "25MB",
+        "API_DISABLE_DOWNLOAD_FROM": "true",
+        "WEBHOOK_DISABLE": "true",
+        "PDF_DISABLE_ROUTES": "false",
+        "PDF_DISABLE_STAGES": "true",
+        "LIBREOFFICE_AUTO_START": "false",
+        "LIBREOFFICE_IDLE_SHUTDOWN_TIMEOUT": "30s",
+        "LIBREOFFICE_MAX_QUEUE_SIZE": "2",
+        "LIBREOFFICE_MAX_MEMORY": "700MB",
+        "LIBREOFFICE_ENABLE_MACROS": "false",
+        "LIBREOFFICE_DENY_PRIVATE_IPS": "true",
+        "LIBREOFFICE_DENY_PUBLIC_IPS": "true",
+        "PDF_DENY_PRIVATE_IPS": "true",
+        "PDF_DENY_PUBLIC_IPS": "true"
+      }
+    },
+    "office-gateway": {
+      "image": "node@sha256:c610fcdfb1d5b4740dd70c284ed3cb16bb857e0f7166196e36a5501df7a3aa32",
+      "network_mode": "service:office",
+      "depends_on": {
+        "socket-init": {
+          "condition": "service_completed_successfully"
+        },
+        "office": {
+          "condition": "service_started"
+        }
+      },
+      "user": "1000:1000",
+      "read_only": true,
+      "cpus": 0.5,
+      "mem_limit": "256m",
+      "pids_limit": 64,
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "restart": "unless-stopped",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "environment": {
+        "PUBLIC_ORIGINS": "${PUBLIC_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}"
+      },
+      "volumes": [
+        "./services/office-gateway.mjs:/app/office-gateway.mjs:ro",
+        "office-socket:/run/wwknow-office:rw"
+      ],
+      "command": [
+        "node",
+        "/app/office-gateway.mjs"
+      ]
+    },
+    "advanced": {
+      "build": {
+        "context": "./services",
+        "dockerfile": "Dockerfile.advanced"
+      },
+      "image": "jpg-pdf-word-advanced:local",
+      "network_mode": "none",
+      "depends_on": {
+        "socket-init": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "user": "65534:101",
+      "read_only": true,
+      "cpus": 1,
+      "mem_limit": "1g",
+      "memswap_limit": "1g",
+      "pids_limit": 128,
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "restart": "unless-stopped",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "environment": {
+        "PUBLIC_ORIGINS": "${PUBLIC_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}"
+      },
+      "tmpfs": [
+        "/tmp:rw,nosuid,nodev,size=256m"
+      ],
+      "volumes": [
+        "advanced-socket:/socket:rw"
+      ],
+      "entrypoint": [
+        "python3",
+        "/start.py"
+      ],
+      "command": []
+    },
+    "frontend": {
+      "image": "jpg-pdf-word-frontend:local",
+      "depends_on": {
+        "socket-init": {
+          "condition": "service_completed_successfully"
+        },
+        "office-gateway": {
+          "condition": "service_started"
+        },
+        "advanced": {
+          "condition": "service_started"
+        }
+      },
+      "cpus": 0.35,
+      "mem_limit": "128m",
+      "restart": "unless-stopped",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "ports": [
+        "${BIND_ADDRESS:-127.0.0.1}:${PORT:-8080}:80"
+      ],
+      "volumes": [
+        "office-socket:/run/wwknow-office:ro",
+        "advanced-socket:/run/wwknow-advanced:ro"
+      ],
+      "network_mode": "bridge",
+      "build": {
+        "context": ".",
+        "dockerfile": "Dockerfile.frontend"
+      }
+    }
+  },
+  "volumes": {
+    "office-socket": {},
+    "advanced-socket": {}
+  }
+}

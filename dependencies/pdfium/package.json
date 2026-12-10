@@ -1,0 +1,8 @@
+{
+  "name": "pdfium-build-deps",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@embedpdf/pdfium": "2.15.1"
+  }
+}

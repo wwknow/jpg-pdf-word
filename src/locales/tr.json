@@ -1,0 +1,1084 @@
+{
+  "language": "tr",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Hakkımızda",
+    "Action": "İşlem",
+    "All": "Tümü",
+    "All PDF tools": "Tüm PDF araçları",
+    "All tools": "Tüm araçlar",
+    "Allow": "İzin ver",
+    "Annotations": "Ek açıklamalar",
+    "Background color": "Arka plan rengi",
+    "Choose files": "Dosya seç",
+    "Choose files or drop them here": "Dosya seçin veya buraya bırakın",
+    "Clear files": "Dosyaları temizle",
+    "Compression mode": "Sıkıştırma modu",
+    "Contact": "İletişim",
+    "Convert": "Dönüştür",
+    "Dark": "Koyu",
+    "Disallow": "İzin verme",
+    "Document language": "Belge dili",
+    "Edit & inspect": "Düzenle ve incele",
+    "Editing": "Düzenleme",
+    "Find a tool": "Araç bul",
+    "Flatten forms": "Formları düzleştir",
+    "Footer": "Alt bilgi",
+    "Form filling": "Form doldurma",
+    "Full": "Tam",
+    "Header": "Üst bilgi",
+    "Image quality": "Görüntü kalitesi",
+    "Include CC and BCC": "CC ve BCC’yi dahil et",
+    "Include attachment list": "Ek listesini dahil et",
+    "Licensing": "Lisanslar",
+    "Light": "Açık",
+    "No matching tools.": "Eşleşen araç yok.",
+    "Notice": "Bildirim",
+    "Organize PDF": "PDF düzenle",
+    "Output format": "Çıktı biçimi",
+    "Privacy": "Gizlilik",
+    "System": "Sistem",
+    "Terms": "Koşullar",
+    "Text color": "Metin rengi",
+    "Theme": "Tema",
+    "Watermark text": "Filigran metni",
+    "ASCII prefix": "ASCII ön eki",
+    "Add page numbers": "Sayfa numarası ekle",
+    "Approximate editable layout": "Yaklaşık düzenlenebilir yerleşim",
+    "Authorized use": "Yetkili kullanım",
+    "Black/white threshold (0–255)": "Siyah-beyaz eşik değeri (0–255)",
+    "Brightness (-100 to 100)": "Parlaklık (-100 ile 100)",
+    "Browse every available tool.": "Kullanılabilir tüm araçlara göz atın.",
+    "Browser components": "Tarayıcı bileşenleri",
+    "Certificate password (not uploaded)": "Sertifika parolası (yüklenmez)",
+    "Combine, split and organize pages.": "Sayfaları birleştirin, bölün ve düzenleyin.",
+    "Contact WWKNOW": "WWKNOW ile iletişim",
+    "Contrast (-100 to 100)": "Kontrast (-100 ile 100)",
+    "Convert PDF, images and office documents.": "PDF, görsel ve ofis belgelerini dönüştürün.",
+    "Counterclockwise angle (-360 to 360)": "Saat yönünün tersine açı (-360 ile 360)",
+    "Crop 5% margins": "Kenar boşluklarını %5 kırp",
+    "Distinct owner password": "Ayrı sahip parolası",
+    "Document owner password": "Belge sahibi parolası",
+    "Everyday PDF work, made simpler.": "Günlük PDF işleri artık daha kolay.",
+    "Export inspection report": "İnceleme raporunu dışa aktar",
+    "Find a PDF tool…": "PDF aracı bul…",
+    "Find a tool…": "Araç bul…",
+    "Free online PDF tools": "Ücretsiz çevrimiçi PDF araçları",
+    "How to use this tool": "Bu araç nasıl kullanılır?",
+    "Image width (%)": "Görsel genişliği (%)",
+    "Label prefix": "Etiket ön eki",
+    "Left / right": "Sol / sağ",
+    "Left position (%)": "Soldan konum (%)",
+    "Levels per RGB channel (2–16)": "RGB kanalı başına düzey (2–16)",
+    "Lossy image mode": "Kayıplı görsel modu",
+    "Low resolution": "Düşük çözünürlük",
+    "Margin on each edge (%)": "Her kenardaki boşluk (%)",
+    "Merge and split PDF": "PDF birleştir ve böl",
+    "Metadata and thumbnails": "Meta veriler ve küçük resimler",
+    "Number width": "Sayı genişliği",
+    "Numbering style": "Numaralandırma biçimi",
+    "Optimize for web": "Web için optimize et",
+    "Overlay text / signature": "Metin / imza kaplaması",
+    "Terms of use": "Kullanım koşulları",
+    "Text size (points)": "Metin boyutu (punto)",
+    "Top / bottom": "Üst / alt",
+    "Top position (%)": "Üstten konum (%)",
+    "Visual image pages (not editable text)": "Görsel sayfalar (düzenlenebilir metin değil)",
+    "Word output mode": "Word çıktı modu",
+    "Your document workspace": "Belge çalışma alanınız",
+    "PDF conversion tools": "PDF dönüştürme araçları",
+    "PDF editing tools": "PDF düzenleme araçları",
+    "PDF security and privacy tools": "PDF güvenlik ve gizlilik araçları",
+    "PDF tools FAQ": "PDF araçları hakkında sık sorulan sorular",
+    "Do files leave my device?": "Dosyalar cihazımdan ayrılır mı?",
+    "Why did a conversion fail?": "Dönüştürme neden başarısız oldu?",
+    "Will editing preserve a digital signature?": "Düzenleme dijital imzayı korur mu?",
+    "Can scanned PDFs be converted to editable text?": "Taranmış PDF’ler düzenlenebilir metne dönüştürülebilir mi?",
+    "Processed on your device": "Cihazınızda işlenir",
+    "Process files": "Dosyaları işle",
+    "Select the required input files.": "Gerekli giriş dosyalarını seçin.",
+    "Review file order and any tool settings.": "Dosya sırasını ve araç ayarlarını kontrol edin.",
+    "Process and download the result. Keep the original files.": "İşleyin ve sonucu indirin. Özgün dosyaları saklayın.",
+    "Related tools": "İlgili araçlar",
+    "Page numbers / ranges": "Sayfa numaraları / aralıkları",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Boş = tüm sayfalar",
+    "Rotation": "Döndürme",
+    "Render scale": "Oluşturma ölçeği",
+    "Title": "Başlık",
+    "Author": "Yazar",
+    "Subject": "Konu",
+    "Keywords (comma-separated)": "Anahtar sözcükler (virgülle ayrılmış)",
+    "Structure only": "Yalnızca yapı",
+    "Plain editable text": "Düzenlenebilir düz metin",
+    "Paper size": "Kağıt boyutu",
+    "Pages per sheet": "Yaprak başına sayfa",
+    "PDF password": "PDF parolası",
+    "Recognition language": "Tanıma dili",
+    "Uploaded to our server for conversion · max 20 MB": "Dönüştürme için sunucumuza yüklenir · en fazla 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "İsteğe bağlı sütun başlangıçları (PDF punto; boşsa otomatik)",
+    "Page number": "Sayfa numarası",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Alan tanımları (JSON; sol alttan punto cinsinden koordinatlar)",
+    "Field values (JSON; or fill controls below)": "Alan değerleri (JSON; veya aşağıdaki denetimleri doldurun)",
+    "Bookmarks (JSON; page numbers start at 1)": "Yer imleri (JSON; sayfa numaraları 1’den başlar)",
+    "Split direction": "Bölme yönü",
+    "Starting number": "Başlangıç numarası",
+    "Pixel difference threshold (0–254)": "Piksel farkı eşiği (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Dönüştürme için sunucumuza yüklenir · en fazla 2 MB",
+    "Entries (JSON; original page numbers)": "Girdiler (JSON; özgün sayfa numaraları)",
+    "Language": "Dil",
+    "DOCUMENT TOOLS": "BELGE ARAÇLARI",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Belgeleri düzenlemek, dönüştürmek veya düzenlemek için bir araç seçin. Çoğu araç tarayıcınızda çalışır; Office, biçimlendirilmiş metin, e-posta, e-kitap, HEIC, XPS, vektör dışa aktarma ve PDF uyumluluk araçları dosyaları sunucumuza yükler. Hesap gerekmez.",
+    "Choose an editing, annotation or document inspection tool.": "Bir düzenleme, açıklama ekleme veya belge inceleme aracı seçin.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Belgeleri koruyun, yapısını inceleyin ve seçilen bilgileri kaldırın. Orijinali saklayın ve her çıktıyı inceleyin.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Araç desteği, hata raporları veya erişilebilirlik sorunları için bizimle iletişime geçin. Araç adını ve hata ayrıntılarını ekleyin; özel anahtarlar, şifreler veya hassas belgeler göndermeyin.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "Çoğu araç yerel olarak çalışır. Office, biçimlendirilmiş metin ve PDF uyumluluk araçları izole edilmiş bir sunucu kullanır. Bir dosya seçmeden önce her araçtaki işleme bildirimini kontrol edin.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "Şifrelenmiş, hasarlı, büyük veya desteklenmeyen dosyalar başarısız olabilir. Desteklenen bir biçim veya daha küçük bir belge deneyin. Orijinali koruyun.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Düzenleme, mevcut bir dijital imzayı geçersiz kılabilir. İmzalanmış orijinali saklayın. Görünür bir imza, sertifika imzası değildir.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Yalnızca görüntü içeren belgeler için OCR kullanın. Tanınan metni inceleyin; tanıma ve düzen garanti edilmez.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Şifre korumalı belgeler ve çok büyük dosyalar desteklenmeyebilir. Bir PDF'i düzenlemek veya yeniden oluşturmak mevcut dijital imzaları geçersiz kılabilir veya belge düzeyindeki özellikleri değiştirebilir.",
+    "PDF password if required": "Gerekirse PDF şifresi",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Sansür dikdörtgenleri (altta çizin veya JSON kullanın; sol üst yüzdeleri)",
+    "Correction angle (-15 to 15; blank = auto)": "Düzeltme açısı (-15 ila 15; boş = oto)",
+    "PDF opening password": "PDF açma parolası",
+    "Printing": "Yazdırma",
+    "Page assembly": "Sayfa düzenleme",
+    "Text and image extraction": "Metin ve görüntü çıkarma",
+    "Attachment keys to remove (select below or JSON)": "Kaldırılacak ek anahtarları (aşağıdan veya JSON seçin)",
+    "PDF/A profile": "PDF/A profili",
+    "PDF/UA profile": "PDF/UA profili",
+    "Step": "Adım",
+    "Skip": "Atla",
+    "Reverse pages": "Sayfaları ters çevir",
+    "Rotate 90°": "90° Döndür",
+    "Rotate 180°": "180° Döndür",
+    "Rotate 270°": "270° Döndür",
+    "Remove annotations": "Notları kaldır",
+    "Remove metadata": "Meta verileri kaldır",
+    "Save layer visibility": "Katman görünürlüğünü kaydet",
+    "Layer states (select below or provide JSON)": "Katman durumları (aşağıdan seçin veya JSON sağlayın)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Kesinlikle bir adet imzasız PDF ve bir adet P12/PFX sertifikası seçin. Güvenilen zaman damgası veya genel güven kontrolü yapılmaz. Orijinal dosyanızı saklayın.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "Dosyalar bu tarayıcıda kalır. Sayfa kopyalama, belge düzeyi özelliklerini değiştirebilir ve dijital imzaları geçersiz kılabilir. Orijinalini saklayın.",
+    "Remove JavaScript": "JavaScript'i kaldır",
+    "Remove attachments": "Ekleri kaldır",
+    "Remove links and external actions": "Bağlantıları ve harici eylemleri kaldır",
+    "Remove structure tree": "Yapı ağacını kaldır",
+    "Remove MarkInfo": "MarkInfo'yu kaldır",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Görünür katmanları düzleştir ve yazı tiplerini kaldır (yalnızca resim olarak yeniden oluşturma)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "İsteğe bağlı tam görsel yeniden oluşturma, tüm gizli katmanları, metni ve belge yapılarını kaldırır; aranabilir metin kaybolur. Sekiz temizleme seçeneğinin tümünü seçili tutun. Bunun yerine vektör anahatları için Yazı Tipini anahata dönüştür seçeneğini kullanın.",
+    "Confirm image-only output if visual rebuild is selected": "Görsel yeniden oluşturma seçildiyse yalnızca resim çıktısını onaylayın",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Sahip olduğunuz veya işleme yetkiniz olan belgeleri kullanın. Yasa dışı materyal yüklemeyin, hizmeti kötüye kullanmayın veya diğer kullanıcıları aksatmaya çalışmayın.",
+    "Processing and privacy": "İşleme ve gizlilik",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Bir dosya seçmeden önce her aracın işleme bildirimini kontrol edin. Yerel işleme tarayıcıda kalır; sunucu dönüştürme, seçilen dosyanın hizmetimize gönderilmesini gerektirir.",
+    "Review your results": "Sonuçlarınızı gözden geçirin",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Orijinal belgeleri saklayın ve herhangi bir çıktıya güvenmeden önce doğrulayın. Dönüştürme, düzenleme ve yeniden oluşturma; düzeni, erişilebilirliği, imzaları veya belge özelliklerini değiştirebilir.",
+    "Service availability": "Hizmet kullanılabilirliği",
+    "Open-source components and licensing": "Açık kaynaklı bileşenler ve lisanslama",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools, bağımsız olarak geliştirilen uygulama kodunu ve kendi lisansları kapsamındaki üçüncü taraf bileşenlerini kullanır. Bileşen bildirimleri, üçüncü taraf yazılımların mülkiyetini devretmez.",
+    "Home": "Ana sayfa",
+    "Get started": "Başlayın",
+    "No account required": "Hesap gerekmez",
+    "Most tools run locally": "Araçların çoğu yerel çalışır",
+    "Why choose WWKNOW PDF?": "Neden WWKNOW PDF?",
+    "130 document tools": "130 belge aracı",
+    "Use the tool processing notice to distinguish local and server conversion.": "Yerel ve sunucu dönüşümünü ayırt etmek için işleme bildirimine bakın.",
+    "Popular Tools": "Popüler araçlar",
+    "Edit & Annotate": "Düzenleme ve açıklama",
+    "Convert to PDF": "PDF’ye dönüştür",
+    "Convert from PDF": "PDF’den dönüştür",
+    "Organize & Manage": "Organize et ve yönet",
+    "Optimize & Repair": "Optimize et ve onar",
+    "Secure PDF": "PDF güvenliği",
+    "Batch processing": "Toplu işleme",
+    "File preview": "Dosya önizleme",
+    "Document protection": "Belge koruma",
+    "Your privacy and document security": "Gizliliğiniz ve belge güvenliğiniz",
+    "Supported document formats": "Desteklenen belge biçimleri",
+    "Is WWKNOW PDF free?": "WWKNOW PDF ücretsiz mi?",
+    "Does it work on Mac, Windows and mobile?": "Mac, Windows ve mobilde çalışır mı?",
+    "How does WWKNOW PDF address GDPR and privacy?": "GDPR ve gizlilik nasıl ele alınıyor?",
+    "Do you store or track files?": "Dosyaları saklıyor veya izliyor musunuz?",
+    "What makes WWKNOW PDF different?": "WWKNOW PDF’nin farkı nedir?",
+    "How does browser processing protect files?": "Tarayıcıda işleme dosyaları nasıl korur?",
+    "Do you use cookies or analytics?": "Çerez veya analiz hizmeti kullanıyor musunuz?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Modern bir tarayıcı kullanın. Bazı araçlar tarayıcı özelliklerine ve belleğe bağlıdır.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Gizlilik politikamıza bakın. Bağımsız uygunluk sertifikası iddia etmiyoruz.",
+    "No Signups": "Kayıt gerekmez",
+    "Unlimited Use": "Sınırsız kullanım",
+    "Works Offline": "Çevrimdışı çalışır",
+    "Used by companies and people working at": "Şirketler ve şu kuruluşlarda çalışan kişiler tarafından kullanılır",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC günlük PDF işleme ve biçim dönüştürme için belge araçları geliştirir.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Bu koşullar WWKNOW LLC belge araçları için geçerlidir. Özellikler değişebilir.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Dosya, biçim, kaynak ve istek sınırları geçerlidir. Hizmet bakım sırasında kullanılamayabilir. Zorunlu yasal haklar etkilenmez.",
+    "The tools are currently free to use. File and resource limits apply.": "Araçlar şu anda ücretsizdir. Dosya ve kaynak sınırları geçerlidir.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Yerel PDF ve OCR araçları, seçilen dosyaları tarayıcınızda işler. Office, biçimlendirilmiş metin, e-posta, e-kitap, HEIC, XPS, vektör dışa aktarma ve PDF uyumluluk araçları, geçici işleme için izole edilmiş sunucu dönüştürücümüze bir dosya gönderir. İşleme sonrasında dönüştürme dosyalarını kasıtlı olarak saklamıyoruz; altyapı sıradan erişim günlüklerini tutabilir. Tema tercihi tarayıcınızda saklanır. Cloudflare trafik ölçümü sağlayabilir.",
+    "The Privacy-First": "Önce gizlilik:",
+    "PDF Toolkit": "PDF araçları",
+    "The Privacy-First PDF Toolkit": "Önce gizlilik: PDF araçları",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "Belgeleri düzenlemek ve dönüştürmek için gizlilik odaklı PDF araçları. Çoğu tarayıcıda çalışır; bazı dönüşümler sunucuyu kullanır. Hesap gerekmez.",
+    "No files selected": "Dosya seçilmedi",
+    "Selected files: %n%": "Seçilen dosyalar: %n%",
+    "Privacy comes first.": "Önce gizlilik.",
+    "Protect your information": "Bilgilerinizi koruyun",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Araçların çoğu yerel çalışır; bazı dönüşümler sunucumuzu kullanır. Bu yasalar bilgi amaçlıdır ve uyumluluk iddiası değildir.",
+    "Protects personal data and privacy in the European Union.": "Avrupa Birliği’nde kişisel verileri korur.",
+    "Provides California residents with rights concerning their personal information.": "Kaliforniya sakinlerine kişisel bilgileri üzerinde haklar sağlar.",
+    "Sets safeguards for protected health information in the United States.": "ABD’de sağlık bilgilerinin korunmasına yönelik önlemler belirler."
+  },
+  "runtime": {
+    "Choose…": "Seç…",
+    "Move up": "Yukarı taşı",
+    "Move down": "Aşağı taşı",
+    "Remove": "Kaldır",
+    "Unsupported file type.": "Desteklenmeyen dosya türü.",
+    "Uploading for server conversion…": "Sunucu dönüşümü için yükleniyor…",
+    "Processing locally…": "Yerel olarak işleniyor…",
+    "Processing ": "İşleniyor ",
+    "Download result": "Sonucu indir",
+    "Done. Your file is ready.": "Tamamlandı. Dosyanız hazır.",
+    "Unable to process: ": "İşlenemedi: ",
+    "Page": "Sayfa",
+    "Edit": "Düzenle",
+    "Previous": "Önceki",
+    "Next": "Sonraki",
+    "Ready": "Hazır",
+    "Import PDFs": "PDF içe aktar",
+    "Blank page": "Boş sayfa",
+    "Select all": "Tümünü seç",
+    "Deselect": "Seçimi kaldır",
+    "Rotate left": "Sola döndür",
+    "Rotate right": "Sağa döndür",
+    "Duplicate": "Çoğalt",
+    "Delete": "Sil",
+    "Undo": "Geri al",
+    "Redo": "Yinele",
+    "Reset": "Sıfırla",
+    "Download selected": "Seçilenleri indir",
+    "Split selected": "Seçilenleri böl",
+    "Export PDF": "PDF dışa aktar",
+    "Text color": "Metin rengi",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Mevcut form alanları: desteklenen değerleri aşağıda düzenleyin. Yalnızca Latin ASCII metni.",
+    "No AcroForm fields found.": "AcroForm alanı bulunamadı.",
+    "Click the preview to place the top-left corner of the overlay.": "Kaplamanın sol üst köşesini yerleştirmek için önizlemeye tıklayın.",
+    "The selected compliance check passed. Download the result.": "Seçilen uygunluk kontrolü başarılı. Sonucu indirin.",
+    "The document is not compliant. Download the report to review the findings.": "Belge uygun değil. Bulguları incelemek için raporu indirin.",
+    "CMS integrity matched. Certificate trust is not checked.": "CMS bütünlüğü eşleşti. Sertifika güveni kontrol edilmez.",
+    "Download the report: integrity not established.": "Raporu indirin: bütünlük doğrulanamadı.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Varsayılan görünürlüğü aşağıdan değiştirin. Gizli katman içeriği PDF’de kalır.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Bu belgede düzenlenebilir varsayılan katman yapılandırması yok. İnceleme raporunu dışa aktarabilirsiniz.",
+    "locked": "kilitli",
+    "Add text to queue": "Metni kuyruğa ekle",
+    "Cancel item edit": "Düzenlemeyi iptal et",
+    "Clear queued text": "Metin kuyruğunu temizle",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Metni yerleştirmek için PDF önizlemesine tıklayın, ardından kuyruğa ekleyin. Kuyruktaki öğeler birlikte dışa aktarılır. Kuyruk boşsa mevcut metin bir kez eklenir. Mevcut PDF metni değiştirilmez.",
+    "Update selected item": "Seçili öğeyi güncelle",
+    "No named attachments.": "Adlandırılmış ek yok.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Hassas içeriğin üzerine dikdörtgenler sürükleyin. Tüm sayfalar görsele dönüşür; dışa aktarılan belgeyi inceleyin.",
+    "Undo last rectangle": "Son dikdörtgeni geri al",
+    "Typed signature": "Yazılmış imza",
+    "Draw signature": "İmza çiz",
+    "Upload signature image": "İmza görseli yükle",
+    "Signature appearance": "İmza görünümü",
+    "Draw your signature here": "İmzanızı buraya çizin",
+    "Clear signature": "İmzayı temizle",
+    "Choose signature image": "İmza görseli seç",
+    "Signature preview": "İmza önizlemesi",
+    "Signature width (% of page)": "İmza genişliği (sayfanın yüzdesi)",
+    "Insert after page": "Sayfadan sonra ekle",
+    "Reset the page list? You can undo this.": "Sayfa listesi sıfırlansın mı? Bu işlemi geri alabilirsiniz.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Geçerli sayfada kaplama (döndürülmemiş sayfada sol alttan PDF punto koordinatları). Mevcut metnin yerini almaz.",
+    "Text / typed signature / stamp": "Metin / yazılmış imza / damga",
+    "Size": "Boyut",
+    "Color": "Renk",
+    "Image width": "Görsel genişliği",
+    "Image height": "Görsel yüksekliği",
+    "Image or signature file": "Görsel veya imza dosyası",
+    "Add text": "Metin ekle",
+    "Add image or signature": "Görsel veya imza ekle",
+    "Import PDFs to begin.": "Başlamak için PDF’leri içe aktarın.",
+    "Select page ": "Sayfa seç ",
+    "Page ": "Sayfa "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word PDF’ye dönüştür",
+      "description": "DOCX, DOC, DOTX dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel PDF’ye dönüştür",
+      "description": "XLSX, XLS, XLTX dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint PDF’ye dönüştür",
+      "description": "PPTX, PPT, PPS, POTX, PPSX dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT PDF’ye dönüştür",
+      "description": "ODT, OTT, FODT dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS PDF’ye dönüştür",
+      "description": "ODS, OTS, FODS dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP PDF’ye dönüştür",
+      "description": "ODP, OTP, FODP dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "OpenDocument çizimi PDF’ye dönüştür",
+      "description": "ODG, OTG, FODG dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages PDF’ye dönüştür",
+      "description": "PAGES dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir. Yalnızca tek dosyalı modern iWork ZIP paketleri desteklenir.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers PDF’ye dönüştür",
+      "description": "NUMBERS dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir. Yalnızca tek dosyalı modern iWork ZIP paketleri desteklenir.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote PDF’ye dönüştür",
+      "description": "KEY dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir. Yalnızca tek dosyalı modern iWork ZIP paketleri desteklenir.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect PDF’ye dönüştür",
+      "description": "WPD dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher PDF’ye dönüştür",
+      "description": "PUB dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio PDF’ye dönüştür",
+      "description": "VSD, VSDX dosyalarını yalıtılmış sunucumuzda dönüştürün. En fazla 20 MB. Yazı tiplerini ve düzeni kontrol edin; karmaşık veya desteklenmeyen türler dönüştürülemeyebilir.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF PDF’ye dönüştür",
+      "description": "RTF dosyalarını sunucumuzda LibreOffice ile PDF’ye dönüştürün; yazı tipleri ve düzen farklı olabilir. En fazla 20 MB.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV PDF’ye dönüştür",
+      "description": "CSV dosyalarını sunucumuzda LibreOffice ile PDF’ye dönüştürün; yazı tipleri ve düzen farklı olabilir. En fazla 20 MB.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Metin PDF’ye dönüştür",
+      "description": "TXT dosyalarını sunucumuzda LibreOffice ile PDF’ye dönüştürün; yazı tipleri ve düzen farklı olabilir. En fazla 20 MB.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG PDF’ye dönüştür",
+      "description": "JPEG görsellerini tek bir PDF belgesinde birleştirin.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG PDF’ye dönüştür",
+      "description": "PNG görsellerini tek bir PDF belgesinde birleştirin.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP PDF’ye dönüştür",
+      "description": "WebP görsellerini her sayfada bir görsel olacak şekilde PDF’ye dönüştürün.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP PDF’ye dönüştür",
+      "description": "BMP görsellerini her sayfada bir görsel olacak şekilde PDF’ye dönüştürün.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF JPG biçimine dönüştür",
+      "description": "PDF sayfalarını ZIP arşivinde JPEG görselleri olarak oluşturun.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF PNG biçimine dönüştür",
+      "description": "PDF sayfalarını ZIP arşivinde PNG görselleri olarak oluşturun.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF WebP biçimine dönüştür",
+      "description": "PDF sayfalarını ZIP arşivinde WebP görselleri olarak oluşturun.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF BMP biçimine dönüştür",
+      "description": "PDF sayfalarını ZIP arşivinde sıkıştırılmamış 24 bit BMP görselleri olarak oluşturun.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB PDF’ye dönüştür",
+      "description": "EPUB kitaplarını bölüm düzeni ve görselleriyle PDF’ye dönüştürün.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 PDF’ye dönüştür",
+      "description": "FictionBook kitaplarını PDF’ye dönüştürün.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI PDF’ye dönüştür",
+      "description": "Desteklenen DRM’siz MOBI kitaplarını PDF’ye dönüştürün.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS PDF’ye dönüştür",
+      "description": "XPS ve OpenXPS belgelerini PDF’ye dönüştürün.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC PDF’ye dönüştür",
+      "description": "HEIC ve HEIF görsellerini yalıtılmış dönüştürücüde PDF’ye dönüştürün.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Görselleri PDF’ye dönüştür",
+      "description": "JPEG ve PNG görsellerini tek bir PDF’de birleştirin.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Metni vektör hatlarına dönüştür",
+      "description": "PDF metnini vektör hatları olarak yeniden oluşturun. Metin araması, bağlantılar ve formlar kaybolabilir.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF SVG’ye dönüştür",
+      "description": "Her PDF sayfasını ZIP arşivinde SVG olarak dışa aktarın; mümkün olduğunda vektör yollarını koruyun.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works PDF’ye dönüştür",
+      "description": "Desteklenen Microsoft Works belgelerini yalıtılmış sunucumuzda dönüştürün.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "E-posta PDF’ye dönüştür",
+      "description": "EML ve MSG e-posta gövdelerini ve üst bilgilerini PDF’ye dönüştürün. Kağıt boyutunu, isteğe bağlı olarak CC/BCC ve ek listesini seçin.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "PDF birleştir",
+      "description": "Birden fazla PDF dosyasını seçtiğiniz sırada birleştirin.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "PDF böl",
+      "description": "Her sayfayı ZIP arşivinde ayrı bir PDF olarak ayırın.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Sayfaları çıkar",
+      "description": "Seçilen sayfalardan veya aralıklardan yeni bir PDF oluşturun.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Sayfaları sil",
+      "description": "Seçilen sayfaları PDF’den kaldırın.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Sayfaları yeniden sırala",
+      "description": "Belirttiğiniz sayfa sırasıyla bir PDF oluşturun.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Sayfa sırasını tersine çevir",
+      "description": "PDF’deki tüm sayfaların sırasını tersine çevirin.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "PDF döndür",
+      "description": "Sayfaları 90, 180 veya 270 derece döndürün.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Boş sayfa ekle",
+      "description": "Son sayfayla aynı boyutta boş bir sayfayı sona ekleyin.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Sayfa numaraları",
+      "description": "Her sayfanın alt ortasına sayfa numarası ekleyin.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "PDF’leri dönüşümlü birleştir",
+      "description": "İki veya daha fazla PDF’nin sayfalarını dönüşümlü birleştirin ve kalan sayfaları koruyun.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "PDF kenar boşluklarını kırp",
+      "description": "Her sayfanın görünür kırpma kutusunu ayarlayın. Gizli içerik kalır; bu işlem güvenli sansürleme değildir.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Yaprak başına birden çok PDF sayfası",
+      "description": "Yaprak başına 2 veya 4 sayfa yerleştirin. Etkileşimli formlar ve ek açıklamalar korunmaz.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "PDF sayfalarını yeniden boyutlandır",
+      "description": "En boy oranını koruyarak sayfa içeriğini A4, Letter veya A3 boyutuna sığdırın. Formlar ve ek açıklamalar korunmaz.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "PDF’yi özel açıyla döndür",
+      "description": "Sayfa içeriğini istediğiniz açıyla döndürüp yeni sayfaya sığdırın. Formlar ve ek açıklamalar korunmaz.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "PDF sayfalarını ikiye böl",
+      "description": "Her sayfayı yatay veya dikey olarak ikiye bölün. Kırpılan kaynak içerik hâlâ çıkarılabilir olabilir.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "PDF kitapçık montajı",
+      "description": "Sayfaları yatay A4 yapraklarda sırttan tel dikişli kitapçık için düzenleyin.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Bates numaralandırma",
+      "description": "İsteğe bağlı ön ek ve baştaki sıfırlarla sıralı belge numaraları ekleyin.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "PDF’yi tek uzun sayfada birleştir",
+      "description": "PDF sayfalarını tek sayfada dikey olarak birleştirin. Formlar ve ek açıklamalar korunmaz.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Görsel olarak boş PDF sayfalarını kaldır",
+      "description": "Çıkarılmış metin veya ek açıklama içermeyen, beyaz görüntülenen sayfaları kaldırın. Gizli içerik bulunabilir; özgün dosyayı saklayıp sonucu inceleyin.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "PDF sayfa etiketlerini ayarla",
+      "description": "Mantıksal sayfa etiketlerini numaralandırma biçimi, ön ek ve başlangıç numarasıyla değiştirin. Görünür sayfa içeriği değişmez.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF’yi metne dönüştür",
+      "description": "Gömülü metni çıkarın; taranmış sayfalar OCR gerektirir.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF’yi yapay zekâ için JSON’a dönüştür",
+      "description": "Sayfa metinlerini ve numaralarını yapay zekâ iş akışları için yapılandırılmış JSON olarak dışa aktarın.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Meta verileri düzenle",
+      "description": "PDF başlığını, yazarını, konusunu ve anahtar sözcüklerini düzenleyin.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Meta verileri görüntüle",
+      "description": "Belgenin yaygın meta verilerini ve sayfa sayısını inceleyin.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Sayfa boyutları",
+      "description": "Sayfa boyutlarını punto ve milimetre cinsinden dışa aktarın.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "PDF formlarını düzleştir",
+      "description": "Etkileşimli PDF form alanlarını statik sayfa içeriğine dönüştürün.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF’yi ZIP’e dönüştür",
+      "description": "PDF dosyalarını baytlarını değiştirmeden ZIP arşivine paketleyin. Yinelenen adlar ayırt edilir.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "PDF’yi rasterleştir",
+      "description": "Her sayfayı PDF içinde bir görsel olarak oluşturun; aranabilir metin ve etkileşimli formlar korunmaz.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Metin filigranı",
+      "description": "Tarayıcının desteklediği yazı sistemlerinde filigran metni ekleyin. Eklenen filigran bir görseldir.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "PDF sıkıştır",
+      "description": "PDF yapısını optimize edin veya kayıplı görsel sıkıştırma kullanın. Görsel modu aranabilir metni ve formları kaldırır.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF’yi Word’e dönüştür",
+      "description": "Yaklaşık düzenlenebilir metin yerleşimi, düz metin veya görsel sayfalar içeren DOCX oluşturun. Karmaşık düzenler, özgün yazı tipleri ve düzenlenebilir grafikler yeniden oluşturulmaz. OCR yoktur.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Üst ve alt bilgi ekle",
+      "description": "Tarayıcı yazı tipleriyle çok dilli üst ve alt bilgi metni ekleyin. Metin görsel olarak oluşturulur.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Belge meta verilerini kaldır",
+      "description": "Belge bilgi sözlüğünü ve katalog XMP meta verilerini kaldırın. Tam kapsamlı gizlilik temizliği değildir.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "PDF ek açıklamalarını kaldır",
+      "description": "Yorumlar ve bağlantılar dahil, form widget’ları dışındaki sayfa ek açıklamalarını kaldırın. Form widget’ları korunur. Güvenli içerik silme aracı değildir.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "PDF’yi parolayla koru",
+      "description": "PDF’yi AES-256 ve ayrı kullanıcı ile sahip parolalarıyla şifreleyin.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "PDF kilidini parolayla aç",
+      "description": "Yetkili olduğunuz PDF’nin şifrelemesini doğru parolayla kaldırın.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "PDF’yi web için optimize et",
+      "description": "PDF’yi aşamalı yükleme için doğrusallaştırın; dosya boyutu artabilir.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "PDF yapısını onar",
+      "description": "PDF yapısını kurtarmayı deneyin; ağır hasarlı dosyalar kurtarılamayabilir.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "Taranmış PDF’yi metne dönüştür (OCR)",
+      "description": "Taranmış PDF sayfalarındaki metni tanıyıp dışa aktarın. Aranabilir PDF oluşturmaz.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Görseli metne dönüştür (OCR)",
+      "description": "Yerel OCR modelleriyle JPG ve PNG içindeki metni tanıyın.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Taranmış PDF’yi aranabilir yap",
+      "description": "Taranmış sayfaları OCR metin katmanlarıyla yeniden oluşturun. Formlar, imzalar ve vektör içerikler değişebilir.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Görseli aranabilir PDF’ye dönüştür",
+      "description": "JPG veya PNG’yi aranabilir OCR metin katmanına sahip PDF’ye dönüştürün.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "PDF tablolarını CSV’ye dönüştür",
+      "description": "Metin tabanlı PDF’lerden hizalanmış metin satırlarını çıkarın. OCR veya birleştirilmiş hücrelerin yeniden oluşturulması yoktur. Tüm sonuçları inceleyin. Formüle benzeyen değerler elektronik tablo güvenliği için etkisizleştirilir.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "PDF tablolarını Excel’e dönüştür",
+      "description": "Hizalanmış metin satırlarını düzenlenebilir XLSX çalışma sayfalarına aktarın. Değerler formül değil metindir; özgün biçim ve karmaşık tablolar yeniden oluşturulmaz. Çıktıyı inceleyin.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "PDF’ye metin ekle",
+      "description": "Sayfalara birden çok metin kaplaması yerleştirin, konum, boyut ve rengi ayarlayın, eklemeleri önizleyip birlikte dışa aktarın. Mevcut metin değiştirilmez.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Görünür imza ekle",
+      "description": "İmza yazın, çizin veya imza görseli yükleyip PDF sayfasına yerleştirin. Sertifika tabanlı dijital imza değildir.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "PDF damgaları ekle",
+      "description": "Seçili sayfaya görünür özel bir damga yerleştirin.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "PDF form alanları oluştur",
+      "description": "Sayfa koordinatlarıyla metin ve onay kutusu alanları ekleyin.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "PDF formlarını doldur",
+      "description": "Mevcut AcroForm alanlarını okuyun ve doldurun. XFA ve karmaşık dinamik formlar desteklenmez.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "PDF’ye dosya ekle",
+      "description": "Önce PDF’yi, ardından ek olarak gömülecek dosyaları seçin.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "PDF eklerini çıkar",
+      "description": "Gömülü belge eklerini ZIP dosyasında indirin.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "PDF yer imleri oluştur",
+      "description": "Mevcut ana hat yapısı olmayan PDF’de üst düzey yer imleri oluşturun.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "PDF metni ve koordinatları JSON’a",
+      "description": "Sayfa boyutlarını ve gömülü metin konumlarını yapılandırılmış JSON olarak dışa aktarın. OCR yoktur.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "PDF metni Markdown’a",
+      "description": "Gömülü metni sayfa bölümleri ve kaçış uygulanmış Markdown karakterleriyle dışa aktarın. Yerleşim veya başlıklar yeniden oluşturulmaz.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Gömülü PDF görsellerini çıkar",
+      "description": "Desteklenen, kodu çözülmüş raster görselleri PNG olarak dışa aktarın. Vektör nesneleri ve karmaşık görsel maskeleri dahil değildir.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF TIFF’e dönüştür",
+      "description": "Her PDF sayfasını ZIP arşivinde sıkıştırılmamış RGB TIFF olarak oluşturun.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "PDF renklerini tersine çevir",
+      "description": "Oluşturulan sayfaların renklerini tersine çevirin. Düzenlenebilir metin, form veya imza içermeyen görsel çıktı.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF gri tonlamaya dönüştür",
+      "description": "Oluşturulan sayfaları gri tonlamalı görsel tabanlı PDF’ye dönüştürün.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "PDF parlaklığı ve kontrastını ayarla",
+      "description": "Oluşturulan sayfaların parlaklığını ve kontrastını ayarlayın. Çıktı görsel tabanlıdır.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "PDF renk düzeylerini azalt",
+      "description": "Görsel tabanlı PDF üretmek için oluşturulan RGB renk düzeylerini azaltın.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Tek renkli PDF tarama efekti",
+      "description": "Oluşturulan sayfaları yüksek kontrastlı tek renkli görsellere dönüştürün. Yapay işaret veya mühür eklenmez.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "PDF sayfalarını görsel olarak karşılaştır",
+      "description": "İki PDF’yi karşılaştırıp değişen piksellerin vurgulandığı raporu indirin. Anlam veya imza karşılaştırması değildir.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "PDF arka plan rengi ekle",
+      "description": "Boyanmamış sayfa alanlarının arkasına renk yerleştirin. Mevcut opak arka planlar kalır. Formlar ve ek açıklamalar korunmaz.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "PDF’ye görsel ekle",
+      "description": "Önce PDF’yi, ardından bir JPG veya PNG seçip görseli sayfaya yerleştirin.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF PDF’ye dönüştür (temel biçimler)",
+      "description": "Sıkıştırılmamış veya PackBits kodlu 8 bit gri tonlamalı/RGB TIFF sayfalarını dönüştürün. Diğer kodlamalar ve döndürülmüş TIFF desteklenmez.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "Statik SVG PDF’ye dönüştür",
+      "description": "Kendi kendine yeterli SVG şekillerini ve metnini rasterleştirin. Harici kaynaklar, betikler, CSS ve desteklenmeyen öğeler reddedilir.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "CBZ çizgi romanı PDF’ye dönüştür",
+      "description": "CBZ arşivindeki en fazla 50 JPG, PNG veya WebP görselini doğal dosya adı sırasıyla dönüştürün.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF PDF’ye dönüştür (ilk kare)",
+      "description": "GIF’in kodu çözülen ilk karesinden PDF oluşturun. Animasyon korunmaz.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF PDF’ye dönüştür",
+      "description": "AVIF görselini tarayıcı kod çözücüsüyle dönüştürün. Tarayıcı desteği gerekir.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "JSON kaynağını PDF'e dönüştür",
+      "description": "Sayısal sabitleri değiştirmeden JSON kaynağını biçimlendirin, ardından sunucumuzda PDF'e dönüştürün. Yalnızca UTF-8; maks. 2 MB.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "XML kaynağını PDF'e dönüştür",
+      "description": "Doğrulanmış XML kaynağını sunucumuzda PDF olarak yazdırın. DTD ve harici varlıklar reddedilir. Yalnızca UTF-8; maks. 2 MB.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown'dan PDF'e (temel biçimlendirme)",
+      "description": "Başlıkları, listeleri, paragrafları ve kod bloklarını sunucumuz aracılığıyla dönüştürün. Diğer Markdown sözdizimi olduğu gibi kalır; uzak görüntü yok. UTF-8, maks. 2 MB.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF'ten PowerPoint'e (görsel slaytlar)",
+      "description": "PDF sayfalarını gerçek bir PPTX içinde görsel slaytlar olarak dışarı aktarın. Metin ve bireysel nesneler düzenlenebilir değildir.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Tıklanabilir PDF içindekiler ekle",
+      "description": "Orijinal sayfalara bağlantılar içeren belgenin başındaki içindekiler sayfalarını ekleyin. Girdi başlıkları Latin ASCII destekler.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "PDF formu değerlerini dışarı aktar",
+      "description": "Mevcut AcroForm alan adlarını, desteklenen değerleri ve seçenekleri JSON olarak dışarı aktarın.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Adlandırılmış PDF eklerini kaldır",
+      "description": "Belge adlandırılmış ek dizinini kaldırın. Gömülü akışlar ve diğer ilişkili dosyalar kalabilir; güvenli silme değildir.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "PDF yapısını denetle",
+      "description": "QPDF yapısal denetimlerini çalıştırın ve bir tanılama raporu indirin. Bu bir kötü amaçlı yazılım veya imza doğrulama hizmeti değildir.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "PDF bölgelerini sansürle (raster yeniden oluşturma)",
+      "description": "Hassas içeriğin üzerine dikdörtgenler çizin ve tüm sayfaları görüntü olarak yeniden oluşturun. Orijinal metin katmanları, ekler, formlar ve imzalar saklanmaz. Paylaşmadan önce dışarı aktarılan her sayfayı inceleyin.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Taranan PDF'yi Düzelt",
+      "description": "Küçük metin satırı eğikliğini tahmin edin veya bir düzeltme açısı girin, ardından görüntü sayfalarını yeniden oluşturun. Zayıf otomatik tahminler atlanır.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "PDF kullanım izinlerini ayarla",
+      "description": "Şifrelenmemiş bir PDF'ye AES-256 ve yazdırma, düzenleme ve çıkarma izin bayrakları uygulayın. Uygulama, PDF okuyucusuna bağlıdır.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "PDF eklerini seçmeli olarak kaldır",
+      "description": "Adlandırılmış gömülü ekleri listeleyin ve seçilen girdileri QPDF ile kaldırın. İlişkili akışlar kalabilir; güvenli silme değildir.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "PDF'yi PDF/A formatına dönüştür",
+      "description": "İzole sunucumuzda seçilen PDF/A profiline dönüştürün ve indirmeden önce yeniden doğrulayın. Orijinali saklayın. Maks. 20 MB.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "PDF/A'yı doğrula",
+      "description": "Seçilen PDF/A profilini kontrol etmek için izole sunucumuza bir PDF yükleyin. Bağımsız sertifikasyon değildir. Maks. 20 MB.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "PDF'yi erişilebilir yap (PDF/UA)",
+      "description": "Bir PDF'yi PDF/A-1 veya PDF/UA-2 yönünde düzeltin, ardından sonucu doğrulayın. Otomatik etiketleme, doğru görüntü açıklamaları uyduramaz veya erişilebilirliği garanti edemez; yalnızca motor uyumluluğu onayladığında indirin.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "PDF erişilebilirliğini doğrula (PDF/UA)",
+      "description": "Bir PDF'yi PDF/UA-1 veya PDF/UA-2'ye göre kontrol edin ve ayrıntılı bir rapor indirin. Otomatik doğrulama teknik bir kontroldür, insan erişilebilirlik incelemesinin yerini tutmaz.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Factur-X e-fatura PDF'sini doğrula",
+      "description": "PDF/A-3b arşiv kuralları ve gömülü XML fatura verileri dahil olmak üzere bir Factur-X hibrit fatura PDF'sini doğrulayın. Bu, vergi kabulünü veya fatura orijinalliğini değil, belge formatını kontrol eder.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "PDF tablolarını dışarı aktar",
+      "description": "Hizalanmış metin tabanlı satırları CSV, JSON veya Markdown formatına aktarın. Çıkarılan sütunları inceleyin; taramalar ve karmaşık birleştirilmiş tablolar desteklenmez.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "PDF sıra tabanlı iş akışı",
+      "description": "Desteklenen yerel PDF işlemlerini belirtilen sırada zincirleyin ve nihai PDF'i indirin. Orijinali saklayın; düzenlemeler imzaları geçersiz kılabilir.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "PDF katman görünürlüğü",
+      "description": "PDF isteğe bağlı içerik gruplarını inceleyin, varsayılan katman görünürlüğünü değiştirin veya bir JSON raporu dışarı aktarın. Gizli içerik belgede kalır. Kilitli, otomatik ve belirsiz yapılandırmalar kısıtlanmıştır.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "Sertifika ile PDF imzala (PAdES)",
+      "description": "PAdES B-B kullanarak bir P12/PFX sertifikasıyla imzasız bir PDF'i yerel olarak imzalayın. Sertifika yüklemesi veya güvenilen zaman damgası yoktur; sertifika güveni kurulmaz.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "PDF imza bütünlüğünü kontrol et",
+      "description": "Mevcut PDF'in tamamını kapsayan ayrılmış bir CMS imzasını kontrol edin. Bir rapor dışarı aktarın; sertifikaya duyulan güven, iptal, zaman damgaları ve artımlı değişiklikler değerlendirilmez.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD'den PDF'e",
+      "description": "İzole sunucumuzda desteklenen 8 bit PSD bileşik görüntüsünü PDF'e dönüştürün (maks 20 MB). Düzenlenebilir katmanlar korunmaz.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "PDF kısıtlamalarını kaldır",
+      "description": "Belge sahibi parolasını kullanarak şifrelemeyi ve kullanım kısıtlamalarını kaldırın. Dosyalar bu tarayıcıda kalır.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "PDF çoklu aracı",
+      "description": "Tek bir yerel çalışma alanında PDF sayfalarını içe aktarın, düzenleyin, değiştirin ve dışarı aktarın.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Metin rengini değiştir",
+      "description": "Yerel olarak yerel PDF metin renklerini değiştirin. Taranmış görüntüler ve grafikler yeniden renklendirilmez.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "PDF'i temizle",
+      "description": "Yerel olarak kaldırılacak belge özelliklerini seçin. Bu, görünür veya gizli sayfa metninin hassas bilgi içermediğinin garantisi değildir.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}

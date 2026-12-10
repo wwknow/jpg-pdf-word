@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@libpdf/core": "0.5.4",
+    "esbuild": "0.28.2",
+    "asn1js": "3.1.0",
+    "pkijs": "3.4.3"
+  }
+}

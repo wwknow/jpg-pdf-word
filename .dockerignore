@@ -1,0 +1,12 @@
+**/node_modules
+**/__pycache__
+**/dist
+**/*.pyc
+**/.git
+**/.env
+**/*.pem
+**/*.key
+dependencies/signature/pdf-lib.esm.min.js
+compose.qa.json
+qa-output
+audit

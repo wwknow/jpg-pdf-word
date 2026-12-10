@@ -1,0 +1,1 @@
+{"name":"wwknow-pdf-mail-lab","private":true,"type":"module","dependencies":{"@kenjiuno/msgreader":"1.29.0","postal-mime":"4.2.1"}}

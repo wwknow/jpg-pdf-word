@@ -1,0 +1,1084 @@
+{
+  "language": "de",
+  "status": "draft_requires_review",
+  "ui": {
+    "About": "Über uns",
+    "Action": "Aktion",
+    "All": "Alle",
+    "All PDF tools": "Alle PDF-Werkzeuge",
+    "All tools": "Alle Werkzeuge",
+    "Allow": "Erlauben",
+    "Annotations": "Anmerkungen",
+    "Background color": "Hintergrundfarbe",
+    "Choose files": "Dateien auswählen",
+    "Choose files or drop them here": "Dateien auswählen oder hierher ziehen",
+    "Clear files": "Dateien entfernen",
+    "Compression mode": "Komprimierungsmodus",
+    "Contact": "Kontakt",
+    "Convert": "Konvertieren",
+    "Dark": "Dunkel",
+    "Disallow": "Nicht erlauben",
+    "Document language": "Dokumentsprache",
+    "Edit & inspect": "Bearbeiten und prüfen",
+    "Editing": "Bearbeitung",
+    "Find a tool": "Werkzeug finden",
+    "Flatten forms": "Formulare in statischen Inhalt umwandeln",
+    "Footer": "Fußzeile",
+    "Form filling": "Formulare ausfüllen",
+    "Full": "Vollständig",
+    "Header": "Kopfzeile",
+    "Image quality": "Bildqualität",
+    "Include CC and BCC": "CC und BCC einschließen",
+    "Include attachment list": "Anlagenliste einschließen",
+    "Licensing": "Lizenzen",
+    "Light": "Hell",
+    "No matching tools.": "Keine passenden Werkzeuge.",
+    "Notice": "Hinweis",
+    "Organize PDF": "PDF organisieren",
+    "Output format": "Ausgabeformat",
+    "Privacy": "Datenschutz",
+    "System": "System",
+    "Terms": "Nutzungsbedingungen",
+    "Text color": "Textfarbe",
+    "Theme": "Design",
+    "Watermark text": "Wasserzeichentext",
+    "ASCII prefix": "ASCII-Präfix",
+    "Add page numbers": "Seitenzahlen hinzufügen",
+    "Approximate editable layout": "Annähernd bearbeitbares Layout",
+    "Authorized use": "Berechtigte Nutzung",
+    "Black/white threshold (0–255)": "Schwarz-Weiß-Schwellenwert (0–255)",
+    "Brightness (-100 to 100)": "Helligkeit (-100 bis 100)",
+    "Browse every available tool.": "Alle verfügbaren Werkzeuge durchsuchen.",
+    "Browser components": "Browserkomponenten",
+    "Certificate password (not uploaded)": "Zertifikatpasswort (wird nicht hochgeladen)",
+    "Combine, split and organize pages.": "Seiten zusammenführen, teilen und organisieren.",
+    "Contact WWKNOW": "WWKNOW kontaktieren",
+    "Contrast (-100 to 100)": "Kontrast (-100 bis 100)",
+    "Convert PDF, images and office documents.": "PDF, Bilder und Office-Dokumente konvertieren.",
+    "Counterclockwise angle (-360 to 360)": "Winkel gegen den Uhrzeigersinn (-360 bis 360)",
+    "Crop 5% margins": "Ränder um 5% zuschneiden",
+    "Distinct owner password": "Separates Eigentümerpasswort",
+    "Document owner password": "Dokument-Eigentümerpasswort",
+    "Everyday PDF work, made simpler.": "Tägliche PDF-Arbeit, einfacher gemacht.",
+    "Export inspection report": "Prüfbericht exportieren",
+    "Find a PDF tool…": "PDF-Werkzeug finden…",
+    "Find a tool…": "Werkzeug finden…",
+    "Free online PDF tools": "Kostenlose Online-PDF-Werkzeuge",
+    "How to use this tool": "So verwenden Sie dieses Werkzeug",
+    "Image width (%)": "Bildbreite (%)",
+    "Label prefix": "Beschriftungspräfix",
+    "Left / right": "Links / rechts",
+    "Left position (%)": "Position von links (%)",
+    "Levels per RGB channel (2–16)": "Stufen je RGB-Kanal (2–16)",
+    "Lossy image mode": "Verlustbehafteter Bildmodus",
+    "Low resolution": "Niedrige Auflösung",
+    "Margin on each edge (%)": "Rand an jeder Kante (%)",
+    "Merge and split PDF": "PDF zusammenführen und teilen",
+    "Metadata and thumbnails": "Metadaten und Miniaturansichten",
+    "Number width": "Nummernbreite",
+    "Numbering style": "Nummerierungsstil",
+    "Optimize for web": "Für das Web optimieren",
+    "Overlay text / signature": "Text / Unterschrift überlagern",
+    "Terms of use": "Nutzungsbedingungen",
+    "Text size (points)": "Textgröße (Punkt)",
+    "Top / bottom": "Oben / unten",
+    "Top position (%)": "Position von oben (%)",
+    "Visual image pages (not editable text)": "Bildseiten (kein bearbeitbarer Text)",
+    "Word output mode": "Word-Ausgabemodus",
+    "Your document workspace": "Ihr Dokumentarbeitsbereich",
+    "PDF conversion tools": "PDF-Konvertierungswerkzeuge",
+    "PDF editing tools": "PDF-Bearbeitungswerkzeuge",
+    "PDF security and privacy tools": "Werkzeuge für PDF-Sicherheit und Datenschutz",
+    "PDF tools FAQ": "Häufige Fragen zu PDF-Werkzeugen",
+    "Do files leave my device?": "Verlassen Dateien mein Gerät?",
+    "Why did a conversion fail?": "Warum ist eine Konvertierung fehlgeschlagen?",
+    "Will editing preserve a digital signature?": "Bleibt eine digitale Signatur beim Bearbeiten erhalten?",
+    "Can scanned PDFs be converted to editable text?": "Lassen sich gescannte PDFs in bearbeitbaren Text umwandeln?",
+    "Processed on your device": "Verarbeitung auf Ihrem Gerät",
+    "Process files": "Dateien verarbeiten",
+    "Select the required input files.": "Wählen Sie die erforderlichen Eingabedateien.",
+    "Review file order and any tool settings.": "Prüfen Sie die Dateireihenfolge und Werkzeugeinstellungen.",
+    "Process and download the result. Keep the original files.": "Verarbeiten Sie die Dateien und laden Sie das Ergebnis herunter. Behalten Sie die Originale.",
+    "Related tools": "Verwandte Werkzeuge",
+    "Page numbers / ranges": "Seitennummern / Bereiche",
+    "1,3-5": "1,3-5",
+    "Blank = all pages": "Leer = alle Seiten",
+    "Rotation": "Drehung",
+    "Render scale": "Rendermaßstab",
+    "Title": "Titel",
+    "Author": "Autor",
+    "Subject": "Thema",
+    "Keywords (comma-separated)": "Schlüsselwörter (kommagetrennt)",
+    "Structure only": "Nur Struktur",
+    "Plain editable text": "Bearbeitbarer Klartext",
+    "Paper size": "Papierformat",
+    "Pages per sheet": "Seiten pro Blatt",
+    "PDF password": "PDF-Passwort",
+    "Recognition language": "Erkennungssprache",
+    "Uploaded to our server for conversion · max 20 MB": "Upload auf unseren Konvertierungsserver · max. 20 MB",
+    "Optional column starts (PDF points; auto if empty)": "Optionale Spaltenanfänge (PDF-Punkte; automatisch bei leerer Eingabe)",
+    "Page number": "Seitennummer",
+    "Field definitions (JSON; coordinates in points from bottom left)": "Felddefinitionen (JSON; Koordinaten in Punkt von links unten)",
+    "Field values (JSON; or fill controls below)": "Feldwerte (JSON; oder füllen Sie die Felder unten aus)",
+    "Bookmarks (JSON; page numbers start at 1)": "Lesezeichen (JSON; Seitennummern beginnen bei 1)",
+    "Split direction": "Teilungsrichtung",
+    "Starting number": "Startnummer",
+    "Pixel difference threshold (0–254)": "Schwellenwert für Pixelunterschiede (0–254)",
+    "Uploaded to our server for conversion · max 2 MB": "Upload auf unseren Konvertierungsserver · max. 2 MB",
+    "Entries (JSON; original page numbers)": "Einträge (JSON; ursprüngliche Seitennummern)",
+    "Language": "Sprache",
+    "DOCUMENT TOOLS": "DOKUMENTWERKZEUGE",
+    "Choose a tool to organize, convert or edit documents. Most tools run in your browser; Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools upload files to our server. No account is required.": "Wählen Sie ein Tool zum Organisieren, Konvertieren oder Bearbeiten von Dokumenten aus. Die meisten Tools werden in Ihrem Browser ausgeführt; Office-, formatierte Text-, E-Mail-, E-Book-, HEIC-, XPS-, Vektorexport- und PDF-Konformitätstools laden Dateien auf unseren Server hoch. Es ist kein Konto erforderlich.",
+    "Choose an editing, annotation or document inspection tool.": "Wählen Sie ein Tool zur Bearbeitung, Kommentierung oder Dokumentenprüfung aus.",
+    "Protect documents, inspect structure and remove selected information. Keep the original and review every output.": "Dokumente schützen, Struktur prüfen und ausgewählte Informationen entfernen. Bewahren Sie das Original auf und überprüfen Sie jede Ausgabe.",
+    "Contact us for tool support, bug reports or accessibility issues. Include the tool name and error details; do not send private keys, passwords or sensitive documents.": "Kontaktieren Sie uns für Support, Fehlerberichte oder Barrierefreiheitsprobleme. Geben Sie den Toolnamen und die Fehlerdetails an; senden Sie keine privaten Schlüssel, Passwörter oder sensiblen Dokumente.",
+    "Most tools run locally. Office, formatted text and PDF compliance tools use an isolated server. Check the processing notice on each tool before selecting a file.": "Die meisten Tools werden lokal ausgeführt. Office-, formatierte Text- und PDF-Konformitätstools verwenden einen isolierten Server. Überprüfen Sie den Verarbeitungshinweis bei jedem Tool, bevor Sie eine Datei auswählen.",
+    "Encrypted, damaged, large or unsupported files may fail. Try a supported format or a smaller document. Preserve the original.": "Verschlüsselte, beschädigte, große oder nicht unterstützte Dateien schlagen möglicherweise fehl. Versuchen Sie ein unterstütztes Format oder ein kleineres Dokument. Bewahren Sie das Original auf.",
+    "Editing may invalidate an existing digital signature. Preserve the signed original. A visible signature is not a certificate signature.": "Die Bearbeitung kann eine vorhandene digitale Signatur ungültig machen. Bewahren Sie das signierte Original auf. Eine sichtbare Signatur ist keine Zertifikatssignatur.",
+    "Use OCR for image-only documents. Review the recognized text; recognition and layout are not guaranteed.": "Verwenden Sie OCR für rein bildbasierte Dokumente. Überprüfen Sie den erkennten Text; Erkennung und Layout werden nicht garantiert.",
+    "Password-protected documents and very large files may not be supported. Editing or rebuilding a PDF can invalidate existing digital signatures or alter document-level features.": "Passwortgeschützte Dokumente und sehr große Dateien werden möglicherweise nicht unterstützt. Das Bearbeiten oder Neuerstellen einer PDF kann bestehende digitale Signaturen ungültig machen oder dokumentenweite Funktionen verändern.",
+    "PDF password if required": "PDF-Passwort, falls erforderlich",
+    "Redaction rectangles (draw below or use JSON; top-left percentages)": "Schwärzungsrechtecke (unten zeichnen oder JSON verwenden; Prozentangaben oben links)",
+    "Correction angle (-15 to 15; blank = auto)": "Korrekturwinkel (-15 bis 15; leer = automatisch)",
+    "PDF opening password": "PDF-Öffnungsassistent",
+    "Printing": "Drucken",
+    "Page assembly": "Seitenanordnung",
+    "Text and image extraction": "Text- und Bildextraktion",
+    "Attachment keys to remove (select below or JSON)": "Zu entfernende Anhänge (unten oder als JSON auswählen)",
+    "PDF/A profile": "PDF/A-Profil",
+    "PDF/UA profile": "PDF/UA-Profil",
+    "Step": "Schritt",
+    "Skip": "Überspringen",
+    "Reverse pages": "Seiten umkehren",
+    "Rotate 90°": "Um 90° drehen",
+    "Rotate 180°": "Um 180° drehen",
+    "Rotate 270°": "270° drehen",
+    "Remove annotations": "Anmerkungen entfernen",
+    "Remove metadata": "Metadaten entfernen",
+    "Save layer visibility": "Ebenensichtbarkeit speichern",
+    "Layer states (select below or provide JSON)": "Ebenenstatus (unten auswählen oder JSON angeben)",
+    "Select exactly one unsigned PDF and one P12/PFX certificate. No trusted timestamp or public trust check. Keep your original.": "Wählen Sie genau eine nicht signierte PDF und ein P12/PFX-Zertifikat aus. Kein vertrauenswürdiger Zeitstempel oder öffentliche Vertrauensprüfung. Behalten Sie Ihr Original bei.",
+    "Files stay in this browser. Page copying may alter document-level features and invalidate digital signatures. Keep the original.": "Dateien verbleiben in diesem Browser. Das Kopieren von Seiten kann dokumentenweite Funktionen verändern und digitale Signaturen ungültig machen. Behalten Sie das Original.",
+    "Remove JavaScript": "JavaScript entfernen",
+    "Remove attachments": "Anhänge entfernen",
+    "Remove links and external actions": "Links und externe Aktionen entfernen",
+    "Remove structure tree": "Strukturbaum entfernen",
+    "Remove MarkInfo": "MarkInfo entfernen",
+    "Flatten visible layers and remove fonts (image-only rebuild)": "Sichtbare Ebenen zusammenführen und Schriften entfernen (nur Bild-Neuerstellung)",
+    "Optional full visual rebuild removes all hidden layers, text and document structures; searchable text is lost. Keep all eight cleanup options selected. Use Font to outline for vector outlines instead.": "Optionale vollständige visuelle Neuerstellung entfernt alle ausgeblendeten Ebenen, Texte und Dokumentstrukturen; durchsuchbarer Text geht verloren. Alle acht Bereinigungsoptionen ausgewählt lassen. Verwenden Sie stattdessen „In Pfade umwandeln“ für Vektorumrisse.",
+    "Confirm image-only output if visual rebuild is selected": "Ausgabe nur als Bild bestätigen, wenn die visuelle Neuerstellung ausgewählt ist",
+    "Use documents you own or are authorized to process. Do not upload unlawful material, misuse the service, or attempt to disrupt other users.": "Verwenden Sie Dokumente, die Ihnen gehören oder für deren Verarbeitung Sie autorisiert sind. Laden Sie kein rechtswidriges Material hoch, missbrauchen Sie den Dienst nicht und versuchen Sie nicht, andere Benutzer zu beeinträchtigen.",
+    "Processing and privacy": "Verarbeitung und Datenschutz",
+    "Check each tool’s processing notice before selecting a file. Local processing stays in the browser; server conversion requires sending the selected file to our service.": "Überprüfen Sie den Verarbeitungshinweis jedes Tools, bevor Sie eine Datei auswählen. Die lokale Verarbeitung verbleibt im Browser; die Serverkonvertierung erfordert das Senden der ausgewählten Datei an unseren Dienst.",
+    "Review your results": "Ergebnisse überprüfen",
+    "Keep original documents and verify each output before relying on it. Conversion, editing and rebuilding may change layout, accessibility, signatures or document features.": "Behalten Sie Originaldokumente und überprüfen Sie jede Ausgabe, bevor Sie sich darauf verlassen. Konvertierung, Bearbeitung und Neuerstellung können Layout, Barrierefreiheit, Signaturen oder Dokumentfunktionen verändern.",
+    "Service availability": "Dienstverfügbarkeit",
+    "Open-source components and licensing": "Open-Source-Komponenten und Lizenzierung",
+    "WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.": "WWKNOW PDF Tools verwendet unabhängig entwickelten Anwendungscode und Komponenten Dritter unter deren jeweiligen Lizenzen. Komponentenhinweise übertragen nicht das Eigentum an Software Dritter.",
+    "Home": "Startseite",
+    "Get started": "Jetzt starten",
+    "No account required": "Kein Konto erforderlich",
+    "Most tools run locally": "Die meisten Werkzeuge arbeiten lokal",
+    "Why choose WWKNOW PDF?": "Warum WWKNOW PDF?",
+    "130 document tools": "130 Dokumentwerkzeuge",
+    "Use the tool processing notice to distinguish local and server conversion.": "Der Verarbeitungshinweis zeigt, ob die Konvertierung lokal oder auf dem Server erfolgt.",
+    "Popular Tools": "Beliebte Werkzeuge",
+    "Edit & Annotate": "Bearbeiten und kommentieren",
+    "Convert to PDF": "In PDF konvertieren",
+    "Convert from PDF": "Aus PDF konvertieren",
+    "Organize & Manage": "Organisieren und verwalten",
+    "Optimize & Repair": "Optimieren und reparieren",
+    "Secure PDF": "PDF-Sicherheit",
+    "Batch processing": "Stapelverarbeitung",
+    "File preview": "Dateivorschau",
+    "Document protection": "Dokumentenschutz",
+    "Your privacy and document security": "Ihre Privatsphäre und Dokumentensicherheit",
+    "Supported document formats": "Unterstützte Dokumentformate",
+    "Is WWKNOW PDF free?": "Ist WWKNOW PDF kostenlos?",
+    "Does it work on Mac, Windows and mobile?": "Funktioniert es auf Mac, Windows und Mobilgeräten?",
+    "How does WWKNOW PDF address GDPR and privacy?": "Wie werden DSGVO und Datenschutz berücksichtigt?",
+    "Do you store or track files?": "Speichern oder verfolgen Sie Dateien?",
+    "What makes WWKNOW PDF different?": "Was unterscheidet WWKNOW PDF?",
+    "How does browser processing protect files?": "Wie schützt die Browserverarbeitung Dateien?",
+    "Do you use cookies or analytics?": "Verwenden Sie Cookies oder Analysedienste?",
+    "Use a modern browser on Mac, Windows or mobile. Some tools depend on browser capabilities and available memory.": "Verwenden Sie einen modernen Browser. Einige Werkzeuge hängen von Browserfunktionen und verfügbarem Speicher ab.",
+    "Please consult our privacy policy for data processing details. We do not claim independent compliance certification.": "Beachten Sie unsere Datenschutzerklärung. Wir behaupten keine unabhängige Konformitätszertifizierung.",
+    "No Signups": "Keine Registrierung",
+    "Unlimited Use": "Unbegrenzte Nutzung",
+    "Works Offline": "Offline nutzbar",
+    "Used by companies and people working at": "Genutzt von Unternehmen und Mitarbeitenden bei",
+    "WWKNOW LLC develops document tools for everyday PDF processing and format conversion.": "WWKNOW LLC entwickelt Dokumentwerkzeuge für die tägliche PDF-Verarbeitung und Formatkonvertierung.",
+    "These terms apply to the WWKNOW LLC document tools. Features may change.": "Diese Bedingungen gelten für die Dokumentwerkzeuge von WWKNOW LLC. Funktionen können sich ändern.",
+    "File, format, resource and request limits apply. The service may be unavailable during maintenance. Applicable mandatory legal rights remain unaffected.": "Datei-, Format-, Ressourcen- und Anfragelimits gelten. Der Dienst kann während Wartungsarbeiten nicht verfügbar sein. Zwingende gesetzliche Rechte bleiben unberührt.",
+    "The tools are currently free to use. File and resource limits apply.": "Die Werkzeuge sind derzeit kostenlos. Datei- und Ressourcenlimits gelten.",
+    "Local PDF and OCR tools process selected files in your browser. Office, formatted text, email, e-book, HEIC, XPS, vector export and PDF compliance tools send a file to our isolated server converter for temporary processing. We do not intentionally retain conversion files after processing; infrastructure may retain ordinary access logs. Theme preference is stored in the browser. Cloudflare may provide traffic measurement.": "Lokale PDF- und OCR-Tools verarbeiten ausgewählte Dateien in Ihrem Browser. Office-, formatierte Text-, E-Mail-, E-Book-, HEIC-, XPS-, Vektorexport- und PDF-Konformitätstools senden eine Datei zur temporären Verarbeitung an unseren isolierten Server-Konverter. Konvertierungsdateien werden von uns nach der Verarbeitung nicht absichtlich gespeichert; die Infrastruktur kann gewöhnliche Zugriffslogs speichern. Die Themeneinstellung wird im Browser gespeichert. Cloudflare stellt möglicherweise Verkehrsmessungen bereit.",
+    "The Privacy-First": "Datenschutz zuerst:",
+    "PDF Toolkit": "PDF-Werkzeugkasten",
+    "The Privacy-First PDF Toolkit": "Datenschutz zuerst: PDF-Werkzeugkasten",
+    "Privacy-first PDF tools for organizing, editing and converting documents. Most tools run in your browser; selected conversions use our server. No account required.": "PDF-Werkzeuge zum Organisieren, Bearbeiten und Konvertieren mit Fokus auf Datenschutz. Die meisten laufen im Browser, einige auf dem Server. Kein Konto erforderlich.",
+    "No files selected": "Keine Dateien ausgewählt",
+    "Selected files: %n%": "Ausgewählte Dateien: %n%",
+    "Privacy comes first.": "Datenschutz zuerst.",
+    "Protect your information": "Schützen Sie Ihre Informationen",
+    "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Die meisten Werkzeuge arbeiten lokal; einige Konvertierungen nutzen unseren Server. Die Gesetze dienen der Information, nicht als Konformitätserklärung.",
+    "Protects personal data and privacy in the European Union.": "Schutz personenbezogener Daten in der EU.",
+    "Provides California residents with rights concerning their personal information.": "Rechte kalifornischer Einwohner bezüglich ihrer personenbezogenen Daten.",
+    "Sets safeguards for protected health information in the United States.": "Schutz von Gesundheitsinformationen in den USA."
+  },
+  "runtime": {
+    "Choose…": "Auswählen…",
+    "Move up": "Nach oben",
+    "Move down": "Nach unten",
+    "Remove": "Entfernen",
+    "Unsupported file type.": "Dateityp nicht unterstützt.",
+    "Uploading for server conversion…": "Upload zur Serverkonvertierung…",
+    "Processing locally…": "Lokale Verarbeitung…",
+    "Processing ": "Verarbeitung ",
+    "Download result": "Ergebnis herunterladen",
+    "Done. Your file is ready.": "Fertig. Ihre Datei ist bereit.",
+    "Unable to process: ": "Verarbeitung nicht möglich: ",
+    "Page": "Seite",
+    "Edit": "Bearbeiten",
+    "Previous": "Zurück",
+    "Next": "Weiter",
+    "Ready": "Bereit",
+    "Import PDFs": "PDF-Dateien importieren",
+    "Blank page": "Leere Seite",
+    "Select all": "Alle auswählen",
+    "Deselect": "Auswahl aufheben",
+    "Rotate left": "Nach links drehen",
+    "Rotate right": "Nach rechts drehen",
+    "Duplicate": "Duplizieren",
+    "Delete": "Löschen",
+    "Undo": "Rückgängig",
+    "Redo": "Wiederholen",
+    "Reset": "Zurücksetzen",
+    "Download selected": "Auswahl herunterladen",
+    "Split selected": "Auswahl aufteilen",
+    "Export PDF": "PDF exportieren",
+    "Text color": "Textfarbe",
+    "Existing form fields: edit supported values below. Latin ASCII text only.": "Vorhandene Formularfelder: Bearbeiten Sie die unterstützten Werte unten. Nur lateinischer ASCII-Text.",
+    "No AcroForm fields found.": "Keine AcroForm-Felder gefunden.",
+    "Click the preview to place the top-left corner of the overlay.": "Klicken Sie in die Vorschau, um die linke obere Ecke der Überlagerung zu platzieren.",
+    "The selected compliance check passed. Download the result.": "Die ausgewählte Konformitätsprüfung wurde bestanden. Laden Sie das Ergebnis herunter.",
+    "The document is not compliant. Download the report to review the findings.": "Das Dokument ist nicht konform. Laden Sie den Bericht herunter, um die Ergebnisse zu prüfen.",
+    "CMS integrity matched. Certificate trust is not checked.": "Die CMS-Integrität stimmt überein. Die Vertrauenswürdigkeit des Zertifikats wird nicht geprüft.",
+    "Download the report: integrity not established.": "Laden Sie den Bericht herunter: Integrität nicht bestätigt.",
+    "Toggle default visibility below. Hidden layer content remains in the PDF.": "Schalten Sie die Standardsichtbarkeit unten um. Ausgeblendete Ebeneninhalte bleiben im PDF.",
+    "This document has no editable default layer configuration. You can export the inspection report.": "Dieses Dokument hat keine bearbeitbare Standard-Ebenenkonfiguration. Sie können den Prüfbericht exportieren.",
+    "locked": "gesperrt",
+    "Add text to queue": "Text zur Warteschlange hinzufügen",
+    "Cancel item edit": "Bearbeitung abbrechen",
+    "Clear queued text": "Textwarteschlange leeren",
+    "Click the PDF preview to place text, then add it to the queue. Queued items are exported together. With an empty queue, the current text is added once. Existing PDF text is not replaced.": "Klicken Sie in die PDF-Vorschau, um den Text zu platzieren, und fügen Sie ihn der Warteschlange hinzu. Alle Einträge werden zusammen exportiert. Ist die Warteschlange leer, wird der aktuelle Text einmal hinzugefügt. Vorhandener PDF-Text wird nicht ersetzt.",
+    "Update selected item": "Ausgewählten Eintrag aktualisieren",
+    "No named attachments.": "Keine benannten Anhänge.",
+    "Drag rectangles over sensitive content. All pages become images; review the exported document.": "Ziehen Sie Rechtecke über sensible Inhalte. Alle Seiten werden zu Bildern; prüfen Sie das exportierte Dokument.",
+    "Undo last rectangle": "Letztes Rechteck rückgängig machen",
+    "Typed signature": "Getippte Unterschrift",
+    "Draw signature": "Unterschrift zeichnen",
+    "Upload signature image": "Unterschriftsbild hochladen",
+    "Signature appearance": "Darstellung der Unterschrift",
+    "Draw your signature here": "Zeichnen Sie hier Ihre Unterschrift",
+    "Clear signature": "Unterschrift löschen",
+    "Choose signature image": "Unterschriftsbild auswählen",
+    "Signature preview": "Unterschriftsvorschau",
+    "Signature width (% of page)": "Unterschriftsbreite (% der Seite)",
+    "Insert after page": "Nach Seite einfügen",
+    "Reset the page list? You can undo this.": "Seitenliste zurücksetzen? Sie können dies rückgängig machen.",
+    "Overlay on current page (coordinates in PDF points from bottom left, unrotated page). This does not replace existing text.": "Überlagerung auf der aktuellen Seite (Koordinaten in PDF-Punkt von links unten, ungedrehte Seite). Vorhandener Text wird nicht ersetzt.",
+    "Text / typed signature / stamp": "Text / getippte Unterschrift / Stempel",
+    "Size": "Größe",
+    "Color": "Farbe",
+    "Image width": "Bildbreite",
+    "Image height": "Bildhöhe",
+    "Image or signature file": "Bild- oder Unterschriftsdatei",
+    "Add text": "Text hinzufügen",
+    "Add image or signature": "Bild oder Unterschrift hinzufügen",
+    "Import PDFs to begin.": "Importieren Sie PDF-Dateien, um zu beginnen.",
+    "Select page ": "Seite auswählen ",
+    "Page ": "Seite "
+  },
+  "catalog": {
+    "word-to-pdf": {
+      "title": "Word in PDF umwandeln",
+      "description": "Konvertieren Sie DOCX, DOC, DOTX auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "Word to PDF",
+      "source_description": "Convert DOCX, DOC, DOTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "excel-to-pdf": {
+      "title": "Excel in PDF umwandeln",
+      "description": "Konvertieren Sie XLSX, XLS, XLTX auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "Excel to PDF",
+      "source_description": "Convert XLSX, XLS, XLTX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "powerpoint-to-pdf": {
+      "title": "PowerPoint in PDF umwandeln",
+      "description": "Konvertieren Sie PPTX, PPT, PPS, POTX, PPSX auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "PowerPoint to PDF",
+      "source_description": "Convert PPTX, PPT, PPS, POTX, PPSX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odt-to-pdf": {
+      "title": "ODT in PDF umwandeln",
+      "description": "Konvertieren Sie ODT, OTT, FODT auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "ODT to PDF",
+      "source_description": "Convert ODT, OTT, FODT using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "ods-to-pdf": {
+      "title": "ODS in PDF umwandeln",
+      "description": "Konvertieren Sie ODS, OTS, FODS auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "ODS to PDF",
+      "source_description": "Convert ODS, OTS, FODS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odp-to-pdf": {
+      "title": "ODP in PDF umwandeln",
+      "description": "Konvertieren Sie ODP, OTP, FODP auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "ODP to PDF",
+      "source_description": "Convert ODP, OTP, FODP using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "odg-to-pdf": {
+      "title": "OpenDocument-Zeichnung in PDF umwandeln",
+      "description": "Konvertieren Sie ODG, OTG, FODG auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "OpenDocument drawing to PDF",
+      "source_description": "Convert ODG, OTG, FODG using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pages-to-pdf": {
+      "title": "Apple Pages in PDF umwandeln",
+      "description": "Konvertieren Sie PAGES auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen. Unterstützt ausschließlich moderne iWork-Dateien als einzelne ZIP-Pakete.",
+      "source_title": "Apple Pages to PDF",
+      "source_description": "Convert PAGES using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "numbers-to-pdf": {
+      "title": "Apple Numbers in PDF umwandeln",
+      "description": "Konvertieren Sie NUMBERS auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen. Unterstützt ausschließlich moderne iWork-Dateien als einzelne ZIP-Pakete.",
+      "source_title": "Apple Numbers to PDF",
+      "source_description": "Convert NUMBERS using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "keynote-to-pdf": {
+      "title": "Apple Keynote in PDF umwandeln",
+      "description": "Konvertieren Sie KEY auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen. Unterstützt ausschließlich moderne iWork-Dateien als einzelne ZIP-Pakete.",
+      "source_title": "Apple Keynote to PDF",
+      "source_description": "Convert KEY using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail. Supports flat modern iWork ZIP packages only."
+    },
+    "wpd-to-pdf": {
+      "title": "WordPerfect in PDF umwandeln",
+      "description": "Konvertieren Sie WPD auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "WordPerfect to PDF",
+      "source_description": "Convert WPD using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "pub-to-pdf": {
+      "title": "Publisher in PDF umwandeln",
+      "description": "Konvertieren Sie PUB auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "Publisher to PDF",
+      "source_description": "Convert PUB using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "vsd-to-pdf": {
+      "title": "Visio in PDF umwandeln",
+      "description": "Konvertieren Sie VSD, VSDX auf unserem isolierten Server. Maximal 20 MB. Prüfen Sie Schriftarten und Layout; komplexe oder nicht unterstützte Varianten können fehlschlagen.",
+      "source_title": "Visio to PDF",
+      "source_description": "Convert VSD, VSDX using our isolated server. Maximum 20 MB. Review fonts and layout; complex or unsupported variants may fail."
+    },
+    "rtf-to-pdf": {
+      "title": "RTF in PDF umwandeln",
+      "description": "Konvertieren Sie RTF mit LibreOffice auf unserem Server in PDF; Schriftarten und Layout können abweichen. Maximal 20 MB.",
+      "source_title": "RTF to PDF",
+      "source_description": "Convert RTF to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "csv-to-pdf": {
+      "title": "CSV in PDF umwandeln",
+      "description": "Konvertieren Sie CSV mit LibreOffice auf unserem Server in PDF; Schriftarten und Layout können abweichen. Maximal 20 MB.",
+      "source_title": "CSV to PDF",
+      "source_description": "Convert CSV to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "txt-to-pdf": {
+      "title": "Text in PDF umwandeln",
+      "description": "Konvertieren Sie TXT mit LibreOffice auf unserem Server in PDF; Schriftarten und Layout können abweichen. Maximal 20 MB.",
+      "source_title": "Text to PDF",
+      "source_description": "Convert TXT to PDF with LibreOffice on our server; font and layout differences may occur. Maximum 20 MB."
+    },
+    "jpg-to-pdf": {
+      "title": "JPG in PDF umwandeln",
+      "description": "Fassen Sie JPEG-Bilder in einem PDF-Dokument zusammen.",
+      "source_title": "JPG to PDF",
+      "source_description": "Combine JPEG images into a PDF document."
+    },
+    "png-to-pdf": {
+      "title": "PNG in PDF umwandeln",
+      "description": "Fassen Sie PNG-Bilder in einem PDF-Dokument zusammen.",
+      "source_title": "PNG to PDF",
+      "source_description": "Combine PNG images into a PDF document."
+    },
+    "webp-to-pdf": {
+      "title": "WebP in PDF umwandeln",
+      "description": "Konvertieren Sie WebP-Bilder in PDF, jeweils ein Bild pro Seite.",
+      "source_title": "WebP to PDF",
+      "source_description": "Convert WebP images to a PDF, one image per page."
+    },
+    "bmp-to-pdf": {
+      "title": "BMP in PDF umwandeln",
+      "description": "Konvertieren Sie BMP-Bilder in PDF, jeweils ein Bild pro Seite.",
+      "source_title": "BMP to PDF",
+      "source_description": "Convert BMP images to a PDF, one image per page."
+    },
+    "pdf-to-jpg": {
+      "title": "PDF in JPG umwandeln",
+      "description": "Rendern Sie PDF-Seiten als JPEG-Bilder in einem ZIP-Archiv.",
+      "source_title": "PDF to JPG",
+      "source_description": "Render PDF pages as JPEG images in a ZIP archive."
+    },
+    "pdf-to-png": {
+      "title": "PDF in PNG umwandeln",
+      "description": "Rendern Sie PDF-Seiten als PNG-Bilder in einem ZIP-Archiv.",
+      "source_title": "PDF to PNG",
+      "source_description": "Render PDF pages as PNG images in a ZIP archive."
+    },
+    "pdf-to-webp": {
+      "title": "PDF in WebP umwandeln",
+      "description": "Rendern Sie PDF-Seiten als WebP-Bilder in einem ZIP-Archiv.",
+      "source_title": "PDF to WebP",
+      "source_description": "Render pages to WebP images in a ZIP file."
+    },
+    "pdf-to-bmp": {
+      "title": "PDF in BMP umwandeln",
+      "description": "Rendern Sie PDF-Seiten als unkomprimierte 24-Bit-BMP-Bilder in einem ZIP-Archiv.",
+      "source_title": "PDF to BMP",
+      "source_description": "Render pages as uncompressed 24-bit BMP images in a ZIP archive."
+    },
+    "epub-to-pdf": {
+      "title": "EPUB in PDF umwandeln",
+      "description": "Konvertieren Sie EPUB-Bücher mit Kapitellayout und Bildern in PDF.",
+      "source_title": "EPUB to PDF",
+      "source_description": "Convert EPUB books to PDF with chapter layout and images."
+    },
+    "fb2-to-pdf": {
+      "title": "FB2 in PDF umwandeln",
+      "description": "Konvertieren Sie FictionBook-Bücher in PDF.",
+      "source_title": "FB2 to PDF",
+      "source_description": "Convert FictionBook books to PDF."
+    },
+    "mobi-to-pdf": {
+      "title": "MOBI in PDF umwandeln",
+      "description": "Konvertieren Sie unterstützte DRM-freie MOBI-Bücher in PDF.",
+      "source_title": "MOBI to PDF",
+      "source_description": "Convert supported DRM-free MOBI books to PDF."
+    },
+    "xps-to-pdf": {
+      "title": "XPS in PDF umwandeln",
+      "description": "Konvertieren Sie XPS- und OpenXPS-Dokumente in PDF.",
+      "source_title": "XPS to PDF",
+      "source_description": "Convert XPS and OpenXPS documents to PDF."
+    },
+    "heic-to-pdf": {
+      "title": "HEIC in PDF umwandeln",
+      "description": "Konvertieren Sie HEIC- und HEIF-Bilder über den isolierten Konvertierungsdienst in PDF.",
+      "source_title": "HEIC to PDF",
+      "source_description": "Convert HEIC and HEIF images to PDF on the isolated converter."
+    },
+    "image-to-pdf": {
+      "title": "Bilder in PDF umwandeln",
+      "description": "Fassen Sie JPEG- und PNG-Bilder in einer PDF-Datei zusammen.",
+      "source_title": "Image to PDF",
+      "source_description": "Combine JPEG and PNG images into one PDF."
+    },
+    "font-to-outline": {
+      "title": "Text in Pfade umwandeln",
+      "description": "Erstellen Sie PDF-Text als Vektorpfade neu. Textsuche, Links und Formulare können verloren gehen.",
+      "source_title": "Font to outline",
+      "source_description": "Rebuild PDF text as vector outlines. Text search, links and forms may be lost."
+    },
+    "pdf-to-svg": {
+      "title": "PDF in SVG umwandeln",
+      "description": "Exportieren Sie jede PDF-Seite als SVG in einem ZIP-Archiv und behalten Sie Vektorpfade soweit möglich bei.",
+      "source_title": "PDF to SVG",
+      "source_description": "Export each PDF page as an SVG in a ZIP archive, retaining vector paths where possible."
+    },
+    "wps-to-pdf": {
+      "title": "Works in PDF umwandeln",
+      "description": "Konvertieren Sie unterstützte Microsoft Works-Dokumente auf unserem isolierten Server.",
+      "source_title": "Works to PDF",
+      "source_description": "Convert supported Microsoft Works word processor documents on our isolated server."
+    },
+    "email-to-pdf": {
+      "title": "E-Mails in PDF umwandeln",
+      "description": "Konvertieren Sie Nachrichtentexte und Kopfzeilen aus EML und MSG in PDF. Wählen Sie das Papierformat sowie optional CC/BCC und die Anlagenliste.",
+      "source_title": "Email to PDF",
+      "source_description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list."
+    },
+    "merge-pdf": {
+      "title": "PDF zusammenführen",
+      "description": "Führen Sie mehrere PDF-Dateien in der gewünschten Reihenfolge zusammen.",
+      "source_title": "Merge PDF",
+      "source_description": "Combine multiple PDF files in your chosen order."
+    },
+    "split-pdf": {
+      "title": "PDF teilen",
+      "description": "Teilen Sie jede Seite in eine separate PDF-Datei in einem ZIP-Archiv auf.",
+      "source_title": "Split PDF",
+      "source_description": "Split every page into a separate PDF, delivered in a ZIP."
+    },
+    "extract-pages": {
+      "title": "Seiten extrahieren",
+      "description": "Erstellen Sie eine neue PDF-Datei aus ausgewählten Seiten oder Seitenbereichen.",
+      "source_title": "Extract pages",
+      "source_description": "Create a new PDF from selected pages or ranges."
+    },
+    "delete-pages": {
+      "title": "Seiten löschen",
+      "description": "Entfernen Sie ausgewählte Seiten aus einer PDF-Datei.",
+      "source_title": "Delete pages",
+      "source_description": "Remove selected pages from a PDF."
+    },
+    "organize-pdf": {
+      "title": "Seiten neu anordnen",
+      "description": "Erstellen Sie eine PDF-Datei in der angegebenen Seitenreihenfolge.",
+      "source_title": "Reorder pages",
+      "source_description": "Create a PDF in the page order you specify."
+    },
+    "reverse-pages": {
+      "title": "Seitenreihenfolge umkehren",
+      "description": "Kehren Sie die Reihenfolge aller Seiten einer PDF-Datei um.",
+      "source_title": "Reverse pages",
+      "source_description": "Reverse the order of all pages in a PDF."
+    },
+    "rotate-pdf": {
+      "title": "PDF drehen",
+      "description": "Drehen Sie Seiten um 90, 180 oder 270 Grad.",
+      "source_title": "Rotate PDF",
+      "source_description": "Rotate pages by 90, 180 or 270 degrees."
+    },
+    "add-blank-page": {
+      "title": "Leere Seite hinzufügen",
+      "description": "Fügen Sie am Ende eine leere Seite in der Größe der letzten Seite hinzu.",
+      "source_title": "Add blank page",
+      "source_description": "Append a blank page matching the last page size."
+    },
+    "page-numbers": {
+      "title": "Seitenzahlen",
+      "description": "Fügen Sie mittig am unteren Rand jeder Seite Seitenzahlen hinzu.",
+      "source_title": "Page numbers",
+      "source_description": "Add centered page numbers at the bottom of each page."
+    },
+    "alternate-merge": {
+      "title": "PDF abwechselnd zusammenführen",
+      "description": "Führen Sie Seiten aus zwei oder mehr PDF-Dateien abwechselnd zusammen und behalten Sie übrige Seiten bei.",
+      "source_title": "Interleave PDFs",
+      "source_description": "Interleave pages from two or more PDFs in order, keeping remaining pages."
+    },
+    "crop-pdf": {
+      "title": "PDF-Ränder zuschneiden",
+      "description": "Passen Sie den sichtbaren Seitenrahmen jeder Seite an. Ausgeblendete Inhalte bleiben erhalten; dies ist keine Schwärzung.",
+      "source_title": "Crop PDF margins",
+      "source_description": "Adjust the visible crop box on each page. Hidden content remains; this is not redaction."
+    },
+    "n-up-pdf": {
+      "title": "Mehrere PDF-Seiten pro Blatt",
+      "description": "Ordnen Sie 2 oder 4 Seiten pro Blatt an. Interaktive Formulare und Anmerkungen bleiben nicht erhalten.",
+      "source_title": "N-up PDF",
+      "source_description": "Arrange 2 or 4 pages per sheet. Interactive forms and annotations are not retained."
+    },
+    "fix-page-size": {
+      "title": "PDF-Seitengröße ändern",
+      "description": "Passen Sie Seiteninhalte unter Beibehaltung des Seitenverhältnisses an A4, Letter oder A3 an. Formulare und Anmerkungen bleiben nicht erhalten.",
+      "source_title": "Resize PDF pages",
+      "source_description": "Fit page content to A4, Letter or A3, preserving aspect ratio. Forms and annotations are not retained."
+    },
+    "rotate-custom": {
+      "title": "PDF frei drehen",
+      "description": "Drehen Sie Seiteninhalte um einen beliebigen Winkel und passen Sie sie an eine neue Seite an. Formulare und Anmerkungen bleiben nicht erhalten.",
+      "source_title": "Rotate PDF by custom angle",
+      "source_description": "Rotate page content by an arbitrary angle and fit to a new page. Forms and annotations are not retained."
+    },
+    "divide-pages": {
+      "title": "PDF-Seiten halbieren",
+      "description": "Teilen Sie jede Seite horizontal oder vertikal in zwei Hälften. Abgeschnittene Quellinhalte können weiterhin extrahierbar sein.",
+      "source_title": "Divide PDF pages",
+      "source_description": "Split each page into two halves, horizontally or vertically. Clipped source content may remain extractable."
+    },
+    "pdf-booklet": {
+      "title": "PDF-Broschüre ausschießen",
+      "description": "Ordnen Sie Seiten für eine geheftete Broschüre auf A4-Querformatblättern an.",
+      "source_title": "PDF booklet imposition",
+      "source_description": "Arrange pages in saddle-stitch booklet order on A4 landscape sheets."
+    },
+    "bates-numbering": {
+      "title": "Bates-Nummerierung",
+      "description": "Fügen Sie fortlaufende Dokumentnummern mit optionalem Präfix und führenden Nullen hinzu.",
+      "source_title": "Bates numbering",
+      "source_description": "Add sequential document numbers with an optional prefix and zero padding."
+    },
+    "combine-single-page": {
+      "title": "PDF zu einer langen Seite verbinden",
+      "description": "Stapeln Sie PDF-Seiten vertikal zu einer einzigen Seite. Formulare und Anmerkungen bleiben nicht erhalten.",
+      "source_title": "Combine PDF into one long page",
+      "source_description": "Stack PDF pages vertically into a single page. Forms and annotations are not preserved."
+    },
+    "remove-blank-pages": {
+      "title": "Visuell leere PDF-Seiten entfernen",
+      "description": "Entfernen Sie weiß gerenderte Seiten ohne extrahierten Text oder Anmerkungen. Verborgene Inhalte können vorhanden sein; behalten Sie das Original und prüfen Sie das Ergebnis.",
+      "source_title": "Remove visually blank PDF pages",
+      "source_description": "Remove rendered white pages without extracted text or annotations. Hidden content may exist; keep the original and review the result."
+    },
+    "page-labels": {
+      "title": "PDF-Seitenbeschriftungen festlegen",
+      "description": "Ersetzen Sie logische Seitenbeschriftungen durch einen Nummerierungsstil, ein Präfix und eine Startnummer. Sichtbare Seiteninhalte ändern sich nicht.",
+      "source_title": "Set PDF page labels",
+      "source_description": "Replace logical PDF page labels with a numbering style, prefix and start number. Visible page content does not change."
+    },
+    "pdf-to-text": {
+      "title": "PDF in Text umwandeln",
+      "description": "Extrahieren Sie eingebetteten Text; gescannte Seiten benötigen OCR.",
+      "source_title": "PDF to Text",
+      "source_description": "Extract embedded text; scanned pages require OCR."
+    },
+    "prepare-pdf-for-ai": {
+      "title": "PDF in KI-JSON umwandeln",
+      "description": "Exportieren Sie Seitentext und Seitennummern als strukturiertes JSON für KI-Workflows.",
+      "source_title": "PDF to AI JSON",
+      "source_description": "Export page text and page numbers as structured JSON for AI workflows."
+    },
+    "edit-metadata": {
+      "title": "Metadaten bearbeiten",
+      "description": "Bearbeiten Sie PDF-Titel, Autor, Thema und Schlüsselwörter.",
+      "source_title": "Edit metadata",
+      "source_description": "Edit PDF title, author, subject and keywords."
+    },
+    "view-metadata": {
+      "title": "Metadaten anzeigen",
+      "description": "Prüfen Sie gängige Dokumentmetadaten und die Seitenanzahl.",
+      "source_title": "View metadata",
+      "source_description": "Inspect common document metadata and page count."
+    },
+    "page-dimensions": {
+      "title": "Seitenabmessungen",
+      "description": "Exportieren Sie Seitengrößen in Punkt und Millimeter.",
+      "source_title": "Page dimensions",
+      "source_description": "Export page sizes in points and millimeters."
+    },
+    "flatten-pdf": {
+      "title": "PDF-Formulare statisch machen",
+      "description": "Wandeln Sie interaktive PDF-Formularfelder in statische Seiteninhalte um.",
+      "source_title": "Flatten forms",
+      "source_description": "Turn interactive PDF form fields into static page content."
+    },
+    "pdf-to-zip": {
+      "title": "PDF in ZIP verpacken",
+      "description": "Packen Sie PDF-Dateien unverändert in ein ZIP-Archiv. Doppelte Dateinamen werden eindeutig gemacht.",
+      "source_title": "Package PDFs as ZIP",
+      "source_description": "Package PDF files into a ZIP without modifying their bytes. Duplicate names are disambiguated."
+    },
+    "rasterize-pdf": {
+      "title": "PDF rasterisieren",
+      "description": "Rendern Sie jede Seite als Bild in einer PDF-Datei; durchsuchbarer Text und interaktive Formulare bleiben nicht erhalten.",
+      "source_title": "Rasterize PDF",
+      "source_description": "Render each page into an image-based PDF; searchable text and interactive forms are not preserved."
+    },
+    "add-watermark": {
+      "title": "Textwasserzeichen",
+      "description": "Überlagern Sie Wasserzeichentext in vom Browser unterstützten Schriftsystemen. Das hinzugefügte Wasserzeichen ist ein Bild.",
+      "source_title": "Text watermark",
+      "source_description": "Overlay watermark text in browser-supported scripts. Added watermark is an image."
+    },
+    "compress-pdf": {
+      "title": "PDF komprimieren",
+      "description": "Optimieren Sie die PDF-Struktur oder nutzen Sie verlustbehaftete Bildkomprimierung. Der Bildmodus entfernt durchsuchbaren Text und Formulare.",
+      "source_title": "Compress PDF",
+      "source_description": "Optimize PDF structure or use lossy image compression; image mode removes searchable text and forms."
+    },
+    "pdf-to-docx": {
+      "title": "PDF in Word umwandeln",
+      "description": "Erstellen Sie DOCX mit annähernd bearbeitbarem Textlayout, reinem Text oder Bildseiten. Komplexe Layouts, Originalschriften und bearbeitbare Grafiken werden nicht rekonstruiert. Keine OCR.",
+      "source_title": "PDF to Word",
+      "source_description": "Create a DOCX with approximate editable text layout, plain text, or visual image pages. Complex layouts, original fonts and editable graphics are not reconstructed. No OCR."
+    },
+    "header-footer": {
+      "title": "Kopf- und Fußzeile hinzufügen",
+      "description": "Überlagern Sie mehrsprachigen Kopf- und Fußzeilentext mit Browserschriften. Der Text wird als Bild gerendert.",
+      "source_title": "Add header and footer",
+      "source_description": "Overlay multilingual header and footer text using browser fonts. Text is rendered as an image."
+    },
+    "remove-metadata": {
+      "title": "Dokumentmetadaten entfernen",
+      "description": "Entfernen Sie das Dokumentinformationswörterbuch und die XMP-Metadaten des Katalogs. Keine vollständige Datenschutzbereinigung.",
+      "source_title": "Remove document metadata",
+      "source_description": "Remove the document information dictionary and catalog XMP metadata. Not a complete privacy sanitizer."
+    },
+    "remove-annotations": {
+      "title": "PDF-Anmerkungen entfernen",
+      "description": "Entfernen Sie Seitenanmerkungen außer Formular-Widgets, einschließlich Kommentaren und Links. Formular-Widgets bleiben erhalten. Keine sichere Schwärzung.",
+      "source_title": "Remove PDF annotations",
+      "source_description": "Remove non-widget page annotations, including comments and links; retain form widgets. Not a secure redaction tool."
+    },
+    "encrypt-pdf": {
+      "title": "PDF mit Passwort schützen",
+      "description": "Verschlüsseln Sie PDF mit AES-256 und getrennten Benutzer- und Eigentümerpasswörtern.",
+      "source_title": "Protect PDF with password",
+      "source_description": "Encrypt PDF with AES-256 using distinct user and owner passwords."
+    },
+    "decrypt-pdf": {
+      "title": "PDF mit Passwort entsperren",
+      "description": "Entfernen Sie die Verschlüsselung einer autorisierten PDF-Datei mit dem richtigen Passwort.",
+      "source_title": "Unlock PDF with password",
+      "source_description": "Remove encryption from an authorized PDF using the correct password."
+    },
+    "linearize-pdf": {
+      "title": "PDF für das Web optimieren",
+      "description": "Linearisieren Sie PDF für progressives Laden. Die Dateigröße kann steigen.",
+      "source_title": "Optimize PDF for web",
+      "source_description": "Linearize a PDF for progressive loading; file size may increase."
+    },
+    "repair-pdf": {
+      "title": "PDF-Struktur reparieren",
+      "description": "Versuchen Sie, die PDF-Struktur wiederherzustellen. Stark beschädigte Dateien sind möglicherweise nicht wiederherstellbar.",
+      "source_title": "Repair PDF structure",
+      "source_description": "Attempt PDF structural recovery; severely damaged files may not be recoverable."
+    },
+    "ocr-pdf": {
+      "title": "Gescannte PDF in Text (OCR)",
+      "description": "Erkennen Sie Text auf gescannten PDF-Seiten und exportieren Sie ihn. Es entsteht keine durchsuchbare PDF.",
+      "source_title": "Scanned PDF to text (OCR)",
+      "source_description": "Recognize scanned PDF pages and export text. Does not create searchable PDFs."
+    },
+    "image-to-text": {
+      "title": "Bild in Text (OCR)",
+      "description": "Erkennen Sie Text in JPG und PNG mit lokalen OCR-Modellen.",
+      "source_title": "Image to text (OCR)",
+      "source_description": "Recognize text in JPG and PNG using local OCR models."
+    },
+    "searchable-pdf": {
+      "title": "Gescannte PDF durchsuchbar machen",
+      "description": "Erstellen Sie gescannte PDF-Seiten mit OCR-Textebenen neu. Formulare, Unterschriften und Vektorinhalte können sich ändern.",
+      "source_title": "Make scanned PDF searchable",
+      "source_description": "Rebuild scanned PDF pages with OCR text layers. Forms, signatures and vector content may change."
+    },
+    "image-to-searchable-pdf": {
+      "title": "Bild in durchsuchbare PDF",
+      "description": "Konvertieren Sie JPG oder PNG in PDF mit durchsuchbarer OCR-Textebene.",
+      "source_title": "Image to searchable PDF",
+      "source_description": "Convert JPG or PNG into a PDF with a searchable OCR text layer."
+    },
+    "pdf-to-csv": {
+      "title": "PDF-Tabellen in CSV",
+      "description": "Extrahieren Sie ausgerichtete Textzeilen aus textbasierten PDFs. Keine OCR oder Rekonstruktion verbundener Zellen. Prüfen Sie alle Ergebnisse. Formelähnliche Werte werden zum Schutz von Tabellenkalkulationen maskiert.",
+      "source_title": "PDF tables to CSV",
+      "source_description": "Extract aligned text rows from text-based PDFs. No OCR or merged-cell reconstruction. Review all results. Formula-like values are escaped for spreadsheet safety."
+    },
+    "pdf-to-excel": {
+      "title": "PDF-Tabellen in Excel",
+      "description": "Exportieren Sie ausgerichtete Textzeilen in bearbeitbare XLSX-Arbeitsblätter. Werte sind Text, keine Formeln. Originalformatierung und komplexe Tabellen werden nicht rekonstruiert. Prüfen Sie die Ausgabe.",
+      "source_title": "PDF tables to Excel",
+      "source_description": "Export aligned text rows into editable XLSX worksheets. Values are text, not formulas; original styling and complex tables are not reconstructed. Review the output."
+    },
+    "edit-pdf": {
+      "title": "Text zu PDF hinzufügen",
+      "description": "Platzieren Sie mehrere Textüberlagerungen auf Seiten, passen Sie Position, Größe und Farbe an, prüfen Sie die Vorschau und exportieren Sie alle Einträge zusammen. Vorhandener Text wird nicht ersetzt.",
+      "source_title": "Add text to PDF",
+      "source_description": "Place multiple text overlays across pages, adjust position, size and color, preview queued additions and export them together. Existing PDF text is not replaced."
+    },
+    "sign-pdf": {
+      "title": "Sichtbare Unterschrift hinzufügen",
+      "description": "Tippen oder zeichnen Sie eine Unterschrift oder laden Sie ein Unterschriftsbild hoch und platzieren Sie es auf einer PDF-Seite. Keine zertifikatbasierte digitale Signatur.",
+      "source_title": "Add a visible signature",
+      "source_description": "Type, draw or upload a signature image and place it on a PDF page. This is a visible signature, not a certificate-based digital signature."
+    },
+    "add-stamps": {
+      "title": "PDF-Stempel hinzufügen",
+      "description": "Platzieren Sie einen sichtbaren benutzerdefinierten Stempel auf einer ausgewählten Seite.",
+      "source_title": "Add PDF stamps",
+      "source_description": "Place a visible custom stamp on a selected page."
+    },
+    "form-creator": {
+      "title": "PDF-Formularfelder erstellen",
+      "description": "Fügen Sie Text- und Kontrollkästchenfelder anhand von Seitenkoordinaten hinzu.",
+      "source_title": "Create PDF form fields",
+      "source_description": "Add text and checkbox fields using page coordinates."
+    },
+    "form-filler": {
+      "title": "PDF-Formulare ausfüllen",
+      "description": "Lesen und befüllen Sie vorhandene AcroForm-Felder. XFA und komplexe dynamische Formulare werden nicht unterstützt.",
+      "source_title": "Fill PDF forms",
+      "source_description": "Read and fill existing AcroForm fields. XFA and complex dynamic forms are not supported."
+    },
+    "add-attachments": {
+      "title": "Dateien an PDF anhängen",
+      "description": "Wählen Sie zuerst die PDF-Datei und dann die einzubettenden Anhänge.",
+      "source_title": "Attach files to PDF",
+      "source_description": "Choose the PDF first, then files to embed as attachments."
+    },
+    "extract-attachments": {
+      "title": "PDF-Anhänge extrahieren",
+      "description": "Laden Sie eingebettete Dokumentanhänge als ZIP herunter.",
+      "source_title": "Extract PDF attachments",
+      "source_description": "Download embedded document attachments in a ZIP file."
+    },
+    "bookmark": {
+      "title": "PDF-Lesezeichen erstellen",
+      "description": "Erstellen Sie Lesezeichen der obersten Ebene in einer PDF ohne vorhandene Gliederung.",
+      "source_title": "Create PDF bookmarks",
+      "source_description": "Create top-level bookmarks in a PDF without an existing outline."
+    },
+    "pdf-to-json": {
+      "title": "PDF-Text und Koordinaten in JSON",
+      "description": "Exportieren Sie Seitenabmessungen und Positionen eingebetteten Textes als strukturiertes JSON. Keine OCR.",
+      "source_title": "PDF text and coordinates to JSON",
+      "source_description": "Export page dimensions and embedded text positions as structured JSON. No OCR."
+    },
+    "pdf-to-markdown": {
+      "title": "PDF-Text in Markdown",
+      "description": "Exportieren Sie eingebetteten Text mit Seitenabschnitten und maskierten Markdown-Zeichen. Keine Rekonstruktion von Layout oder Überschriften.",
+      "source_title": "PDF text to Markdown",
+      "source_description": "Export embedded text with page sections and escaped Markdown characters. No layout or heading reconstruction."
+    },
+    "extract-images": {
+      "title": "Eingebettete PDF-Bilder extrahieren",
+      "description": "Exportieren Sie unterstützte dekodierte Rasterbilder als PNG. Vektorobjekte und komplexe Bildmasken sind nicht enthalten.",
+      "source_title": "Extract embedded PDF images",
+      "source_description": "Export supported decoded raster images as PNG files. Vector objects and complex image masks are not included."
+    },
+    "pdf-to-tiff": {
+      "title": "PDF in TIFF",
+      "description": "Rendern Sie jede PDF-Seite als unkomprimiertes RGB-TIFF in einem ZIP-Archiv.",
+      "source_title": "PDF to TIFF",
+      "source_description": "Render each PDF page to an uncompressed RGB TIFF in a ZIP archive."
+    },
+    "invert-colors": {
+      "title": "PDF-Farben umkehren",
+      "description": "Invertieren Sie die Farben gerenderter Seiten. Bildbasierte Ausgabe ohne bearbeitbaren Text, Formulare oder Signaturen.",
+      "source_title": "Invert PDF colors",
+      "source_description": "Invert the colors of rendered pages. Output is image-based, without editable text, forms or signatures."
+    },
+    "pdf-to-greyscale": {
+      "title": "PDF in Graustufen",
+      "description": "Konvertieren Sie gerenderte Seiten in eine bildbasierte Graustufen-PDF.",
+      "source_title": "PDF to grayscale",
+      "source_description": "Convert rendered pages to grayscale image-based PDF."
+    },
+    "adjust-colors": {
+      "title": "PDF-Helligkeit und Kontrast anpassen",
+      "description": "Passen Sie Helligkeit und Kontrast gerenderter Seiten an. Die Ausgabe ist bildbasiert.",
+      "source_title": "Adjust PDF brightness and contrast",
+      "source_description": "Adjust brightness and contrast of rendered pages. Output is image-based."
+    },
+    "posterize-pdf": {
+      "title": "PDF-Farbstufen reduzieren",
+      "description": "Reduzieren Sie die gerenderten RGB-Farbstufen für eine bildbasierte PDF.",
+      "source_title": "Reduce PDF color levels",
+      "source_description": "Reduce rendered RGB color levels to produce an image-based PDF."
+    },
+    "scanner-effect": {
+      "title": "Monochromer PDF-Scan-Effekt",
+      "description": "Konvertieren Sie gerenderte Seiten in kontrastreiche monochrome Bilder. Keine künstlichen Markierungen oder Siegel.",
+      "source_title": "PDF monochrome scan effect",
+      "source_description": "Convert rendered pages to high-contrast monochrome images. No artificial marks or seals are added."
+    },
+    "compare-pdfs": {
+      "title": "PDF-Seiten visuell vergleichen",
+      "description": "Vergleichen Sie zwei PDFs und laden Sie einen Bericht mit markierten geänderten Pixeln herunter. Kein semantischer oder Signaturvergleich.",
+      "source_title": "Compare PDF pages visually",
+      "source_description": "Compare two PDFs and download a report with highlighted changed pixels. Not a semantic or signature comparison."
+    },
+    "background-color": {
+      "title": "PDF-Hintergrundfarbe hinzufügen",
+      "description": "Platzieren Sie eine Farbe hinter unbemalten Seitenbereichen. Deckende Hintergründe bleiben erhalten. Formulare und Anmerkungen werden nicht übernommen.",
+      "source_title": "Add PDF background color",
+      "source_description": "Place a color behind unpainted page areas. Existing opaque backgrounds remain. Forms and annotations are not retained."
+    },
+    "add-image-to-pdf": {
+      "title": "Bild zu PDF hinzufügen",
+      "description": "Wählen Sie zuerst die PDF und danach ein JPG oder PNG. Platzieren Sie das Bild auf einer Seite.",
+      "source_title": "Add an image to PDF",
+      "source_description": "Choose the PDF first and one JPG or PNG second, then place the image on a page."
+    },
+    "tiff-to-pdf": {
+      "title": "TIFF in PDF (Basisformate)",
+      "description": "Konvertieren Sie unkomprimierte oder PackBits-kodierte 8-Bit-Graustufen/RGB-TIFF-Seiten. Andere Kodierungen und gedrehte TIFFs werden nicht unterstützt.",
+      "source_title": "TIFF to PDF (baseline)",
+      "source_description": "Convert 8-bit uncompressed or PackBits grayscale/RGB TIFF pages. Other encodings and rotated TIFF are not supported."
+    },
+    "svg-to-pdf": {
+      "title": "Statisches SVG in PDF",
+      "description": "Rasterisieren Sie eigenständige SVG-Formen und Texte. Externe Ressourcen, Skripte, CSS und nicht unterstützte Elemente werden abgelehnt.",
+      "source_title": "Static SVG to PDF",
+      "source_description": "Rasterize self-contained SVG shapes and text. External resources, scripts, CSS and unsupported elements are rejected."
+    },
+    "cbz-to-pdf": {
+      "title": "CBZ-Comic in PDF",
+      "description": "Konvertieren Sie bis zu 50 JPG-, PNG- oder WebP-Bilder aus einem CBZ-Archiv in natürlicher Dateinamensreihenfolge.",
+      "source_title": "CBZ comic to PDF",
+      "source_description": "Convert up to 50 JPG, PNG or WebP images in a CBZ archive in natural filename order."
+    },
+    "gif-to-pdf": {
+      "title": "GIF in PDF (erstes Bild)",
+      "description": "Erstellen Sie eine PDF aus dem ersten dekodierten GIF-Bild. Animationen bleiben nicht erhalten.",
+      "source_title": "GIF to PDF (first frame)",
+      "source_description": "Create a PDF from the first decoded frame of a GIF. Animation is not preserved."
+    },
+    "avif-to-pdf": {
+      "title": "AVIF in PDF",
+      "description": "Konvertieren Sie ein AVIF-Bild mit dem Browserdecoder. Browserunterstützung erforderlich.",
+      "source_title": "AVIF to PDF",
+      "source_description": "Convert an AVIF image using your browser decoder. Browser support is required."
+    },
+    "json-to-pdf": {
+      "title": "JSON-Quelle zu PDF",
+      "description": "JSON-Quelle ohne Änderung numerischer Literale formatieren und anschließend auf unserem Server in PDF konvertieren. Nur UTF-8; max. 2 MB.",
+      "source_title": "JSON source to PDF",
+      "source_description": "Format JSON source without changing numeric literals, then convert to PDF on our server. UTF-8 only; max 2 MB."
+    },
+    "xml-to-pdf": {
+      "title": "XML-Quelle zu PDF",
+      "description": "Validierte XML-Quelle als PDF auf unserem Server ausgeben. DTD und externe Entitäten werden abgelehnt. Nur UTF-8; max. 2 MB.",
+      "source_title": "XML source to PDF",
+      "source_description": "Print validated XML source as a PDF on our server. DTD and external entities are rejected. UTF-8 only; max 2 MB."
+    },
+    "markdown-to-pdf": {
+      "title": "Markdown zu PDF (einfache Formatierung)",
+      "description": "Überschriften, Listen, Absätze und Codeblöcke über unseren Server konvertieren. Andere Markdown-Syntax bleibt unverändert; keine Remotebilder. UTF-8, max. 2 MB.",
+      "source_title": "Markdown to PDF (basic formatting)",
+      "source_description": "Convert headings, lists, paragraphs and code blocks via our server. Other Markdown syntax stays literal; no remote images. UTF-8, max 2 MB."
+    },
+    "pdf-to-pptx": {
+      "title": "PDF zu PowerPoint (Bildfolien)",
+      "description": "PDF-Seiten als Bildfolien in einer echten PPTX exportieren. Text und einzelne Objekte sind nicht bearbeitbar.",
+      "source_title": "PDF to PowerPoint (image slides)",
+      "source_description": "Export PDF pages as image slides in a real PPTX. Text and individual objects are not editable."
+    },
+    "table-of-contents": {
+      "title": "Klickbares PDF-Inhaltsverzeichnis einfügen",
+      "description": "Inhaltsverzeichnisseiten am Anfang des Dokuments mit Links zu den Originalseiten einfügen. Eintragstitel unterstützen lateinisches ASCII.",
+      "source_title": "Insert clickable PDF contents",
+      "source_description": "Insert front-of-document contents pages with links to original pages. Entry titles support Latin ASCII."
+    },
+    "pdf-form-export": {
+      "title": "PDF-Formularwerte exportieren",
+      "description": "Vorhandene AcroForm-Feldnamen, unterstützte Werte und Optionen als JSON exportieren.",
+      "source_title": "Export PDF form values",
+      "source_description": "Export existing AcroForm field names, supported values and options as JSON."
+    },
+    "remove-attachments": {
+      "title": "Benannte PDF-Anhänge entfernen",
+      "description": "Index der im Dokument benannten Anhänge entfernen. Eingebettete Datenströme und andere zugehörige Dateien verbleiben möglicherweise; keine sichere Löschung.",
+      "source_title": "Detach named PDF attachments",
+      "source_description": "Remove the document named-attachment index. Embedded streams and other associated files may remain; not secure deletion."
+    },
+    "pdf-structure-check": {
+      "title": "PDF-Struktur prüfen",
+      "description": "QPDF-Strukturprüfungen ausführen und einen Diagnosebericht herunterladen. Dies ist kein Malware- oder Signaturprüfdienst.",
+      "source_title": "Check PDF structure",
+      "source_description": "Run QPDF structural checks and download a diagnostic report. This is not a malware or signature verification service."
+    },
+    "redact-pdf": {
+      "title": "PDF-Bereiche schwärzen (Raster-Neugenerierung)",
+      "description": "Rechtecke über sensible Inhalte zeichnen und alle Seiten als Bilder neu generieren. Ursprüngliche Textebenen, Anhänge, Formulare und Signaturen werden nicht beibehalten. Jede exportierte Seite vor der Weitergabe überprüfen.",
+      "source_title": "Redact PDF regions (raster rebuild)",
+      "source_description": "Draw rectangles over sensitive content and rebuild all pages as images. Original text layers, attachments, forms and signatures are not retained. Review every exported page before sharing."
+    },
+    "deskew-pdf": {
+      "title": "Scanntes PDF ausrichten",
+      "description": "Geringe Textzeilenneigung automatisch erkennen oder einen Korrekturwinkel eingeben, dann Bildseiten neu erstellen. Schwache automatische Schätzungen werden übersprungen.",
+      "source_title": "Deskew scanned PDF",
+      "source_description": "Estimate small text-line tilt or enter a correction angle, then rebuild image pages. Weak automatic estimates are skipped."
+    },
+    "change-permissions": {
+      "title": "PDF-Nutzungsrechte festlegen",
+      "description": "AES-256 sowie Berechtigungsflags für Drucken, Bearbeiten und Extrahieren auf ein unverschlüsseltes PDF anwenden. Die Durchsetzung hängt vom PDF-Reader ab.",
+      "source_title": "Set PDF usage permissions",
+      "source_description": "Apply AES-256 and printing, editing and extraction permission flags to an unencrypted PDF. Enforcement depends on the PDF reader."
+    },
+    "edit-attachments": {
+      "title": "PDF-Anhänge selektiv entfernen",
+      "description": "Benannte eingebettete Anhänge auflisten und ausgewählte Einträge mit QPDF entfernen. Zugeordnete Datenströme verbleiben möglicherweise; keine sichere Löschung.",
+      "source_title": "Selectively remove PDF attachments",
+      "source_description": "List named embedded attachments and remove selected entries with QPDF. Associated streams may remain; not secure erasure."
+    },
+    "pdf-to-pdfa": {
+      "title": "PDF in PDF/A konvertieren",
+      "description": "Auf unserem isolierten Server in das ausgewählte PDF/A-Profil konvertieren und vor dem Download erneut validieren. Das Original behalten. Max. 20 MB.",
+      "source_title": "Convert PDF to PDF/A",
+      "source_description": "Convert to the selected PDF/A profile on our isolated server and revalidate before download. Keep the original. Max 20 MB."
+    },
+    "validate-pdfa": {
+      "title": "PDF/A validieren",
+      "description": "Ein PDF auf unseren isolierten Server hochladen, um das ausgewählte PDF/A-Profil zu überprüfen. Keine unabhängige Zertifizierung. Max. 20 MB.",
+      "source_title": "Validate PDF/A",
+      "source_description": "Upload a PDF to our isolated server to check the selected PDF/A profile. Not independent certification. Max 20 MB."
+    },
+    "pdfua-remediate": {
+      "title": "PDF barrierefrei machen (PDF/UA)",
+      "description": "Ein PDF in Richtung PDF/UA-1 oder PDF/UA-2 nachbessern und anschließend das Ergebnis validieren. Automatisiertes Tagging kann keine präzisen Bildbeschreibungen erfinden oder Barrierefreiheit garantieren; Download nur, wenn die Engine die Konformität bestätigt.",
+      "source_title": "Make PDF accessible (PDF/UA)",
+      "source_description": "Remediate a PDF toward PDF/UA-1 or PDF/UA-2, then validate the result. Automated tagging cannot invent accurate image descriptions or guarantee accessibility; download only when the engine confirms compliance."
+    },
+    "validate-pdfua": {
+      "title": "PDF-Barrierefreiheit validieren (PDF/UA)",
+      "description": "Ein PDF anhand von PDF/UA-1 oder PDF/UA-2 überprüfen und einen detaillierten Bericht herunterladen. Automatisierte Validierung ist eine technische Prüfung, kein Ersatz für eine menschliche Überprüfung der Barrierefreiheit.",
+      "source_title": "Validate PDF accessibility (PDF/UA)",
+      "source_description": "Check a PDF against PDF/UA-1 or PDF/UA-2 and download a detailed report. Automated validation is a technical check, not a substitute for human accessibility review."
+    },
+    "validate-facturx": {
+      "title": "Factur-X-E-Rechnungs-PDF validieren",
+      "description": "Ein Factur-X-Hybridrechnungs-PDF validieren, einschließlich seiner PDF/A-3b-Archivierungsregeln und eingebetteter XML-Rechnungsdaten. Dies überprüft das Dokumentenformat, nicht die steuerliche Anerkennung oder Rechnungsauthentizität.",
+      "source_title": "Validate Factur-X e-invoice PDF",
+      "source_description": "Validate a Factur-X hybrid invoice PDF, including its PDF/A-3b archival rules and embedded XML invoice data. This checks the document format, not tax acceptance or invoice authenticity."
+    },
+    "extract-tables": {
+      "title": "PDF-Tabellen extrahieren",
+      "description": "Ausgerichtete textbasierte Zeilen in CSV, JSON oder Markdown extrahieren. Abgeleitete Spalten überprüfen; Scans und komplexe zusammengeführte Tabellen werden nicht unterstützt.",
+      "source_title": "Extract PDF tables",
+      "source_description": "Extract aligned text-based rows into CSV, JSON or Markdown. Review inferred columns; scans and complex merged tables are not supported."
+    },
+    "pdf-workflow": {
+      "title": "PDF-Sequenzworkflow",
+      "description": "Verketten Sie unterstützte lokale PDF-Vorgänge in der angegebenen Reihenfolge und laden Sie das finale PDF herunter. Das Original wird beibehalten; Bearbeitungen können Signaturen ungültig machen.",
+      "source_title": "PDF sequential workflow",
+      "source_description": "Chain supported local PDF operations in the specified order and download the final PDF. Keep the original; edits may invalidate signatures."
+    },
+    "pdf-layers": {
+      "title": "PDF-Ebenensichtbarkeit",
+      "description": "Überprüfen Sie optionale PDF-Inhaltsgruppen, ändern Sie die standardmäßige Ebenensichtbarkeit oder exportieren Sie einen JSON-Bericht. Versteckter Inhalt verbleibt im Dokument. Gesperrte, automatische und mehrdeutige Konfigurationen sind eingeschränkt.",
+      "source_title": "PDF layer visibility",
+      "source_description": "Inspect PDF optional content groups, change default layer visibility or export a JSON report. Hidden content remains in the document. Locked, automatic and ambiguous configurations are restricted."
+    },
+    "digital-sign-pdf": {
+      "title": "PDF mit Zertifikat signieren (PAdES)",
+      "description": "Signieren Sie ein unsigniertes PDF lokal mit einem P12/PFX-Zertifikat unter Verwendung von PAdES B-B. Kein Zertifikats-Upload oder vertrauenswürdiger Zeitstempel; das Zertifikatsvertrauen wird nicht hergestellt.",
+      "source_title": "Certificate sign PDF (PAdES)",
+      "source_description": "Sign an unsigned PDF locally with a P12/PFX certificate using PAdES B-B. No certificate upload or trusted timestamp; certificate trust is not established."
+    },
+    "validate-signature-pdf": {
+      "title": "PDF-Signaturintegrität prüfen",
+      "description": "Prüfen Sie eine einzelne losgelöste CMS-Signatur, die das gesamte aktuelle PDF abdeckt. Exportieren Sie einen Bericht; Vertrauenswürdigkeit des Zertifikats, Sperrung, Zeitstempel und inkrementelle Änderungen werden nicht bewertet.",
+      "source_title": "Check PDF signature integrity",
+      "source_description": "Check one detached CMS signature covering the entire current PDF. Export a report; public trust, revocation, timestamps and incremental changes are not assessed."
+    },
+    "psd-to-pdf": {
+      "title": "PSD in PDF",
+      "description": "Konvertieren Sie ein unterstütztes 8-Bit-PSD-Zusammensetzungsbild auf unserem isolierten Server in PDF (max. 20 MB). Bearbeitbare Ebenen werden nicht beibehalten.",
+      "source_title": "PSD to PDF",
+      "source_description": "Convert a supported 8-bit PSD composite image to PDF on our isolated server (max 20 MB). Editable layers are not preserved."
+    },
+    "remove-restrictions": {
+      "title": "PDF-Einschränkungen entfernen",
+      "description": "Entfernen Sie Verschlüsselung und Nutzungseinschränkungen mithilfe des Dokument-Eigentümerpassworts. Dateien verbleiben in diesem Browser.",
+      "source_title": "Remove PDF restrictions",
+      "source_description": "Remove encryption and usage restrictions using the document owner password. Files stay in this browser."
+    },
+    "pdf-multi-tool": {
+      "title": "PDF-Multitool",
+      "description": "PDF-Seiten in einem lokalen Arbeitsbereich importieren, anordnen, bearbeiten und exportieren.",
+      "source_title": "PDF multi-tool",
+      "source_description": "Import, arrange, edit and export PDF pages in one local workspace."
+    },
+    "text-color": {
+      "title": "Textfarbe ändern",
+      "description": "Ändern Sie native PDF-Textfarben lokal. Gescannte Bilder und Grafiken werden nicht umgefärbt.",
+      "source_title": "Change text color",
+      "source_description": "Change native PDF text colors locally. Scanned images and graphics are not recolored."
+    },
+    "sanitize-pdf": {
+      "title": "PDF bereinigen",
+      "description": "Wählen Sie Dokumentfunktionen aus, die lokal entfernt werden sollen. Dies ist keine Garantie dafür, dass sichtbarer oder versteckter Seitentext keine sensiblen Informationen enthält.",
+      "source_title": "Sanitize PDF",
+      "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    }
+  }
+}
