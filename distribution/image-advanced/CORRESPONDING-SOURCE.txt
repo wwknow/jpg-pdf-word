@@ -1,0 +1,5 @@
+JPG PDF Word v1.1.0, advanced
+First-party source and build recipes: https://github.com/wwknow/jpg-pdf-word/tree/v1.1.0
+Third-party source archive (unchanged component versions): https://github.com/wwknow/jpg-pdf-word/releases/download/v1.0.0/jpg-pdf-word-v1.0.0-advanced-corresponding-source.tar
+Third-party SHA-256 checksums: https://github.com/wwknow/jpg-pdf-word/releases/download/v1.0.0/binary-source-SHA256SUMS.txt
+The v1.0.0 archive supplies unchanged third-party dependencies; v1.1.0 supplies the updated application source.
