@@ -1,0 +1,11 @@
+{
+  "name": "imagetracerjs",
+  "version": "1.2.6",
+  "license": "Unlicense",
+  "source": "https://registry.npmjs.org/imagetracerjs/-/imagetracerjs-1.2.6.tgz",
+  "sha512": "2ca2659ca9971730dd87a219b574f20715dc08b4c093080a612f8d3223d78975679532e3402f1fabb53cf656944a01edca9241dd374c3032b879c1b9348fc283",
+  "files": {
+    "UNLICENSE": "60d2c28d19d2bdf7bbaa59829e7a595234265e8111a01ccb74d25d6c4d2d013a",
+    "imagetracer-1.2.6.js": "1f7e21062196c53f2565120fc0708eac197c8403ec1bea28b381056ea0c3fdb9"
+  }
+}

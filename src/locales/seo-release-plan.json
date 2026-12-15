@@ -12779,6 +12779,366 @@
       "language": "zh-TW",
       "relative_file": "zh-TW/xps-to-pdf.html",
       "slug": "xps-to-pdf"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/png-to-jpg",
+      "language": "en",
+      "relative_file": "png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh/png-to-jpg",
+      "language": "zh",
+      "relative_file": "zh/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh-TW/png-to-jpg",
+      "language": "zh-TW",
+      "relative_file": "zh-TW/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/ar/png-to-jpg",
+      "language": "ar",
+      "relative_file": "ar/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/be/png-to-jpg",
+      "language": "be",
+      "relative_file": "be/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/da/png-to-jpg",
+      "language": "da",
+      "relative_file": "da/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/de/png-to-jpg",
+      "language": "de",
+      "relative_file": "de/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/es/png-to-jpg",
+      "language": "es",
+      "relative_file": "es/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/fr/png-to-jpg",
+      "language": "fr",
+      "relative_file": "fr/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/id/png-to-jpg",
+      "language": "id",
+      "relative_file": "id/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/it/png-to-jpg",
+      "language": "it",
+      "relative_file": "it/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/nl/png-to-jpg",
+      "language": "nl",
+      "relative_file": "nl/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/pt/png-to-jpg",
+      "language": "pt",
+      "relative_file": "pt/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/tr/png-to-jpg",
+      "language": "tr",
+      "relative_file": "tr/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/vi/png-to-jpg",
+      "language": "vi",
+      "relative_file": "vi/png-to-jpg.html",
+      "slug": "png-to-jpg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/jpg-to-png",
+      "language": "en",
+      "relative_file": "jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh/jpg-to-png",
+      "language": "zh",
+      "relative_file": "zh/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh-TW/jpg-to-png",
+      "language": "zh-TW",
+      "relative_file": "zh-TW/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/ar/jpg-to-png",
+      "language": "ar",
+      "relative_file": "ar/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/be/jpg-to-png",
+      "language": "be",
+      "relative_file": "be/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/da/jpg-to-png",
+      "language": "da",
+      "relative_file": "da/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/de/jpg-to-png",
+      "language": "de",
+      "relative_file": "de/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/es/jpg-to-png",
+      "language": "es",
+      "relative_file": "es/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/fr/jpg-to-png",
+      "language": "fr",
+      "relative_file": "fr/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/id/jpg-to-png",
+      "language": "id",
+      "relative_file": "id/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/it/jpg-to-png",
+      "language": "it",
+      "relative_file": "it/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/nl/jpg-to-png",
+      "language": "nl",
+      "relative_file": "nl/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/pt/jpg-to-png",
+      "language": "pt",
+      "relative_file": "pt/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/tr/jpg-to-png",
+      "language": "tr",
+      "relative_file": "tr/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/vi/jpg-to-png",
+      "language": "vi",
+      "relative_file": "vi/jpg-to-png.html",
+      "slug": "jpg-to-png"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/png-to-svg",
+      "language": "en",
+      "relative_file": "png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh/png-to-svg",
+      "language": "zh",
+      "relative_file": "zh/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh-TW/png-to-svg",
+      "language": "zh-TW",
+      "relative_file": "zh-TW/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/ar/png-to-svg",
+      "language": "ar",
+      "relative_file": "ar/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/be/png-to-svg",
+      "language": "be",
+      "relative_file": "be/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/da/png-to-svg",
+      "language": "da",
+      "relative_file": "da/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/de/png-to-svg",
+      "language": "de",
+      "relative_file": "de/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/es/png-to-svg",
+      "language": "es",
+      "relative_file": "es/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/fr/png-to-svg",
+      "language": "fr",
+      "relative_file": "fr/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/id/png-to-svg",
+      "language": "id",
+      "relative_file": "id/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/it/png-to-svg",
+      "language": "it",
+      "relative_file": "it/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/nl/png-to-svg",
+      "language": "nl",
+      "relative_file": "nl/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/pt/png-to-svg",
+      "language": "pt",
+      "relative_file": "pt/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/tr/png-to-svg",
+      "language": "tr",
+      "relative_file": "tr/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/vi/png-to-svg",
+      "language": "vi",
+      "relative_file": "vi/png-to-svg.html",
+      "slug": "png-to-svg"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/png-to-webp",
+      "language": "en",
+      "relative_file": "png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh/png-to-webp",
+      "language": "zh",
+      "relative_file": "zh/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/zh-TW/png-to-webp",
+      "language": "zh-TW",
+      "relative_file": "zh-TW/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/ar/png-to-webp",
+      "language": "ar",
+      "relative_file": "ar/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/be/png-to-webp",
+      "language": "be",
+      "relative_file": "be/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/da/png-to-webp",
+      "language": "da",
+      "relative_file": "da/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/de/png-to-webp",
+      "language": "de",
+      "relative_file": "de/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/es/png-to-webp",
+      "language": "es",
+      "relative_file": "es/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/fr/png-to-webp",
+      "language": "fr",
+      "relative_file": "fr/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/id/png-to-webp",
+      "language": "id",
+      "relative_file": "id/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/it/png-to-webp",
+      "language": "it",
+      "relative_file": "it/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/nl/png-to-webp",
+      "language": "nl",
+      "relative_file": "nl/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/pt/png-to-webp",
+      "language": "pt",
+      "relative_file": "pt/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/tr/png-to-webp",
+      "language": "tr",
+      "relative_file": "tr/png-to-webp.html",
+      "slug": "png-to-webp"
+    },
+    {
+      "canonical": "https://pdf.controlcn.com/vi/png-to-webp",
+      "language": "vi",
+      "relative_file": "vi/png-to-webp.html",
+      "slug": "png-to-webp"
     }
   ]
 }

@@ -1558,5 +1558,53 @@
     "convert",
     "multi",
     "email"
+  ],
+  [
+    "png-to-jpg",
+    "PNG to JPG",
+    "PNG 转 JPG",
+    "PNG 轉 JPG",
+    "Convert PNG to JPG with adjustable quality and background.",
+    "PNG 转 JPG，可调整质量与透明区域背景色。",
+    "PNG 轉 JPG，可調整品質與透明區域背景色。",
+    "convert",
+    "multi",
+    "png"
+  ],
+  [
+    "jpg-to-png",
+    "JPG to PNG",
+    "JPG 转 PNG",
+    "JPG 轉 PNG",
+    "Convert JPG to PNG without another lossy encoding step.",
+    "JPG 转 PNG，避免再次有损编码。",
+    "JPG 轉 PNG，避免再次有損編碼。",
+    "convert",
+    "multi",
+    "jpg"
+  ],
+  [
+    "png-to-svg",
+    "PNG to SVG",
+    "PNG 转 SVG",
+    "PNG 轉 SVG",
+    "Trace PNG into editable SVG vector paths with adjustable colors and detail.",
+    "PNG 描摹为可编辑 SVG 矢量路径，可调节颜色及细节。",
+    "PNG 描摹為可編輯 SVG 向量路徑，可調整顏色及細節。",
+    "convert",
+    "multi",
+    "png"
+  ],
+  [
+    "png-to-webp",
+    "PNG to WebP",
+    "PNG 转 WebP",
+    "PNG 轉 WebP",
+    "Convert PNG to WebP with adjustable quality and transparency.",
+    "PNG 转 WebP，支持质量调节及透明度。",
+    "PNG 轉 WebP，支援品質調整及透明度。",
+    "convert",
+    "multi",
+    "png"
   ]
 ]

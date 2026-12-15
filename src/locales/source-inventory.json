@@ -949,6 +949,10 @@
       "zh": "规定美国受保护健康信息的保障措施。",
       "zh-TW": "規定美國受保護健康資訊的保障措施。",
       "line": 0
+    },
+    "Image Conversion": {
+      "line": 0,
+      "zh": "图片格式转换"
     }
   },
   "runtime": {
@@ -1952,6 +1956,30 @@
       "description": "Convert EML and MSG email bodies and headers to PDF. Choose paper size and optional CC/BCC and attachment list.",
       "zh_title": "邮件转 PDF",
       "zh_description": "将 EML 和 MSG 邮件正文及邮件头转换为 PDF，支持纸张尺寸、抄送密送和附件清单。"
+    },
+    "png-to-jpg": {
+      "title": "PNG to JPG",
+      "description": "Convert PNG to JPG with adjustable quality and background.",
+      "zh_title": "PNG 转 JPG",
+      "zh_description": "PNG 转 JPG，可调整质量与透明区域背景色。"
+    },
+    "jpg-to-png": {
+      "title": "JPG to PNG",
+      "description": "Convert JPG to PNG without another lossy encoding step.",
+      "zh_title": "JPG 转 PNG",
+      "zh_description": "JPG 转 PNG，避免再次有损编码。"
+    },
+    "png-to-svg": {
+      "title": "PNG to SVG",
+      "description": "Trace PNG into editable SVG vector paths with adjustable colors and detail.",
+      "zh_title": "PNG 转 SVG",
+      "zh_description": "PNG 描摹为可编辑 SVG 矢量路径，可调节颜色及细节。"
+    },
+    "png-to-webp": {
+      "title": "PNG to WebP",
+      "description": "Convert PNG to WebP with adjustable quality and transparency.",
+      "zh_title": "PNG 转 WebP",
+      "zh_description": "PNG 转 WebP，支持质量调节及透明度。"
     }
   },
   "status": "source_inventory_not_translation"

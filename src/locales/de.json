@@ -223,7 +223,8 @@
     "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Die meisten Werkzeuge arbeiten lokal; einige Konvertierungen nutzen unseren Server. Die Gesetze dienen der Information, nicht als Konformitätserklärung.",
     "Protects personal data and privacy in the European Union.": "Schutz personenbezogener Daten in der EU.",
     "Provides California residents with rights concerning their personal information.": "Rechte kalifornischer Einwohner bezüglich ihrer personenbezogenen Daten.",
-    "Sets safeguards for protected health information in the United States.": "Schutz von Gesundheitsinformationen in den USA."
+    "Sets safeguards for protected health information in the United States.": "Schutz von Gesundheitsinformationen in den USA.",
+    "Image Conversion": "Bildkonvertierung"
   },
   "runtime": {
     "Choose…": "Auswählen…",
@@ -1079,6 +1080,30 @@
       "description": "Wählen Sie Dokumentfunktionen aus, die lokal entfernt werden sollen. Dies ist keine Garantie dafür, dass sichtbarer oder versteckter Seitentext keine sensiblen Informationen enthält.",
       "source_title": "Sanitize PDF",
       "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    },
+    "png-to-jpg": {
+      "title": "PNG in JPG umwandeln",
+      "description": "PNG in JPG mit einstellbarer Qualität und Hintergrund umwandeln.",
+      "source_title": "PNG to JPG",
+      "source_description": "Convert PNG to JPG with adjustable quality and background."
+    },
+    "jpg-to-png": {
+      "title": "JPG in PNG umwandeln",
+      "description": "JPEG ohne weitere verlustbehaftete Kodierung in PNG umwandeln.",
+      "source_title": "JPG to PNG",
+      "source_description": "Convert JPG to PNG without another lossy encoding step."
+    },
+    "png-to-svg": {
+      "title": "PNG in SVG umwandeln",
+      "description": "PNG in bearbeitbare SVG-Pfade mit einstellbaren Farben und Details nachzeichnen.",
+      "source_title": "PNG to SVG",
+      "source_description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+    },
+    "png-to-webp": {
+      "title": "PNG in WebP umwandeln",
+      "description": "PNG in WebP mit einstellbarer Qualität und Transparenz umwandeln.",
+      "source_title": "PNG to WebP",
+      "source_description": "Convert PNG to WebP with adjustable quality and transparency."
     }
   }
 }

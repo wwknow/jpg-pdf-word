@@ -57,6 +57,8 @@ def render_catalog(cards, t):
 
     ]
 
+    groups.append((t('Image Conversion','图片格式转换','圖片格式轉換'),['png-to-jpg', 'jpg-to-png', 'png-to-svg', 'png-to-webp']))
+
     assert set(card_map) == {
         slug for _, slugs in groups for slug in slugs
     }

@@ -884,5 +884,9 @@
   "Sets safeguards for protected health information in the United States.": {
     "zh": "规定美国受保护健康信息的保障措施。",
     "zh-TW": "規定美國受保護健康資訊的保障措施。"
+  },
+  "Image Conversion": {
+    "zh": "图片格式转换",
+    "zh-TW": "圖片格式轉換"
   }
 }

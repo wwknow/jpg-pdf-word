@@ -1,0 +1,707 @@
+{
+  "en": {
+    "ui": {
+      "category": "Image Conversion",
+      "pattern": "{a} to {b}",
+      "quality": "Image quality (%)",
+      "background": "Background color",
+      "colors": "Number of colors",
+      "detail": "Tracing detail",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "original": "Original",
+      "result": "Result",
+      "download": "Download result",
+      "zip": "Download ZIP",
+      "remove": "Remove",
+      "processing": "Processing",
+      "done": "Completed",
+      "invalid": "Invalid image",
+      "unsupported": "Unsupported browser encoding",
+      "limit": "Input limit exceeded",
+      "traceLimit": "Tracing timed out; reduce size or detail",
+      "outputLimit": "Output limit exceeded",
+      "failed": "Conversion failed",
+      "traceReduced": "Tracing resolution reduced; original SVG display dimensions retained.",
+      "rasterNote": "Local processing. Metadata and animation are not retained. JPEG cannot retain transparency; PNG cannot recover lost JPEG detail.",
+      "svgNote": "Editable SVG paths, not embedded bitmaps. Best for logos and illustrations. Photos and transparency are approximated. Large images are reduced to 1 MP for tracing."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG to JPG",
+        "description": "Convert PNG to JPG with adjustable quality and background."
+      },
+      "jpg-to-png": {
+        "title": "JPG to PNG",
+        "description": "Convert JPG to PNG without another lossy encoding step."
+      },
+      "png-to-svg": {
+        "title": "PNG to SVG",
+        "description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+      },
+      "png-to-webp": {
+        "title": "PNG to WebP",
+        "description": "Convert PNG to WebP with adjustable quality and transparency."
+      }
+    }
+  },
+  "zh": {
+    "ui": {
+      "category": "图片格式转换",
+      "pattern": "{a} 转 {b}",
+      "quality": "图片质量（%）",
+      "background": "背景颜色",
+      "colors": "颜色数量",
+      "detail": "描摹细节",
+      "low": "低",
+      "medium": "中",
+      "high": "高",
+      "original": "原图",
+      "result": "结果",
+      "download": "下载结果",
+      "zip": "下载 ZIP",
+      "remove": "移除",
+      "processing": "正在处理",
+      "done": "处理完成",
+      "invalid": "无效图片",
+      "unsupported": "浏览器不支持此编码",
+      "limit": "输入超过限制",
+      "traceLimit": "描摹超时，请缩小尺寸或降低细节",
+      "outputLimit": "输出超过限制",
+      "failed": "转换失败",
+      "traceReduced": "描摹分辨率已降低，SVG 保留原显示尺寸。",
+      "rasterNote": "本地处理，不保留元数据和动画。JPEG 不支持透明度，PNG 无法恢复 JPEG 已损失的细节。",
+      "svgNote": "生成可编辑 SVG 路径，而非嵌入位图。适合标志和插画。照片及透明度为近似结果；大图缩小至100万像素后描摹。"
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG 转 JPG",
+        "description": "PNG 转 JPG，可调整质量与透明区域背景色。"
+      },
+      "jpg-to-png": {
+        "title": "JPG 转 PNG",
+        "description": "JPG 转 PNG，避免再次有损编码。"
+      },
+      "png-to-svg": {
+        "title": "PNG 转 SVG",
+        "description": "PNG 描摹为可编辑 SVG 矢量路径，可调节颜色及细节。"
+      },
+      "png-to-webp": {
+        "title": "PNG 转 WebP",
+        "description": "PNG 转 WebP，支持质量调节及透明度。"
+      }
+    }
+  },
+  "zh-TW": {
+    "ui": {
+      "category": "圖片格式轉換",
+      "pattern": "{a} 轉 {b}",
+      "quality": "圖片品質（%）",
+      "background": "背景顏色",
+      "colors": "顏色數量",
+      "detail": "描摹細節",
+      "low": "低",
+      "medium": "中",
+      "high": "高",
+      "original": "原圖",
+      "result": "結果",
+      "download": "下載結果",
+      "zip": "下載 ZIP",
+      "remove": "移除",
+      "processing": "處理中",
+      "done": "處理完成",
+      "invalid": "無效圖片",
+      "unsupported": "瀏覽器不支援此編碼",
+      "limit": "輸入超過限制",
+      "traceLimit": "描摹逾時，請縮小尺寸或降低細節",
+      "outputLimit": "輸出超過限制",
+      "failed": "轉換失敗",
+      "traceReduced": "描摹解析度已降低，SVG 保留原顯示尺寸。",
+      "rasterNote": "本機處理，不保留中繼資料和動畫。JPEG 不支援透明度，PNG 無法恢復 JPEG 已損失的細節。",
+      "svgNote": "產生可編輯 SVG 路徑，而非嵌入點陣圖。適合標誌及插畫。照片及透明度為近似結果；大圖縮小至100萬像素後描摹。"
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG 轉 JPG",
+        "description": "PNG 轉 JPG，可調整品質與透明區域背景色。"
+      },
+      "jpg-to-png": {
+        "title": "JPG 轉 PNG",
+        "description": "JPG 轉 PNG，避免再次有損編碼。"
+      },
+      "png-to-svg": {
+        "title": "PNG 轉 SVG",
+        "description": "PNG 描摹為可編輯 SVG 向量路徑，可調整顏色及細節。"
+      },
+      "png-to-webp": {
+        "title": "PNG 轉 WebP",
+        "description": "PNG 轉 WebP，支援品質調整及透明度。"
+      }
+    }
+  },
+  "ar": {
+    "ui": {
+      "category": "تحويل الصور",
+      "pattern": "تحويل {a} إلى {b}",
+      "quality": "جودة الصورة (%)",
+      "background": "لون الخلفية",
+      "colors": "عدد الألوان",
+      "detail": "تفاصيل التتبع",
+      "low": "منخفضة",
+      "medium": "متوسطة",
+      "high": "عالية",
+      "original": "الأصل",
+      "result": "النتيجة",
+      "download": "تنزيل النتيجة",
+      "zip": "تنزيل ZIP",
+      "remove": "إزالة",
+      "processing": "جارٍ المعالجة",
+      "done": "اكتمل",
+      "invalid": "صورة غير صالحة",
+      "unsupported": "الترميز غير مدعوم في المتصفح",
+      "limit": "تجاوز حد الإدخال",
+      "traceLimit": "انتهت مهلة التتبع؛ قلّل الحجم أو التفاصيل",
+      "outputLimit": "تجاوز حد الإخراج",
+      "failed": "فشل التحويل",
+      "traceReduced": "تم خفض دقة التتبع مع الحفاظ على أبعاد عرض SVG الأصلية.",
+      "rasterNote": "معالجة محلية. لا تُحفظ البيانات الوصفية أو الحركة. لا يدعم JPEG الشفافية ولا يستعيد PNG التفاصيل المفقودة.",
+      "svgNote": "مسارات SVG قابلة للتحرير وليست صورًا نقطية مضمنة. مناسبة للشعارات والرسوم؛ الصور والشفافية تقريبية. تُصغّر الصور الكبيرة إلى ميغابكسل واحد للتتبع."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "تحويل PNG إلى JPG",
+        "description": "حوّل PNG إلى JPG بجودة قابلة للتعديل وخلفية صلبة."
+      },
+      "jpg-to-png": {
+        "title": "تحويل JPG إلى PNG",
+        "description": "حوّل JPEG إلى PNG دون ترميز إضافي بفقدان."
+      },
+      "png-to-svg": {
+        "title": "تحويل PNG إلى SVG",
+        "description": "تتبّع PNG إلى مسارات SVG قابلة للتحرير مع ضبط الألوان والتفاصيل."
+      },
+      "png-to-webp": {
+        "title": "تحويل PNG إلى WebP",
+        "description": "حوّل PNG إلى WebP مع ضبط الجودة والشفافية."
+      }
+    }
+  },
+  "be": {
+    "ui": {
+      "category": "Канвертаванне выяў",
+      "pattern": "{a} у {b}",
+      "quality": "Якасць выявы (%)",
+      "background": "Колер фону",
+      "colors": "Колькасць колераў",
+      "detail": "Дэталізацыя трасіроўкі",
+      "low": "Нізкая",
+      "medium": "Сярэдняя",
+      "high": "Высокая",
+      "original": "Арыгінал",
+      "result": "Вынік",
+      "download": "Спампаваць вынік",
+      "zip": "Спампаваць ZIP",
+      "remove": "Выдаліць",
+      "processing": "Апрацоўка",
+      "done": "Завершана",
+      "invalid": "Несапраўдная выява",
+      "unsupported": "Браўзер не падтрымлівае кадаванне",
+      "limit": "Перавышаны ліміт уваходу",
+      "traceLimit": "Час трасіроўкі скончыўся; паменшыце памер або дэталі",
+      "outputLimit": "Перавышаны ліміт выхаду",
+      "failed": "Памылка пераўтварэння",
+      "traceReduced": "Разрозненне трасіроўкі паменшана; памеры SVG захаваны.",
+      "rasterNote": "Лакальная апрацоўка. Метаданыя і анімацыя не захоўваюцца. JPEG не падтрымлівае празрыстасць; PNG не аднаўляе страчаныя дэталі.",
+      "svgNote": "Рэдагуемыя шляхі SVG, а не ўбудаваны растр. Для лагатыпаў і ілюстрацый; фота і празрыстасць набліжаныя. Вялікія выявы памяншаюцца да 1 мегапікселя."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG у JPG",
+        "description": "PNG у JPG з рэгуляванай якасцю і суцэльным фонам."
+      },
+      "jpg-to-png": {
+        "title": "JPG у PNG",
+        "description": "JPEG у PNG без дадатковага кадавання са стратамі."
+      },
+      "png-to-svg": {
+        "title": "PNG у SVG",
+        "description": "PNG у рэдагуемыя шляхі SVG з наладамі колераў і дэталяў."
+      },
+      "png-to-webp": {
+        "title": "PNG у WebP",
+        "description": "PNG у WebP з рэгуляванай якасцю і празрыстасцю."
+      }
+    }
+  },
+  "da": {
+    "ui": {
+      "category": "Billedkonvertering",
+      "pattern": "{a} til {b}",
+      "quality": "Billedkvalitet (%)",
+      "background": "Baggrundsfarve",
+      "colors": "Antal farver",
+      "detail": "Sporingsdetaljer",
+      "low": "Lav",
+      "medium": "Mellem",
+      "high": "Høj",
+      "original": "Original",
+      "result": "Resultat",
+      "download": "Download resultat",
+      "zip": "Download ZIP",
+      "remove": "Fjern",
+      "processing": "Behandler",
+      "done": "Færdig",
+      "invalid": "Ugyldigt billede",
+      "unsupported": "Kodning ikke understøttet",
+      "limit": "Inputgrænse overskredet",
+      "traceLimit": "Sporing tog for lang tid; reducer størrelse eller detaljer",
+      "outputLimit": "Outputgrænse overskredet",
+      "failed": "Konvertering mislykkedes",
+      "traceReduced": "Sporingsopløsning reduceret; SVG bevarer visningsmålene.",
+      "rasterNote": "Lokal behandling. Metadata og animation bevares ikke. JPEG understøtter ikke gennemsigtighed; PNG genskaber ikke tabte detaljer.",
+      "svgNote": "Redigerbare SVG-stier, ikke indlejrede bitmaps. Bedst til logoer og illustrationer. Fotos og gennemsigtighed tilnærmes. Store billeder reduceres til 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG til JPG",
+        "description": "PNG til JPG med justerbar kvalitet og ensfarvet baggrund."
+      },
+      "jpg-to-png": {
+        "title": "JPG til PNG",
+        "description": "JPEG til PNG uden endnu et tabsgivende kodningstrin."
+      },
+      "png-to-svg": {
+        "title": "PNG til SVG",
+        "description": "PNG til redigerbare SVG-stier med justerbare farver og detaljer."
+      },
+      "png-to-webp": {
+        "title": "PNG til WebP",
+        "description": "PNG til WebP med justerbar kvalitet og gennemsigtighed."
+      }
+    }
+  },
+  "de": {
+    "ui": {
+      "category": "Bildkonvertierung",
+      "pattern": "{a} in {b} umwandeln",
+      "quality": "Bildqualität (%)",
+      "background": "Hintergrundfarbe",
+      "colors": "Anzahl der Farben",
+      "detail": "Nachzeichnungsdetails",
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "original": "Original",
+      "result": "Ergebnis",
+      "download": "Ergebnis herunterladen",
+      "zip": "ZIP herunterladen",
+      "remove": "Entfernen",
+      "processing": "Verarbeitung",
+      "done": "Abgeschlossen",
+      "invalid": "Ungültiges Bild",
+      "unsupported": "Browser unterstützt die Kodierung nicht",
+      "limit": "Eingabelimit überschritten",
+      "traceLimit": "Zeitlimit erreicht; Größe oder Details reduzieren",
+      "outputLimit": "Ausgabelimit überschritten",
+      "failed": "Konvertierung fehlgeschlagen",
+      "traceReduced": "Auflösung reduziert; SVG-Anzeigemaße bleiben erhalten.",
+      "rasterNote": "Lokale Verarbeitung. Metadaten und Animation bleiben nicht erhalten. JPEG unterstützt keine Transparenz; PNG stellt verlorene Details nicht wieder her.",
+      "svgNote": "Bearbeitbare SVG-Pfade statt Rasterbildern. Ideal für Logos und Illustrationen. Fotos und Transparenz sind Näherungen. Große Bilder werden auf 1 MP verkleinert."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG in JPG umwandeln",
+        "description": "PNG in JPG mit einstellbarer Qualität und Hintergrund umwandeln."
+      },
+      "jpg-to-png": {
+        "title": "JPG in PNG umwandeln",
+        "description": "JPEG ohne weitere verlustbehaftete Kodierung in PNG umwandeln."
+      },
+      "png-to-svg": {
+        "title": "PNG in SVG umwandeln",
+        "description": "PNG in bearbeitbare SVG-Pfade mit einstellbaren Farben und Details nachzeichnen."
+      },
+      "png-to-webp": {
+        "title": "PNG in WebP umwandeln",
+        "description": "PNG in WebP mit einstellbarer Qualität und Transparenz umwandeln."
+      }
+    }
+  },
+  "es": {
+    "ui": {
+      "category": "Conversión de imágenes",
+      "pattern": "Convertir {a} a {b}",
+      "quality": "Calidad de imagen (%)",
+      "background": "Color de fondo",
+      "colors": "Número de colores",
+      "detail": "Detalle del trazado",
+      "low": "Bajo",
+      "medium": "Medio",
+      "high": "Alto",
+      "original": "Original",
+      "result": "Resultado",
+      "download": "Descargar resultado",
+      "zip": "Descargar ZIP",
+      "remove": "Eliminar",
+      "processing": "Procesando",
+      "done": "Completado",
+      "invalid": "Imagen no válida",
+      "unsupported": "Codificación no compatible",
+      "limit": "Límite de entrada superado",
+      "traceLimit": "Tiempo agotado; reduce el tamaño o detalle",
+      "outputLimit": "Límite de salida superado",
+      "failed": "Error de conversión",
+      "traceReduced": "Resolución reducida; se conservan las dimensiones de visualización SVG.",
+      "rasterNote": "Procesamiento local. No se conservan metadatos ni animación. JPEG no admite transparencia; PNG no recupera detalles perdidos.",
+      "svgNote": "Trazados SVG editables, no mapas de bits incrustados. Ideal para logotipos e ilustraciones. Fotos y transparencia aproximadas. Las imágenes grandes se reducen a 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "Convertir PNG a JPG",
+        "description": "Convierte PNG a JPG con calidad ajustable y fondo sólido."
+      },
+      "jpg-to-png": {
+        "title": "Convertir JPG a PNG",
+        "description": "Convierte JPEG a PNG sin otra codificación con pérdida."
+      },
+      "png-to-svg": {
+        "title": "Convertir PNG a SVG",
+        "description": "Traza PNG en rutas SVG editables con colores y detalle ajustables."
+      },
+      "png-to-webp": {
+        "title": "Convertir PNG a WebP",
+        "description": "Convierte PNG a WebP con calidad ajustable y transparencia."
+      }
+    }
+  },
+  "fr": {
+    "ui": {
+      "category": "Conversion d’images",
+      "pattern": "Convertir {a} en {b}",
+      "quality": "Qualité d’image (%)",
+      "background": "Couleur de fond",
+      "colors": "Nombre de couleurs",
+      "detail": "Détail de vectorisation",
+      "low": "Faible",
+      "medium": "Moyen",
+      "high": "Élevé",
+      "original": "Original",
+      "result": "Résultat",
+      "download": "Télécharger le résultat",
+      "zip": "Télécharger le ZIP",
+      "remove": "Supprimer",
+      "processing": "Traitement",
+      "done": "Terminé",
+      "invalid": "Image non valide",
+      "unsupported": "Encodage non pris en charge",
+      "limit": "Limite d’entrée dépassée",
+      "traceLimit": "Délai dépassé ; réduisez la taille ou le détail",
+      "outputLimit": "Limite de sortie dépassée",
+      "failed": "Échec de la conversion",
+      "traceReduced": "Résolution réduite ; dimensions d’affichage SVG conservées.",
+      "rasterNote": "Traitement local. Métadonnées et animation non conservées. JPEG ne gère pas la transparence ; PNG ne restaure pas les détails perdus.",
+      "svgNote": "Tracés SVG modifiables, pas de bitmap intégré. Idéal pour logos et illustrations. Photos et transparence approximatives. Grandes images réduites à 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "Convertir PNG en JPG",
+        "description": "Convertissez PNG en JPG avec qualité réglable et fond uni."
+      },
+      "jpg-to-png": {
+        "title": "Convertir JPG en PNG",
+        "description": "Convertissez JPEG en PNG sans nouvel encodage avec perte."
+      },
+      "png-to-svg": {
+        "title": "Convertir PNG en SVG",
+        "description": "Vectorisez PNG en tracés SVG modifiables, avec couleurs et détails réglables."
+      },
+      "png-to-webp": {
+        "title": "Convertir PNG en WebP",
+        "description": "Convertissez PNG en WebP avec qualité réglable et transparence."
+      }
+    }
+  },
+  "id": {
+    "ui": {
+      "category": "Konversi gambar",
+      "pattern": "{a} ke {b}",
+      "quality": "Kualitas gambar (%)",
+      "background": "Warna latar belakang",
+      "colors": "Jumlah warna",
+      "detail": "Detail penelusuran",
+      "low": "Rendah",
+      "medium": "Sedang",
+      "high": "Tinggi",
+      "original": "Asli",
+      "result": "Hasil",
+      "download": "Unduh hasil",
+      "zip": "Unduh ZIP",
+      "remove": "Hapus",
+      "processing": "Memproses",
+      "done": "Selesai",
+      "invalid": "Gambar tidak valid",
+      "unsupported": "Pengodean tidak didukung",
+      "limit": "Batas masukan terlampaui",
+      "traceLimit": "Waktu habis; kurangi ukuran atau detail",
+      "outputLimit": "Batas keluaran terlampaui",
+      "failed": "Konversi gagal",
+      "traceReduced": "Resolusi dikurangi; dimensi tampilan SVG asli dipertahankan.",
+      "rasterNote": "Pemrosesan lokal. Metadata dan animasi tidak disimpan. JPEG tidak mendukung transparansi; PNG tidak memulihkan detail yang hilang.",
+      "svgNote": "Jalur SVG yang dapat diedit, bukan bitmap tertanam. Cocok untuk logo dan ilustrasi. Foto dan transparansi merupakan pendekatan. Gambar besar diperkecil ke 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG ke JPG",
+        "description": "Konversi PNG ke JPG dengan kualitas dan latar belakang yang dapat diatur."
+      },
+      "jpg-to-png": {
+        "title": "JPG ke PNG",
+        "description": "Konversi JPEG ke PNG tanpa pengodean lossy tambahan."
+      },
+      "png-to-svg": {
+        "title": "PNG ke SVG",
+        "description": "Telusuri PNG menjadi jalur SVG yang dapat diedit dengan pengaturan warna dan detail."
+      },
+      "png-to-webp": {
+        "title": "PNG ke WebP",
+        "description": "Konversi PNG ke WebP dengan kualitas yang dapat diatur dan transparansi."
+      }
+    }
+  },
+  "it": {
+    "ui": {
+      "category": "Conversione immagini",
+      "pattern": "Converti {a} in {b}",
+      "quality": "Qualità immagine (%)",
+      "background": "Colore di sfondo",
+      "colors": "Numero di colori",
+      "detail": "Dettaglio del tracciamento",
+      "low": "Basso",
+      "medium": "Medio",
+      "high": "Alto",
+      "original": "Originale",
+      "result": "Risultato",
+      "download": "Scarica risultato",
+      "zip": "Scarica ZIP",
+      "remove": "Rimuovi",
+      "processing": "Elaborazione",
+      "done": "Completato",
+      "invalid": "Immagine non valida",
+      "unsupported": "Codifica non supportata",
+      "limit": "Limite di input superato",
+      "traceLimit": "Tempo scaduto; riduci dimensioni o dettagli",
+      "outputLimit": "Limite di output superato",
+      "failed": "Conversione non riuscita",
+      "traceReduced": "Risoluzione ridotta; dimensioni di visualizzazione SVG conservate.",
+      "rasterNote": "Elaborazione locale. Metadati e animazione non conservati. JPEG non supporta la trasparenza; PNG non recupera dettagli persi.",
+      "svgNote": "Tracciati SVG modificabili, non bitmap incorporate. Ideale per loghi e illustrazioni. Foto e trasparenza approssimate. Immagini grandi ridotte a 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "Converti PNG in JPG",
+        "description": "Converti PNG in JPG con qualità regolabile e sfondo uniforme."
+      },
+      "jpg-to-png": {
+        "title": "Converti JPG in PNG",
+        "description": "Converti JPEG in PNG senza ulteriore codifica con perdita."
+      },
+      "png-to-svg": {
+        "title": "Converti PNG in SVG",
+        "description": "Traccia PNG in percorsi SVG modificabili con colori e dettagli regolabili."
+      },
+      "png-to-webp": {
+        "title": "Converti PNG in WebP",
+        "description": "Converti PNG in WebP con qualità regolabile e trasparenza."
+      }
+    }
+  },
+  "nl": {
+    "ui": {
+      "category": "Afbeeldingen converteren",
+      "pattern": "{a} naar {b}",
+      "quality": "Beeldkwaliteit (%)",
+      "background": "Achtergrondkleur",
+      "colors": "Aantal kleuren",
+      "detail": "Traceerdetail",
+      "low": "Laag",
+      "medium": "Gemiddeld",
+      "high": "Hoog",
+      "original": "Origineel",
+      "result": "Resultaat",
+      "download": "Resultaat downloaden",
+      "zip": "ZIP downloaden",
+      "remove": "Verwijderen",
+      "processing": "Bezig met verwerken",
+      "done": "Voltooid",
+      "invalid": "Ongeldige afbeelding",
+      "unsupported": "Codering niet ondersteund",
+      "limit": "Invoerlimiet overschreden",
+      "traceLimit": "Tijdlimiet bereikt; verklein afbeelding of details",
+      "outputLimit": "Uitvoerlimiet overschreden",
+      "failed": "Conversie mislukt",
+      "traceReduced": "Resolutie verlaagd; SVG behoudt de weergaveafmetingen.",
+      "rasterNote": "Lokale verwerking. Metadata en animatie blijven niet behouden. JPEG ondersteunt geen transparantie; PNG herstelt geen verloren details.",
+      "svgNote": "Bewerkbare SVG-paden, geen ingesloten bitmap. Ideaal voor logo’s en illustraties. Foto’s en transparantie zijn benaderingen. Grote beelden verkleind tot 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG naar JPG",
+        "description": "Converteer PNG naar JPG met instelbare kwaliteit en achtergrond."
+      },
+      "jpg-to-png": {
+        "title": "JPG naar PNG",
+        "description": "Converteer JPEG naar PNG zonder extra verliesgevende codering."
+      },
+      "png-to-svg": {
+        "title": "PNG naar SVG",
+        "description": "Traceer PNG naar bewerkbare SVG-paden met instelbare kleuren en details."
+      },
+      "png-to-webp": {
+        "title": "PNG naar WebP",
+        "description": "Converteer PNG naar WebP met instelbare kwaliteit en transparantie."
+      }
+    }
+  },
+  "pt": {
+    "ui": {
+      "category": "Conversão de imagens",
+      "pattern": "Converter {a} em {b}",
+      "quality": "Qualidade da imagem (%)",
+      "background": "Cor de fundo",
+      "colors": "Número de cores",
+      "detail": "Detalhe da vetorização",
+      "low": "Baixo",
+      "medium": "Médio",
+      "high": "Alto",
+      "original": "Original",
+      "result": "Resultado",
+      "download": "Baixar resultado",
+      "zip": "Baixar ZIP",
+      "remove": "Remover",
+      "processing": "Processando",
+      "done": "Concluído",
+      "invalid": "Imagem inválida",
+      "unsupported": "Codificação não suportada",
+      "limit": "Limite de entrada excedido",
+      "traceLimit": "Tempo esgotado; reduza tamanho ou detalhe",
+      "outputLimit": "Limite de saída excedido",
+      "failed": "Falha na conversão",
+      "traceReduced": "Resolução reduzida; dimensões de exibição SVG mantidas.",
+      "rasterNote": "Processamento local. Metadados e animação não mantidos. JPEG não aceita transparência; PNG não recupera detalhes perdidos.",
+      "svgNote": "Caminhos SVG editáveis, não bitmaps incorporados. Ideal para logotipos e ilustrações. Fotos e transparência aproximadas. Imagens grandes reduzidas a 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "Converter PNG em JPG",
+        "description": "Converta PNG em JPG com qualidade ajustável e fundo sólido."
+      },
+      "jpg-to-png": {
+        "title": "Converter JPG em PNG",
+        "description": "Converta JPEG em PNG sem outra codificação com perdas."
+      },
+      "png-to-svg": {
+        "title": "Converter PNG em SVG",
+        "description": "Vetorize PNG em caminhos SVG editáveis com cores e detalhes ajustáveis."
+      },
+      "png-to-webp": {
+        "title": "Converter PNG em WebP",
+        "description": "Converta PNG em WebP com qualidade ajustável e transparência."
+      }
+    }
+  },
+  "tr": {
+    "ui": {
+      "category": "Görüntü dönüştürme",
+      "pattern": "{a} dosyasını {b} biçimine dönüştür",
+      "quality": "Görüntü kalitesi (%)",
+      "background": "Arka plan rengi",
+      "colors": "Renk sayısı",
+      "detail": "İzleme ayrıntısı",
+      "low": "Düşük",
+      "medium": "Orta",
+      "high": "Yüksek",
+      "original": "Orijinal",
+      "result": "Sonuç",
+      "download": "Sonucu indir",
+      "zip": "ZIP indir",
+      "remove": "Kaldır",
+      "processing": "İşleniyor",
+      "done": "Tamamlandı",
+      "invalid": "Geçersiz görüntü",
+      "unsupported": "Kodlama desteklenmiyor",
+      "limit": "Girdi sınırı aşıldı",
+      "traceLimit": "Süre doldu; boyutu veya ayrıntıyı azaltın",
+      "outputLimit": "Çıktı sınırı aşıldı",
+      "failed": "Dönüştürme başarısız",
+      "traceReduced": "Çözünürlük azaltıldı; SVG görüntüleme boyutları korundu.",
+      "rasterNote": "Yerel işleme. Meta veriler ve animasyon korunmaz. JPEG şeffaflığı desteklemez; PNG kayıp ayrıntıları geri getirmez.",
+      "svgNote": "Gömülü bitmap yerine düzenlenebilir SVG yolları. Logo ve çizimler için ideal. Fotoğraf ve şeffaflık yaklaşık sonuç verir. Büyük görüntüler 1 MP’ye küçültülür."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "PNG dosyasını JPG biçimine dönüştür",
+        "description": "PNG dosyalarını ayarlanabilir kalite ve arka planla JPG biçimine dönüştürün."
+      },
+      "jpg-to-png": {
+        "title": "JPG dosyasını PNG biçimine dönüştür",
+        "description": "JPEG dosyalarını ek kayıplı kodlama olmadan PNG biçimine dönüştürün."
+      },
+      "png-to-svg": {
+        "title": "PNG dosyasını SVG biçimine dönüştür",
+        "description": "PNG dosyalarını ayarlanabilir renk ve ayrıntıyla düzenlenebilir SVG yollarına dönüştürün."
+      },
+      "png-to-webp": {
+        "title": "PNG dosyasını WebP biçimine dönüştür",
+        "description": "PNG dosyalarını ayarlanabilir kalite ve şeffaflıkla WebP biçimine dönüştürün."
+      }
+    }
+  },
+  "vi": {
+    "ui": {
+      "category": "Chuyển đổi hình ảnh",
+      "pattern": "Chuyển {a} sang {b}",
+      "quality": "Chất lượng ảnh (%)",
+      "background": "Màu nền",
+      "colors": "Số màu",
+      "detail": "Chi tiết truy vết",
+      "low": "Thấp",
+      "medium": "Trung bình",
+      "high": "Cao",
+      "original": "Bản gốc",
+      "result": "Kết quả",
+      "download": "Tải kết quả",
+      "zip": "Tải ZIP",
+      "remove": "Xóa",
+      "processing": "Đang xử lý",
+      "done": "Hoàn tất",
+      "invalid": "Ảnh không hợp lệ",
+      "unsupported": "Mã hóa không được hỗ trợ",
+      "limit": "Vượt giới hạn đầu vào",
+      "traceLimit": "Hết thời gian; giảm kích thước hoặc chi tiết",
+      "outputLimit": "Vượt giới hạn đầu ra",
+      "failed": "Chuyển đổi thất bại",
+      "traceReduced": "Độ phân giải giảm; SVG giữ kích thước hiển thị.",
+      "rasterNote": "Xử lý cục bộ. Không giữ siêu dữ liệu và hoạt ảnh. JPEG không hỗ trợ độ trong suốt; PNG không khôi phục chi tiết đã mất.",
+      "svgNote": "Đường dẫn SVG chỉnh sửa được, không nhúng bitmap. Phù hợp logo và minh họa. Ảnh chụp và độ trong suốt là xấp xỉ. Ảnh lớn giảm xuống 1 MP."
+    },
+    "catalog": {
+      "png-to-jpg": {
+        "title": "Chuyển PNG sang JPG",
+        "description": "Chuyển PNG sang JPG với chất lượng tùy chỉnh và nền đơn sắc."
+      },
+      "jpg-to-png": {
+        "title": "Chuyển JPG sang PNG",
+        "description": "Chuyển JPEG sang PNG không thêm bước mã hóa mất dữ liệu."
+      },
+      "png-to-svg": {
+        "title": "Chuyển PNG sang SVG",
+        "description": "Truy vết PNG thành đường dẫn SVG chỉnh sửa được với màu và chi tiết tùy chỉnh."
+      },
+      "png-to-webp": {
+        "title": "Chuyển PNG sang WebP",
+        "description": "Chuyển PNG sang WebP với chất lượng tùy chỉnh và độ trong suốt."
+      }
+    }
+  }
+}

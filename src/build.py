@@ -44,6 +44,7 @@ def workbench_markup(lang, runtime_packs):
 
 FORM_SAMPLES={'en': ('CONFIDENTIAL', 'APPROVED'), 'zh': ('保密', '已批准'), 'zh-TW': ('機密', '已核准'), 'ar': ('سري', 'معتمد'), 'be': ('Канфідэнцыйна', 'Ухвалена'), 'da': ('FORTROLIGT', 'GODKENDT'), 'de': ('VERTRAULICH', 'GENEHMIGT'), 'es': ('CONFIDENCIAL', 'APROBADO'), 'fr': ('CONFIDENTIEL', 'APPROUVÉ'), 'id': ('RAHASIA', 'DISETUJUI'), 'it': ('RISERVATO', 'APPROVATO'), 'nl': ('VERTROUWELIJK', 'GOEDGEKEURD'), 'pt': ('CONFIDENCIAL', 'APROVADO'), 'tr': ('GİZLİ', 'ONAYLANDI'), 'vi': ('BẢO MẬT', 'ĐÃ PHÊ DUYỆT')}
 from tool_icons import tool_icon
+from image_tools import SLUGS as IMAGE_SLUGS, body as image_body
 root=Path(__file__).resolve().parent
 base=os.environ.get('WWKNOW_BASE_PATH','/next').rstrip('/')
 requested=os.environ.get('WWKNOW_LANGUAGES',','.join(LANGUAGES) if base=='/next' else ','.join(BASE)).split(',')
@@ -55,6 +56,7 @@ out=root/'dist';out.mkdir(exist_ok=True)
 rows=json.loads((root/'tools.json').read_text());esc=html.escape
 assert not base or re.fullmatch(r'/[a-zA-Z0-9_-]+(?:/[a-zA-Z0-9_-]+)*',base),base
 for f in ['style.css','app.js','engine.js','engine-extra.js','engine-layout.js','engine-security.js','qpdf-worker.js','engine-ocr.js','engine-office.js','engine-tables.js','engine-advanced.js','advanced-ui.js','engine-imaging.js','engine-formats.js','document-check-worker.js','engine-privacy.js','privacy-worker.js','redact-ui.js','engine-pdfa.js','engine-workflow.js','engine-word.js','signature-ui.js','engine-layers.js','layer-ui.js','multi-edit-ui.js','certificate-engine.js','certificate-worker.js','owner-restrictions.mjs','workbench-core.mjs','workbench-ui.mjs','workbench.css','native-pdf-core.mjs','native-pdf-worker.mjs','engine-v20.mjs','sanitize-core.mjs','locale-runtime.mjs','legacy-shell.mjs','shell-i18n.mjs','shell-shortcuts.mjs','shell-preview.mjs']:shutil.copy2(root/f,out/f)
+shutil.copytree(root/'image-conversion',out/'image-conversion',dirs_exist_ok=True)
 style_name='style-'+hashlib.sha256((root/'style.css').read_bytes()).hexdigest()[:12]+'.css'
 shutil.copy2(root/'style.css',out/style_name)
 workbench_ui_name='workbench-ui-'+hashlib.sha256((root/'workbench-ui.mjs').read_bytes()).hexdigest()[:12]+'.mjs'
@@ -117,6 +119,12 @@ for lang in requested:
  faq_body='<article class="home-faq"><h1>'+esc(faq_title)+'</h1>'+''.join('<details><summary>'+esc(q)+icon('chevron')+'</summary><p>'+esc(a)+'</p></details>' for q,a in faq)+'</article>'
  (folder/'faq.html').write_text(page(faq_title,faq_title,faq_body,'faq'),encoding='utf-8')
  for r in rows:
+  if r[0] in IMAGE_SLUGS:
+   slug=r[0];name=tool_title(r);desc=tool_desc(r)
+   result=page(name,desc,image_body(lang,slug,name,desc,t,href,base,rows,tool_title),slug)
+   result=result.replace('</head>',f'<link rel="stylesheet" href="{base}/image-conversion/style.css"></head>',1)
+   (folder/(slug+'.html')).write_text(result)
+   continue
   slug,name,desc=r[0],tool_title(r),tool_desc(r); accept={'pdf':'.pdf,application/pdf','jpg':'.jpg,.jpeg,image/jpeg','png':'.png,image/png','image':'.jpg,.jpeg,.png,image/jpeg,image/png','webp':'.webp,image/webp','bmp':'.bmp,image/bmp','docx':'.docx,.doc,.dotx','xlsx':'.xlsx,.xls,.xltx','pptx':'.pptx,.ppt,.pps,.potx,.ppsx','rtf':'.rtf','csv':'.csv','txt':'.txt','odt':'.odt,.ott,.fodt','ods':'.ods,.ots,.fods','odp':'.odp,.otp,.fodp','mixed':'','odg':'.odg,.otg,.fodg','pages':'.pages','numbers':'.numbers','key':'.key','wpd':'.wpd','pub':'.pub','vsd':'.vsd,.vsdx','psd':'.psd','pdfcert':'.pdf,.p12,.pfx','pdfimage':'.pdf,.jpg,.jpeg,.png','tiff':'.tif,.tiff','svg':'.svg','cbz':'.cbz','gif':'.gif','avif':'.avif','json':'.json','xml':'.xml','md':'.md,.markdown','epub':'.epub','fb2':'.fb2','mobi':'.mobi','xps':'.xps,.oxps','heic':'.heic,.heif','wps':'.wps','email':'.eml,.msg,message/rfc822,application/vnd.ms-outlook'}[r[9]];multi=' multiple' if r[8]=='multi' else ''; opts=[]
   def field(key,label,placeholder='',required=False,typ='text'):
    opts.append(f'<div class="field"><label for="opt-{key}">{label}</label><input type="{typ}" id="opt-{key}" name="{key}" placeholder="{esc(placeholder,quote=True)}"'+(' required' if required else '')+'></div>')
@@ -260,7 +268,7 @@ for lang in requested:
  (folder/'terms.html').write_text(page(terms_title,terms_intro,terms_body,'terms'))
  license_title=t('Open-source components and licensing','开源组件与许可','開源元件與授權')
  license_intro=t('WWKNOW PDF Tools uses independently developed application code and third-party components under their respective licenses. Component notices do not transfer ownership of third-party software.','WWKNOW PDF Tools 使用独立开发的应用代码及按各自许可使用的第三方组件。组件声明不改变第三方软件的权利归属。','WWKNOW PDF Tools 使用獨立開發的應用程式碼及按各自授權使用的第三方元件。元件聲明不改變第三方軟體的權利歸屬。')
- notices=[('pdf-lib 1.17.1','MIT','notices/pdf-lib/LICENSE.md'),('PDF.js 5.4.624','Apache-2.0','notices/pdfjs-dist/LICENSE'),('fflate 0.8.2','MIT','notices/fflate/LICENSE'),('QPDF WASM 0.1.0','MIT wrapper; bundled notices','notices/qpdf-wasm/THIRD_PARTY_LICENSES'),('Tesseract.js / OCR','Component notices','notices/ocr/tesseract.LICENSE.md'),('EmbedPDF PDFium 2.15.1','MIT wrapper; PDFium notices','notices/embedpdf/LICENSE.pdfium'),('Certificate engine','Component inventory','notices/certificate-engine/inventory.json')]
+ notices=[('ImageTracerJS 1.2.6','Unlicense','image-conversion/UNLICENSE'),('pdf-lib 1.17.1','MIT','notices/pdf-lib/LICENSE.md'),('PDF.js 5.4.624','Apache-2.0','notices/pdfjs-dist/LICENSE'),('fflate 0.8.2','MIT','notices/fflate/LICENSE'),('QPDF WASM 0.1.0','MIT wrapper; bundled notices','notices/qpdf-wasm/THIRD_PARTY_LICENSES'),('Tesseract.js / OCR','Component notices','notices/ocr/tesseract.LICENSE.md'),('EmbedPDF PDFium 2.15.1','MIT wrapper; PDFium notices','notices/embedpdf/LICENSE.pdfium'),('Certificate engine','Component inventory','notices/certificate-engine/inventory.json')]
  links=''.join(f'<li>{esc(n)} — {esc(l)} · <a href="{base}/{esc(path)}">{t("Notice","许可声明","授權聲明")}</a></li>' for n,l,path in notices)
  license_body=f'<article class="preview"><h1>{esc(license_title)}</h1><p>{esc(license_intro)}</p><h2>{t("Browser components","浏览器组件","瀏覽器元件")}</h2><ul>{links}</ul></article>'
  (folder/'licensing.html').write_text(page(license_title,license_intro,license_body,'licensing'))

@@ -223,7 +223,8 @@
     "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Sebagian besar alat bekerja secara lokal; beberapa konversi menggunakan server kami. Informasi hukum berikut bukan klaim kepatuhan.",
     "Protects personal data and privacy in the European Union.": "Melindungi data pribadi di Uni Eropa.",
     "Provides California residents with rights concerning their personal information.": "Memberikan hak atas informasi pribadi kepada penduduk California.",
-    "Sets safeguards for protected health information in the United States.": "Mengatur perlindungan informasi kesehatan di Amerika Serikat."
+    "Sets safeguards for protected health information in the United States.": "Mengatur perlindungan informasi kesehatan di Amerika Serikat.",
+    "Image Conversion": "Konversi gambar"
   },
   "runtime": {
     "Choose…": "Pilih…",
@@ -1079,6 +1080,30 @@
       "description": "Pilih fitur dokumen yang akan dihapus secara lokal. Ini bukan jaminan bahwa teks halaman yang terlihat atau tersembunyi tidak berisi informasi sensitif.",
       "source_title": "Sanitize PDF",
       "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    },
+    "png-to-jpg": {
+      "title": "PNG ke JPG",
+      "description": "Konversi PNG ke JPG dengan kualitas dan latar belakang yang dapat diatur.",
+      "source_title": "PNG to JPG",
+      "source_description": "Convert PNG to JPG with adjustable quality and background."
+    },
+    "jpg-to-png": {
+      "title": "JPG ke PNG",
+      "description": "Konversi JPEG ke PNG tanpa pengodean lossy tambahan.",
+      "source_title": "JPG to PNG",
+      "source_description": "Convert JPG to PNG without another lossy encoding step."
+    },
+    "png-to-svg": {
+      "title": "PNG ke SVG",
+      "description": "Telusuri PNG menjadi jalur SVG yang dapat diedit dengan pengaturan warna dan detail.",
+      "source_title": "PNG to SVG",
+      "source_description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+    },
+    "png-to-webp": {
+      "title": "PNG ke WebP",
+      "description": "Konversi PNG ke WebP dengan kualitas yang dapat diatur dan transparansi.",
+      "source_title": "PNG to WebP",
+      "source_description": "Convert PNG to WebP with adjustable quality and transparency."
     }
   }
 }

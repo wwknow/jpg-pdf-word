@@ -223,7 +223,8 @@
     "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Araçların çoğu yerel çalışır; bazı dönüşümler sunucumuzu kullanır. Bu yasalar bilgi amaçlıdır ve uyumluluk iddiası değildir.",
     "Protects personal data and privacy in the European Union.": "Avrupa Birliği’nde kişisel verileri korur.",
     "Provides California residents with rights concerning their personal information.": "Kaliforniya sakinlerine kişisel bilgileri üzerinde haklar sağlar.",
-    "Sets safeguards for protected health information in the United States.": "ABD’de sağlık bilgilerinin korunmasına yönelik önlemler belirler."
+    "Sets safeguards for protected health information in the United States.": "ABD’de sağlık bilgilerinin korunmasına yönelik önlemler belirler.",
+    "Image Conversion": "Görüntü dönüştürme"
   },
   "runtime": {
     "Choose…": "Seç…",
@@ -1079,6 +1080,30 @@
       "description": "Yerel olarak kaldırılacak belge özelliklerini seçin. Bu, görünür veya gizli sayfa metninin hassas bilgi içermediğinin garantisi değildir.",
       "source_title": "Sanitize PDF",
       "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    },
+    "png-to-jpg": {
+      "title": "PNG dosyasını JPG biçimine dönüştür",
+      "description": "PNG dosyalarını ayarlanabilir kalite ve arka planla JPG biçimine dönüştürün.",
+      "source_title": "PNG to JPG",
+      "source_description": "Convert PNG to JPG with adjustable quality and background."
+    },
+    "jpg-to-png": {
+      "title": "JPG dosyasını PNG biçimine dönüştür",
+      "description": "JPEG dosyalarını ek kayıplı kodlama olmadan PNG biçimine dönüştürün.",
+      "source_title": "JPG to PNG",
+      "source_description": "Convert JPG to PNG without another lossy encoding step."
+    },
+    "png-to-svg": {
+      "title": "PNG dosyasını SVG biçimine dönüştür",
+      "description": "PNG dosyalarını ayarlanabilir renk ve ayrıntıyla düzenlenebilir SVG yollarına dönüştürün.",
+      "source_title": "PNG to SVG",
+      "source_description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+    },
+    "png-to-webp": {
+      "title": "PNG dosyasını WebP biçimine dönüştür",
+      "description": "PNG dosyalarını ayarlanabilir kalite ve şeffaflıkla WebP biçimine dönüştürün.",
+      "source_title": "PNG to WebP",
+      "source_description": "Convert PNG to WebP with adjustable quality and transparency."
     }
   }
 }

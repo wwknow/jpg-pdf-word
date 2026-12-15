@@ -7,7 +7,8 @@ const names = [
   'core-regression',
   'qa-v20-core',
   'qa-sanitize',
-  'qa-workbench'
+  'qa-workbench',
+  'qa-image-conversion'
 ];
 
 const types = {

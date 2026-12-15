@@ -223,7 +223,8 @@
     "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "La plupart des outils fonctionnent localement ; certaines conversions utilisent notre serveur. Ces lois sont présentées à titre informatif, sans déclaration de conformité.",
     "Protects personal data and privacy in the European Union.": "Protège les données personnelles dans l’Union européenne.",
     "Provides California residents with rights concerning their personal information.": "Accorde aux résidents californiens des droits sur leurs informations personnelles.",
-    "Sets safeguards for protected health information in the United States.": "Prévoit des garanties pour les informations de santé protégées aux États-Unis."
+    "Sets safeguards for protected health information in the United States.": "Prévoit des garanties pour les informations de santé protégées aux États-Unis.",
+    "Image Conversion": "Conversion d’images"
   },
   "runtime": {
     "Choose…": "Choisir…",
@@ -1079,6 +1080,30 @@
       "description": "Sélectionnez les éléments du document à supprimer localement. Cela ne garantit pas que le texte de page visible ou masqué ne contient aucune information sensible.",
       "source_title": "Sanitize PDF",
       "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    },
+    "png-to-jpg": {
+      "title": "Convertir PNG en JPG",
+      "description": "Convertissez PNG en JPG avec qualité réglable et fond uni.",
+      "source_title": "PNG to JPG",
+      "source_description": "Convert PNG to JPG with adjustable quality and background."
+    },
+    "jpg-to-png": {
+      "title": "Convertir JPG en PNG",
+      "description": "Convertissez JPEG en PNG sans nouvel encodage avec perte.",
+      "source_title": "JPG to PNG",
+      "source_description": "Convert JPG to PNG without another lossy encoding step."
+    },
+    "png-to-svg": {
+      "title": "Convertir PNG en SVG",
+      "description": "Vectorisez PNG en tracés SVG modifiables, avec couleurs et détails réglables.",
+      "source_title": "PNG to SVG",
+      "source_description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+    },
+    "png-to-webp": {
+      "title": "Convertir PNG en WebP",
+      "description": "Convertissez PNG en WebP avec qualité réglable et transparence.",
+      "source_title": "PNG to WebP",
+      "source_description": "Convert PNG to WebP with adjustable quality and transparency."
     }
   }
 }

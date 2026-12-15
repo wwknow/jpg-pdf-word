@@ -223,7 +223,8 @@
     "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Hầu hết công cụ xử lý cục bộ; một số chuyển đổi sử dụng máy chủ. Các luật sau được giới thiệu nhằm cung cấp thông tin, không phải tuyên bố tuân thủ.",
     "Protects personal data and privacy in the European Union.": "Bảo vệ dữ liệu cá nhân tại Liên minh châu Âu.",
     "Provides California residents with rights concerning their personal information.": "Trao cho cư dân California các quyền liên quan đến thông tin cá nhân.",
-    "Sets safeguards for protected health information in the United States.": "Đặt ra biện pháp bảo vệ thông tin sức khỏe tại Hoa Kỳ."
+    "Sets safeguards for protected health information in the United States.": "Đặt ra biện pháp bảo vệ thông tin sức khỏe tại Hoa Kỳ.",
+    "Image Conversion": "Chuyển đổi hình ảnh"
   },
   "runtime": {
     "Choose…": "Chọn…",
@@ -1079,6 +1080,30 @@
       "description": "Chọn các tính năng tài liệu để xóa tại cục bộ. Đây không phải là sự đảm bảo rằng văn bản trang hiển thị hoặc ẩn không chứa thông tin nhạy cảm.",
       "source_title": "Sanitize PDF",
       "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    },
+    "png-to-jpg": {
+      "title": "Chuyển PNG sang JPG",
+      "description": "Chuyển PNG sang JPG với chất lượng tùy chỉnh và nền đơn sắc.",
+      "source_title": "PNG to JPG",
+      "source_description": "Convert PNG to JPG with adjustable quality and background."
+    },
+    "jpg-to-png": {
+      "title": "Chuyển JPG sang PNG",
+      "description": "Chuyển JPEG sang PNG không thêm bước mã hóa mất dữ liệu.",
+      "source_title": "JPG to PNG",
+      "source_description": "Convert JPG to PNG without another lossy encoding step."
+    },
+    "png-to-svg": {
+      "title": "Chuyển PNG sang SVG",
+      "description": "Truy vết PNG thành đường dẫn SVG chỉnh sửa được với màu và chi tiết tùy chỉnh.",
+      "source_title": "PNG to SVG",
+      "source_description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+    },
+    "png-to-webp": {
+      "title": "Chuyển PNG sang WebP",
+      "description": "Chuyển PNG sang WebP với chất lượng tùy chỉnh và độ trong suốt.",
+      "source_title": "PNG to WebP",
+      "source_description": "Convert PNG to WebP with adjustable quality and transparency."
     }
   }
 }

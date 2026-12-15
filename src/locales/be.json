@@ -223,7 +223,8 @@
     "Most tools work locally; selected conversions use our server. These laws are introduced for information, not as claims of compliance.": "Большасць інструментаў працуе лакальна, некаторыя выкарыстоўваюць сервер. Гэта інфармацыя пра законы, а не заява аб адпаведнасці.",
     "Protects personal data and privacy in the European Union.": "Абарона асабістых даных у ЕС.",
     "Provides California residents with rights concerning their personal information.": "Правы жыхароў Каліфорніі адносна асабістай інфармацыі.",
-    "Sets safeguards for protected health information in the United States.": "Абарона медыцынскай інфармацыі ў ЗША."
+    "Sets safeguards for protected health information in the United States.": "Абарона медыцынскай інфармацыі ў ЗША.",
+    "Image Conversion": "Канвертаванне выяў"
   },
   "runtime": {
     "Choose…": "Выбраць…",
@@ -1079,6 +1080,30 @@
       "description": "Выберыце функцыі дакумента для лакальнага выдалення. Гэта не гарантуе, што бачны або схаваны тэкст старонкі не змяшчае канфідэнцыйную інфармацыю.",
       "source_title": "Sanitize PDF",
       "source_description": "Select document features to remove locally. This is not a guarantee that visible or hidden page text contains no sensitive information."
+    },
+    "png-to-jpg": {
+      "title": "PNG у JPG",
+      "description": "PNG у JPG з рэгуляванай якасцю і суцэльным фонам.",
+      "source_title": "PNG to JPG",
+      "source_description": "Convert PNG to JPG with adjustable quality and background."
+    },
+    "jpg-to-png": {
+      "title": "JPG у PNG",
+      "description": "JPEG у PNG без дадатковага кадавання са стратамі.",
+      "source_title": "JPG to PNG",
+      "source_description": "Convert JPG to PNG without another lossy encoding step."
+    },
+    "png-to-svg": {
+      "title": "PNG у SVG",
+      "description": "PNG у рэдагуемыя шляхі SVG з наладамі колераў і дэталяў.",
+      "source_title": "PNG to SVG",
+      "source_description": "Trace PNG into editable SVG vector paths with adjustable colors and detail."
+    },
+    "png-to-webp": {
+      "title": "PNG у WebP",
+      "description": "PNG у WebP з рэгуляванай якасцю і празрыстасцю.",
+      "source_title": "PNG to WebP",
+      "source_description": "Convert PNG to WebP with adjustable quality and transparency."
     }
   }
 }

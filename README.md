@@ -5,7 +5,11 @@ Research and benchmark dataset: https://github.com/wwknow/wwknow-pdf-benchmarks
 
 **Source distribution — build and deploy on your own infrastructure.**
 
-The source catalog defines 130 tools and builds 15 language versions. English, Simplified Chinese and Traditional Chinese are the base languages. Twelve additional translations are available as **Beta** (Arabic, Belarusian, Danish, German, Spanish, French, Indonesian, Italian, Dutch, Portuguese, Turkish and Vietnamese). Full semantic and native-language review remains pending; use the base-language version if wording is unclear. Sample-based functional coverage does not guarantee fidelity for every input format or complex document.
+The source catalog defines 134 tools and builds 15 language versions. English, Simplified Chinese and Traditional Chinese are the base languages. Twelve additional translations are available as **Beta** (Arabic, Belarusian, Danish, German, Spanish, French, Indonesian, Italian, Dutch, Portuguese, Turkish and Vietnamese). Full semantic and native-language review remains pending; use the base-language version if wording is unclear. Sample-based functional coverage does not guarantee fidelity for every input format or complex document.
+
+## Image conversion
+
+PNG to JPG, JPG to PNG, PNG to SVG and PNG to WebP run locally in the browser. Batch conversion, previews and ZIP downloads are included. SVG uses ImageTracerJS to create vector paths; it approximates photos and transparency, and traces large inputs at up to 1 megapixel. The browser must support the selected encoder. Metadata and animation are not retained.
 
 ## Build and run
 

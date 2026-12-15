@@ -8,6 +8,7 @@ The Apache-2.0 license covers first-party application source only. This reposito
 | --- | --- | --- |
 | [pdf-lib](https://github.com/Hopding/pdf-lib) | 1.17.1 | MIT |
 | [PDF.js](https://github.com/mozilla/pdf.js) | 5.4.624 | Apache-2.0; preserve bundled CMap, font, and WASM notices |
+| [ImageTracerJS](https://github.com/jankovicsandras/imagetracerjs) | 1.2.6 | Unlicense; original source, notice and verified package inventory in src/image-conversion/ |
 | [fflate](https://github.com/101arrowz/fflate) | 0.8.2 | MIT |
 | [QPDF WASM](https://github.com/arshad-shah/qpdf-wasm) | 0.1.0 | MIT wrapper; QPDF 12.2.0 Apache-2.0; zlib and libjpeg-turbo notices |
 | [Tesseract.js](https://github.com/naptha/tesseract.js) | 6.0.1 | Apache-2.0 |
