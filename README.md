@@ -1,30 +1,60 @@
 # JPG to PDF, PDF to Word & Free PDF Tools
 
-WWKNOW's self-hosted document toolkit. Official online service: https://pdf.controlcn.com/
-Research and benchmark dataset: https://github.com/wwknow/wwknow-pdf-benchmarks
+[![PNG to WebP demo showing file selection, conversion, a side-by-side preview and download](docs/media/png-to-webp.gif)](https://pdf.controlcn.com/png-to-webp)
 
-**Source distribution — build and deploy on your own infrastructure.**
+[![Live demo](https://img.shields.io/badge/Live_demo-Open_WWKNOW_PDF-1463df?style=for-the-badge)](https://pdf.controlcn.com/)
+[![Release](https://img.shields.io/github/v/release/wwknow/jpg-pdf-word)](https://github.com/wwknow/jpg-pdf-word/releases/latest)
+[![Docker Compose](https://img.shields.io/badge/Docker-Compose_v2-1769aa)](#run-with-docker)
+[![License](https://img.shields.io/badge/license-Apache--2.0-257456)](LICENSE)
 
-The source catalog defines 134 tools and builds 15 language versions. English, Simplified Chinese and Traditional Chinese are the base languages. Twelve additional translations are available as **Beta** (Arabic, Belarusian, Danish, German, Spanish, French, Indonesian, Italian, Dutch, Portuguese, Turkish and Vietnamese). Full semantic and native-language review remains pending; use the base-language version if wording is unclear. Sample-based functional coverage does not guarantee fidelity for every input format or complex document.
+**WWKNOW PDF** brings 134 document and image tools into one self-hosted web app. [Try it online](https://pdf.controlcn.com/) or [run your own instance](#run-with-docker).
 
-## Image conversion
+| What you want to do | Open a tool | Where files are processed |
+| --- | --- | --- |
+| Combine photos into a PDF | [JPG to PDF](https://pdf.controlcn.com/jpg-to-pdf) | Browser |
+| Edit a PDF in Word | [PDF to DOCX](https://pdf.controlcn.com/pdf-to-docx) | Browser |
+| Convert images in batches | [PNG to JPG](https://pdf.controlcn.com/png-to-jpg) · [JPG to PNG](https://pdf.controlcn.com/jpg-to-png) · [PNG to WebP](https://pdf.controlcn.com/png-to-webp) | Browser |
+| Trace a logo into vector paths | [PNG to SVG](https://pdf.controlcn.com/png-to-svg) | Browser |
 
-PNG to JPG, JPG to PNG, PNG to SVG and PNG to WebP run locally in the browser. Batch conversion, previews and ZIP downloads are included. SVG uses ImageTracerJS to create vector paths; it approximates photos and transparency, and traces large inputs at up to 1 megapixel. The browser must support the selected encoder. Metadata and animation are not retained.
+**Try the demo above.** Choose a PNG, set the quality, select **Process files**, compare the previews and download the WebP. For multiple files, you can download a ZIP.
 
-## Build and run
+<details>
+<summary>View the homepage screenshot</summary>
 
-Install Docker Engine with Docker Compose v2. In the repository root:
+![WWKNOW PDF homepage with language and theme selectors](docs/media/home.png)
+
+</details>
+
+## Run with Docker
+
+With Docker Engine and Docker Compose v2 installed, run the following from a terminal.
 
 ```sh
+git clone https://github.com/wwknow/jpg-pdf-word.git
+cd jpg-pdf-word
 docker compose up -d --build
 ```
 
-Open http://localhost:8080/ on the deployment host. A first build fetches pinned npm dependencies and upstream container and system packages. The build does not require WWKNOW production credentials or services. Configure BIND_ADDRESS, PORT and the exact comma-separated PUBLIC_ORIGINS if serving via an HTTPS reverse proxy. Do not expose the converter backends directly or use wildcard origins. Files sent to server conversion tools are processed by the instance you are using, not forwarded to the official WWKNOW service. Self-hosted operators must provide accurate privacy notices for their own infrastructure.
+Open [localhost:8080](http://localhost:8080/) on the deployment host. Check service status with `docker compose ps`. Stop with `docker compose down`. Only use `docker compose down -v` if you intend to remove the runtime socket volumes.
 
-Most tools process locally in the browser; office, advanced document formats and selected compliance conversions upload to your own instance. Resource-intensive tools have size, concurrency and timeout limits. Conversion workers run without external networking, use isolated Unix sockets and do not use production volumes.
+The first build fetches pinned npm dependencies, upstream containers and system packages. It requires no WWKNOW production credentials. For an HTTPS reverse proxy, configure `BIND_ADDRESS`, `PORT` and the exact comma-separated `PUBLIC_ORIGINS`. Keep converter backends private and avoid wildcard origins.
 
-Stop the deployment with `docker compose down`. Use `docker compose down -v` only when you intend to remove this project's runtime socket volumes.
+## Where your files go
+
+Most tools process files in your browser. Office, advanced document formats and selected compliance conversions send files to the instance you use. On a self-hosted installation, those files stay on your infrastructure. Check the tool's processing notice before choosing sensitive files.
+
+Conversion workers use isolated Unix sockets without external networking or production volumes. Resource-intensive tools enforce size, concurrency and timeout limits. Operators must provide privacy notices that describe their own deployment.
+
+## Languages and conversion limits
+
+The 15 language versions include [English](https://pdf.controlcn.com/), [简体中文](https://pdf.controlcn.com/zh/) and [繁體中文](https://pdf.controlcn.com/zh-TW/).
+
+**Beta** translations include Arabic, Belarusian, Danish, German, Spanish, French, Indonesian, Italian, Dutch, Portuguese, Turkish and Vietnamese. Native-language review is pending. Refer to a base language if wording is unclear.
+
+The four image tools above support previews and ZIP downloads. The browser must support the selected encoder. Metadata and animation are discarded. ImageTracerJS approximates photos and transparency when tracing SVG paths and limits tracing to 1 megapixel.
+
+Complex documents may lose formatting. Compare results against the original before relying on them. See the [research and benchmark dataset](https://github.com/wwknow/wwknow-pdf-benchmarks).
 
 ## License
 
-First-party application source: Apache-2.0. Dependencies retain their separate licenses; see THIRD_PARTY.md. The license does not grant rights to WWKNOW trademarks.
+First-party application source is licensed under [Apache-2.0](LICENSE). Dependencies retain their [separate licenses](THIRD_PARTY.md). The license grants no rights to WWKNOW trademarks.

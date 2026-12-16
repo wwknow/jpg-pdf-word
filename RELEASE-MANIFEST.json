@@ -5,7 +5,7 @@
     "Dockerfile.frontend": "3e7bbed6e0cd613fb0edeb44860a7ef9a6254b741c781b10103b7dfe2afe1eed",
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "NOTICE": "46fd9e58426bb4a724a79bd215d23bd9bf80ebff5dd4c8a14cef53aaa596f1bc",
-    "README.md": "ec856cea020d837aee7b08402f8a08041bed3ad4cc29780d040edbbeb070f726",
+    "README.md": "33441f0b074a42aa4139b1ccde43cfda3a96718e52da815951883eb657853469",
     "THIRD_PARTY.md": "0449b4ed85378947bff4676c082678596b2fb24c8006369c7f460d4ec23aa933",
     "compose.yaml": "231bf0ca7f8ddfdc700309906d4c056a42b13868e823ed9fae499ba9b7cf9c2a",
     "dependencies/ocr/package-lock.json": "852eb103b167b5334eb3c1aab6e52f38f9d65adb020ef4dc5ef02d4dd3f0880e",
@@ -15,6 +15,9 @@
     "dependencies/signature/core-entry.mjs": "ae66d18f699789d644ae0627dbfe0864d7aae536a9687cab959949af0d146d25",
     "dependencies/signature/package-lock.json": "89699ea9230a72f94da5e3cac890108e1706d71e3b94d96545937f5b9fe3f599",
     "dependencies/signature/package.json": "50e10abee476e63edc1fc6f2d4f63bdd6aea0820f88386be7cd9bbd598249e0c",
+    "docs/media/home.png": "0b3bfa1a645284755f8ce24cb06882e7aba4f7540e2bb7c87efde2027d9d2a6e",
+    "docs/media/png-to-webp.gif": "92d672292cc83022d197bb198fa108ff5400002c0b71788531e1496f1bf8efd0",
+    "docs/media/social-preview.png": "20b7349d6d965b5300d193f69083abb610ae9dd66663991a75182543181401ab",
     "nginx.conf": "ae690e30c0234c37ffd9d437e4903276556f8e33723662771d3b047201c7bb29",
     "services/.dockerignore": "d3710c4222ad9ee13bc27bf0ca23b7817a95adb7c27df6cb77a684b95c1e4d15",
     "services/Dockerfile.advanced": "6d1d3f5172b04e6d769dac4cc123faf68037ef211a6b125daa7d17fc66f95188",
@@ -119,5 +122,5 @@
   },
   "generated_from": "canonical application source + distribution adapters",
   "license_status": "Apache-2.0 first-party source; separate third-party licenses; publication requires release gate",
-  "source_digest": "bc9bdce96e3d20f976ad2d02fdb051ef7871bc9a3f1e3d21c9771b08e3d90788"
+  "source_digest": "8850976a7359532ef6612f507142e7d1ee48f1240a8bd8827076baf544d49d01"
 }
