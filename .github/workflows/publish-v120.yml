@@ -1,0 +1,83 @@
+name: Publish verified v1.2.0 containers
+on:
+  push:
+    branches: [distribution-v1.2.0]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-v120
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'wwknow/jpg-pdf-word' && github.ref == 'refs/heads/distribution-v1.2.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      packages: write
+    steps:
+      - name: Retrieve audited source and publication adapter
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch distribution-v1.2.0 https://github.com/wwknow/jpg-pdf-word.git adapter
+          test "$(git -C adapter rev-parse HEAD)" = "$GITHUB_SHA"
+          git clone --depth 1 --branch v1.2.0 https://github.com/wwknow/jpg-pdf-word.git app
+          test "$(git -C app rev-parse HEAD)" = 2b89e27aa7b87c641ba06fcb20ef82f4c9bb5faf
+          cd app
+          docker compose build frontend advanced
+      - name: Verify audited package and runtime versions and source archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 adapter/distribution/verify.py
+          python3 adapter/distribution/make-source-supplement.py
+          for role in frontend advanced; do
+            docker build --pull=false -t "jpg-pdf-word-$role:release-v1.2.0" "adapter/distribution/image-$role"
+          done
+          docker compose -f adapter/distribution/compose.ghcr.yaml config --quiet
+      - name: Verify source tag and login to GHCR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C app rev-parse HEAD)" = 2b89e27aa7b87c641ba06fcb20ef82f4c9bb5faf
+          printf '%s\n' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Publish versioned frontend and advanced images
+        shell: bash
+        run: |
+          set -euo pipefail
+          for role in frontend advanced; do
+            ref="ghcr.io/wwknow/jpg-pdf-word-$role:v1.2.0"
+            docker tag "jpg-pdf-word-$role:release-v1.2.0" "$ref"
+            docker push "$ref"
+            docker buildx imagetools inspect "$ref"
+          done
+      - name: Publish or verify GitHub release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd adapter/distribution
+          if gh release view v1.2.0 --repo wwknow/jpg-pdf-word >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/release-check"
+            gh release download v1.2.0 --repo wwknow/jpg-pdf-word --pattern binary-manifest.json --pattern compose.ghcr.yaml --pattern jpg-pdf-word-v1.2.0-expat-corresponding-source.tar --dir "$RUNNER_TEMP/release-check"
+            cmp binary-manifest.json "$RUNNER_TEMP/release-check/binary-manifest.json"
+            cmp compose.ghcr.yaml "$RUNNER_TEMP/release-check/compose.ghcr.yaml"
+            cmp jpg-pdf-word-v1.2.0-expat-corresponding-source.tar "$RUNNER_TEMP/release-check/jpg-pdf-word-v1.2.0-expat-corresponding-source.tar"
+          else
+            gh release create v1.2.0 --repo wwknow/jpg-pdf-word --verify-tag --title "v1.2.0 - SVG and WebP to PNG" --notes-file release-notes.md binary-manifest.json compose.ghcr.yaml jpg-pdf-word-v1.2.0-expat-corresponding-source.tar
+          fi
+      - name: Update latest tags after both images and release are verified
+        shell: bash
+        run: |
+          set -euo pipefail
+          for role in frontend advanced; do
+            ref="ghcr.io/wwknow/jpg-pdf-word-$role"
+            docker tag "$ref:v1.2.0" "$ref:latest"
+            docker push "$ref:latest"
+          done
+          docker logout ghcr.io

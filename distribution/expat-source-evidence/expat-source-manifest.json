@@ -1,0 +1,26 @@
+{
+  "InRelease_sha256": "0708e4449b7355e923e67833890c55cba0d341f870c26f1cb086426892da28df",
+  "archive_keyring_sha256": "506b815cbb32d9b6066b4a2aa524071e071761e7e7f68c3ac74f3061ba852017",
+  "binary": "libexpat1:amd64",
+  "component": "expat",
+  "origin": "https://deb.debian.org/debian-security/pool/updates/main/e/expat",
+  "scope": "Exact Debian expat source package including original tar and Debian patch/build rules. Other unchanged third-party source archives remain applicable.",
+  "signature_verified": true,
+  "signed_index_sha256": "01a4cb74477898f5429aee9acdcf268c9eacbd9892660455b74a026636c1f124",
+  "source_files": {
+    "expat_2.5.0-1+deb12u6.debian.tar.xz": {
+      "bytes": 83092,
+      "sha256": "665dd69d4259d7fd7c0bc4bf4caff586eeb47315c1fbc65137b5998dc3880468"
+    },
+    "expat_2.5.0-1+deb12u6.dsc": {
+      "bytes": 2032,
+      "sha256": "d2e94b02e0b74273163249eb9e9baff0addef2b40def864f9f11e2ec1543fd46"
+    },
+    "expat_2.5.0.orig.tar.gz": {
+      "bytes": 8320988,
+      "sha256": "ab00ee05c7067fd10a35c5d2a4922ebba746ddd50ff83b79c828da17bbdf1757"
+    }
+  },
+  "source_reconstruction_verified": true,
+  "version": "2.5.0-1+deb12u6"
+}

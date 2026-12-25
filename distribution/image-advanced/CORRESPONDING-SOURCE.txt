@@ -1,0 +1,7 @@
+JPG PDF Word v1.2.0, advanced
+First-party source and build recipes: https://github.com/wwknow/jpg-pdf-word/tree/v1.2.0
+Third-party source archive (all unchanged component versions except expat): https://github.com/wwknow/jpg-pdf-word/releases/download/v1.0.0/jpg-pdf-word-v1.0.0-advanced-corresponding-source.tar
+Third-party SHA-256 checksums: https://github.com/wwknow/jpg-pdf-word/releases/download/v1.0.0/binary-source-SHA256SUMS.txt
+The v1.0.0 archive supplies the unchanged third-party dependencies. The updated Debian expat 2.5.0-1+deb12u6 exact corresponding source (libexpat1) is supplied separately below; v1.2.0 supplies the updated application source.
+Expat supplement: https://github.com/wwknow/jpg-pdf-word/releases/download/v1.2.0/jpg-pdf-word-v1.2.0-expat-corresponding-source.tar
+Supplement checksums: binary-manifest.json attached to the v1.2.0 release.

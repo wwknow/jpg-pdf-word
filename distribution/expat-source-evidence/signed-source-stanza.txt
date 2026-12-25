@@ -1,0 +1,21 @@
+Package: expat
+Binary: libexpat1-dev, libexpat1, libexpat1-udeb, expat
+Version: 2.5.0-1+deb12u6
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Build-Depends: debhelper-compat (= 13), docbook-to-man, docbook2x <!stage1>, libbsd-dev [kfreebsd-amd64 kfreebsd-i386 hurd-i386]
+Architecture: any
+Standards-Version: 4.6.0
+Format: 3.0 (quilt)
+Checksums-Sha256:
+ d2e94b02e0b74273163249eb9e9baff0addef2b40def864f9f11e2ec1543fd46 2032 expat_2.5.0-1+deb12u6.dsc
+ ab00ee05c7067fd10a35c5d2a4922ebba746ddd50ff83b79c828da17bbdf1757 8320988 expat_2.5.0.orig.tar.gz
+ 665dd69d4259d7fd7c0bc4bf4caff586eeb47315c1fbc65137b5998dc3880468 83092 expat_2.5.0-1+deb12u6.debian.tar.xz
+Homepage: https://libexpat.github.io/
+Package-List: 
+ expat deb text optional arch=any
+ libexpat1 deb libs optional arch=any
+ libexpat1-dev deb libdevel optional arch=any
+ libexpat1-udeb udeb debian-installer optional arch=any profile=!noudeb profile:v1=!noudeb
+Directory: pool/updates/main/e/expat
+Priority: optional
+Section: libs
