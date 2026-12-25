@@ -8,7 +8,8 @@ const names = [
   'qa-v20-core',
   'qa-sanitize',
   'qa-workbench',
-  'qa-image-conversion'
+  'qa-image-conversion',
+  'qa-png-inputs'
 ];
 
 const types = {

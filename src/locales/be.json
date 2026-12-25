@@ -1104,6 +1104,18 @@
       "description": "PNG у WebP з рэгуляванай якасцю і празрыстасцю.",
       "source_title": "PNG to WebP",
       "source_description": "Convert PNG to WebP with adjustable quality and transparency."
+    },
+    "svg-to-png": {
+      "title": "SVG у PNG",
+      "description": "Пераўтварыце статычны SVG у PNG на прыладзе з празрыстасцю і патрэбнымі памерамі.",
+      "source_title": "SVG to PNG",
+      "source_description": "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions."
+    },
+    "webp-to-png": {
+      "title": "WebP у PNG",
+      "description": "Пераўтварыце статычны WebP у PNG з празрыстасцю. Страчаныя пры сцісканні дэталі не адновяцца.",
+      "source_title": "WebP to PNG",
+      "source_description": "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored."
     }
   }
 }

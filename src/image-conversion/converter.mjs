@@ -38,6 +38,7 @@ function trace(image,colors,detail,width,height){
  });
 }
 export async function convertImage(slug,file,options={}){
+ if(slug==="svg-to-png"||slug==="webp-to-png"){const {reversePNG}=await import("./png-inputs.mjs");return reversePNG(slug==="svg-to-png"?"svg":"webp",file,options)}
  const spec=formats[slug];if(!spec)fail('unsupported');
  if(!file.size||file.size>MAX_BYTES)fail('limit');
  const a=new Uint8Array(await file.arrayBuffer());inspectHeader(a,spec[0]);

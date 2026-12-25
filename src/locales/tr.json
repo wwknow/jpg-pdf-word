@@ -1104,6 +1104,18 @@
       "description": "PNG dosyalarını ayarlanabilir kalite ve şeffaflıkla WebP biçimine dönüştürün.",
       "source_title": "PNG to WebP",
       "source_description": "Convert PNG to WebP with adjustable quality and transparency."
+    },
+    "svg-to-png": {
+      "title": "SVG dosyasını PNG biçimine dönüştür",
+      "description": "Statik SVG dosyasını cihazınızda PNG olarak işleyin, saydamlığı koruyun ve piksel boyutlarını seçin.",
+      "source_title": "SVG to PNG",
+      "source_description": "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions."
+    },
+    "webp-to-png": {
+      "title": "WebP dosyasını PNG biçimine dönüştür",
+      "description": "Statik WebP dosyasını saydamlığı koruyarak PNG biçimine dönüştürün. Sıkıştırmada kaybolan ayrıntılar geri gelmez.",
+      "source_title": "WebP to PNG",
+      "source_description": "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored."
     }
   }
 }

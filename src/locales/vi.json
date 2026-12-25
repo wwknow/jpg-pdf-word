@@ -1104,6 +1104,18 @@
       "description": "Chuyển PNG sang WebP với chất lượng tùy chỉnh và độ trong suốt.",
       "source_title": "PNG to WebP",
       "source_description": "Convert PNG to WebP with adjustable quality and transparency."
+    },
+    "svg-to-png": {
+      "title": "Chuyển SVG sang PNG",
+      "description": "Kết xuất SVG tĩnh thành PNG trên thiết bị, giữ độ trong suốt và chọn kích thước điểm ảnh.",
+      "source_title": "SVG to PNG",
+      "source_description": "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions."
+    },
+    "webp-to-png": {
+      "title": "Chuyển WebP sang PNG",
+      "description": "Đổi WebP tĩnh sang PNG, giữ độ trong suốt. Không thể phục hồi chi tiết đã mất khi nén.",
+      "source_title": "WebP to PNG",
+      "source_description": "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored."
     }
   }
 }

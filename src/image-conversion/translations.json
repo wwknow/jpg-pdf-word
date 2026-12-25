@@ -25,7 +25,13 @@
       "failed": "Conversion failed",
       "traceReduced": "Tracing resolution reduced; original SVG display dimensions retained.",
       "rasterNote": "Local processing. Metadata and animation are not retained. JPEG cannot retain transparency; PNG cannot recover lost JPEG detail.",
-      "svgNote": "Editable SVG paths, not embedded bitmaps. Best for logos and illustrations. Photos and transparency are approximated. Large images are reduced to 1 MP for tracing."
+      "svgNote": "Editable SVG paths, not embedded bitmaps. Best for logos and illustrations. Photos and transparency are approximated. Large images are reduced to 1 MP for tracing.",
+      "width": "Width (px)",
+      "height": "Height (px)",
+      "unsafeSvg": "Only static shapes and text are supported; no scripts, stylesheets or external resources.",
+      "animated": "Animated WebP is not supported. Choose a still WebP.",
+      "staticSvgNote": "Only static shapes and text are supported; no scripts, stylesheets or external resources. SVG ≤ 2 MiB. Both fields are optional. Set one dimension to keep the aspect ratio.",
+      "staticWebpNote": "Animated WebP is not supported. Choose a still WebP. Both fields are optional. Set one dimension to keep the aspect ratio."
     },
     "catalog": {
       "png-to-jpg": {
@@ -43,6 +49,14 @@
       "png-to-webp": {
         "title": "PNG to WebP",
         "description": "Convert PNG to WebP with adjustable quality and transparency."
+      },
+      "svg-to-png": {
+        "title": "SVG to PNG",
+        "description": "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions."
+      },
+      "webp-to-png": {
+        "title": "WebP to PNG",
+        "description": "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored."
       }
     }
   },
@@ -72,7 +86,13 @@
       "failed": "转换失败",
       "traceReduced": "描摹分辨率已降低，SVG 保留原显示尺寸。",
       "rasterNote": "本地处理，不保留元数据和动画。JPEG 不支持透明度，PNG 无法恢复 JPEG 已损失的细节。",
-      "svgNote": "生成可编辑 SVG 路径，而非嵌入位图。适合标志和插画。照片及透明度为近似结果；大图缩小至100万像素后描摹。"
+      "svgNote": "生成可编辑 SVG 路径，而非嵌入位图。适合标志和插画。照片及透明度为近似结果；大图缩小至100万像素后描摹。",
+      "width": "宽度 (px)",
+      "height": "高度 (px)",
+      "unsafeSvg": "仅支持静态图形和文字，不支持脚本、样式表或外部资源。",
+      "animated": "不支持动态 WebP，请选择静态 WebP。",
+      "staticSvgNote": "仅支持静态图形和文字，不支持脚本、样式表或外部资源。 SVG ≤ 2 MiB. 尺寸可留空；只填一边可保持宽高比。",
+      "staticWebpNote": "不支持动态 WebP，请选择静态 WebP。 尺寸可留空；只填一边可保持宽高比。"
     },
     "catalog": {
       "png-to-jpg": {
@@ -90,6 +110,14 @@
       "png-to-webp": {
         "title": "PNG 转 WebP",
         "description": "PNG 转 WebP，支持质量调节及透明度。"
+      },
+      "svg-to-png": {
+        "title": "SVG 转 PNG",
+        "description": "在本机将静态 SVG 渲染为 PNG，保留透明背景，可指定像素尺寸。"
+      },
+      "webp-to-png": {
+        "title": "WebP 转 PNG",
+        "description": "在本机将静态 WebP 转为 PNG，保留透明度；无法还原有损 WebP 已丢失的细节。"
       }
     }
   },
@@ -119,7 +147,13 @@
       "failed": "轉換失敗",
       "traceReduced": "描摹解析度已降低，SVG 保留原顯示尺寸。",
       "rasterNote": "本機處理，不保留中繼資料和動畫。JPEG 不支援透明度，PNG 無法恢復 JPEG 已損失的細節。",
-      "svgNote": "產生可編輯 SVG 路徑，而非嵌入點陣圖。適合標誌及插畫。照片及透明度為近似結果；大圖縮小至100萬像素後描摹。"
+      "svgNote": "產生可編輯 SVG 路徑，而非嵌入點陣圖。適合標誌及插畫。照片及透明度為近似結果；大圖縮小至100萬像素後描摹。",
+      "width": "寬度 (px)",
+      "height": "高度 (px)",
+      "unsafeSvg": "僅支援靜態圖形與文字，不支援指令碼、樣式表或外部資源。",
+      "animated": "不支援動態 WebP，請選擇靜態 WebP。",
+      "staticSvgNote": "僅支援靜態圖形與文字，不支援指令碼、樣式表或外部資源。 SVG ≤ 2 MiB. 尺寸可留白；只填一邊即可維持長寬比。",
+      "staticWebpNote": "不支援動態 WebP，請選擇靜態 WebP。 尺寸可留白；只填一邊即可維持長寬比。"
     },
     "catalog": {
       "png-to-jpg": {
@@ -137,6 +171,14 @@
       "png-to-webp": {
         "title": "PNG 轉 WebP",
         "description": "PNG 轉 WebP，支援品質調整及透明度。"
+      },
+      "svg-to-png": {
+        "title": "SVG 轉 PNG",
+        "description": "在裝置上將靜態 SVG 算繪成 PNG，保留透明背景並可指定像素尺寸。"
+      },
+      "webp-to-png": {
+        "title": "WebP 轉 PNG",
+        "description": "在裝置上將靜態 WebP 轉成 PNG 並保留透明度；無法還原有損 WebP 已失去的細節。"
       }
     }
   },
@@ -166,7 +208,13 @@
       "failed": "فشل التحويل",
       "traceReduced": "تم خفض دقة التتبع مع الحفاظ على أبعاد عرض SVG الأصلية.",
       "rasterNote": "معالجة محلية. لا تُحفظ البيانات الوصفية أو الحركة. لا يدعم JPEG الشفافية ولا يستعيد PNG التفاصيل المفقودة.",
-      "svgNote": "مسارات SVG قابلة للتحرير وليست صورًا نقطية مضمنة. مناسبة للشعارات والرسوم؛ الصور والشفافية تقريبية. تُصغّر الصور الكبيرة إلى ميغابكسل واحد للتتبع."
+      "svgNote": "مسارات SVG قابلة للتحرير وليست صورًا نقطية مضمنة. مناسبة للشعارات والرسوم؛ الصور والشفافية تقريبية. تُصغّر الصور الكبيرة إلى ميغابكسل واحد للتتبع.",
+      "width": "العرض (px)",
+      "height": "الارتفاع (px)",
+      "unsafeSvg": "يُسمح بالأشكال والنصوص الثابتة فقط، دون نصوص برمجية أو أوراق أنماط أو موارد خارجية.",
+      "animated": "لا يُدعم WebP المتحرك. اختر صورة ثابتة.",
+      "staticSvgNote": "يُسمح بالأشكال والنصوص الثابتة فقط، دون نصوص برمجية أو أوراق أنماط أو موارد خارجية. SVG ≤ 2 MiB. الأبعاد اختيارية. أدخل بُعدًا واحدًا للحفاظ على النسب.",
+      "staticWebpNote": "لا يُدعم WebP المتحرك. اختر صورة ثابتة. الأبعاد اختيارية. أدخل بُعدًا واحدًا للحفاظ على النسب."
     },
     "catalog": {
       "png-to-jpg": {
@@ -184,6 +232,14 @@
       "png-to-webp": {
         "title": "تحويل PNG إلى WebP",
         "description": "حوّل PNG إلى WebP مع ضبط الجودة والشفافية."
+      },
+      "svg-to-png": {
+        "title": "تحويل SVG إلى PNG",
+        "description": "حوّل SVG ثابتًا إلى PNG محليًا مع الحفاظ على الشفافية واختيار الأبعاد."
+      },
+      "webp-to-png": {
+        "title": "تحويل WebP إلى PNG",
+        "description": "حوّل WebP ثابتًا إلى PNG محليًا مع الشفافية. لا يستعيد التحويل التفاصيل المفقودة بالضغط."
       }
     }
   },
@@ -213,7 +269,13 @@
       "failed": "Памылка пераўтварэння",
       "traceReduced": "Разрозненне трасіроўкі паменшана; памеры SVG захаваны.",
       "rasterNote": "Лакальная апрацоўка. Метаданыя і анімацыя не захоўваюцца. JPEG не падтрымлівае празрыстасць; PNG не аднаўляе страчаныя дэталі.",
-      "svgNote": "Рэдагуемыя шляхі SVG, а не ўбудаваны растр. Для лагатыпаў і ілюстрацый; фота і празрыстасць набліжаныя. Вялікія выявы памяншаюцца да 1 мегапікселя."
+      "svgNote": "Рэдагуемыя шляхі SVG, а не ўбудаваны растр. Для лагатыпаў і ілюстрацый; фота і празрыстасць набліжаныя. Вялікія выявы памяншаюцца да 1 мегапікселя.",
+      "width": "Шырыня (px)",
+      "height": "Вышыня (px)",
+      "unsafeSvg": "Толькі статычныя фігуры і тэкст, без скрыптоў, табліц стыляў і знешніх рэсурсаў.",
+      "animated": "Анімаваны WebP не падтрымліваецца. Выберыце статычны файл.",
+      "staticSvgNote": "Толькі статычныя фігуры і тэкст, без скрыптоў, табліц стыляў і знешніх рэсурсаў. SVG ≤ 2 MiB. Абодва палі неабавязковыя. Задайце адзін памер, каб захаваць прапорцыі.",
+      "staticWebpNote": "Анімаваны WebP не падтрымліваецца. Выберыце статычны файл. Абодва палі неабавязковыя. Задайце адзін памер, каб захаваць прапорцыі."
     },
     "catalog": {
       "png-to-jpg": {
@@ -231,6 +293,14 @@
       "png-to-webp": {
         "title": "PNG у WebP",
         "description": "PNG у WebP з рэгуляванай якасцю і празрыстасцю."
+      },
+      "svg-to-png": {
+        "title": "SVG у PNG",
+        "description": "Пераўтварыце статычны SVG у PNG на прыладзе з празрыстасцю і патрэбнымі памерамі."
+      },
+      "webp-to-png": {
+        "title": "WebP у PNG",
+        "description": "Пераўтварыце статычны WebP у PNG з празрыстасцю. Страчаныя пры сцісканні дэталі не адновяцца."
       }
     }
   },
@@ -260,7 +330,13 @@
       "failed": "Konvertering mislykkedes",
       "traceReduced": "Sporingsopløsning reduceret; SVG bevarer visningsmålene.",
       "rasterNote": "Lokal behandling. Metadata og animation bevares ikke. JPEG understøtter ikke gennemsigtighed; PNG genskaber ikke tabte detaljer.",
-      "svgNote": "Redigerbare SVG-stier, ikke indlejrede bitmaps. Bedst til logoer og illustrationer. Fotos og gennemsigtighed tilnærmes. Store billeder reduceres til 1 MP."
+      "svgNote": "Redigerbare SVG-stier, ikke indlejrede bitmaps. Bedst til logoer og illustrationer. Fotos og gennemsigtighed tilnærmes. Store billeder reduceres til 1 MP.",
+      "width": "Bredde (px)",
+      "height": "Højde (px)",
+      "unsafeSvg": "Kun statiske former og tekst. Ingen scripts, typografiark eller eksterne ressourcer.",
+      "animated": "Animeret WebP understøttes ikke. Vælg en stillestående WebP.",
+      "staticSvgNote": "Kun statiske former og tekst. Ingen scripts, typografiark eller eksterne ressourcer. SVG ≤ 2 MiB. Begge mål er valgfrie. Angiv ét for at bevare formatforholdet.",
+      "staticWebpNote": "Animeret WebP understøttes ikke. Vælg en stillestående WebP. Begge mål er valgfrie. Angiv ét for at bevare formatforholdet."
     },
     "catalog": {
       "png-to-jpg": {
@@ -278,6 +354,14 @@
       "png-to-webp": {
         "title": "PNG til WebP",
         "description": "PNG til WebP med justerbar kvalitet og gennemsigtighed."
+      },
+      "svg-to-png": {
+        "title": "SVG til PNG",
+        "description": "Gengiv en statisk SVG som PNG lokalt med gennemsigtighed og valgfri pixelmål."
+      },
+      "webp-to-png": {
+        "title": "WebP til PNG",
+        "description": "Konvertér en statisk WebP til PNG med gennemsigtighed. Tabte detaljer fra komprimering gendannes ikke."
       }
     }
   },
@@ -307,7 +391,13 @@
       "failed": "Konvertierung fehlgeschlagen",
       "traceReduced": "Auflösung reduziert; SVG-Anzeigemaße bleiben erhalten.",
       "rasterNote": "Lokale Verarbeitung. Metadaten und Animation bleiben nicht erhalten. JPEG unterstützt keine Transparenz; PNG stellt verlorene Details nicht wieder her.",
-      "svgNote": "Bearbeitbare SVG-Pfade statt Rasterbildern. Ideal für Logos und Illustrationen. Fotos und Transparenz sind Näherungen. Große Bilder werden auf 1 MP verkleinert."
+      "svgNote": "Bearbeitbare SVG-Pfade statt Rasterbildern. Ideal für Logos und Illustrationen. Fotos und Transparenz sind Näherungen. Große Bilder werden auf 1 MP verkleinert.",
+      "width": "Breite (px)",
+      "height": "Höhe (px)",
+      "unsafeSvg": "Nur statische Formen und Text, keine Skripte, Stylesheets oder externen Ressourcen.",
+      "animated": "Animierte WebP werden nicht unterstützt. Bitte ein Standbild wählen.",
+      "staticSvgNote": "Nur statische Formen und Text, keine Skripte, Stylesheets oder externen Ressourcen. SVG ≤ 2 MiB. Beide Maße sind optional. Ein einzelnes Maß erhält das Seitenverhältnis.",
+      "staticWebpNote": "Animierte WebP werden nicht unterstützt. Bitte ein Standbild wählen. Beide Maße sind optional. Ein einzelnes Maß erhält das Seitenverhältnis."
     },
     "catalog": {
       "png-to-jpg": {
@@ -325,6 +415,14 @@
       "png-to-webp": {
         "title": "PNG in WebP umwandeln",
         "description": "PNG in WebP mit einstellbarer Qualität und Transparenz umwandeln."
+      },
+      "svg-to-png": {
+        "title": "SVG in PNG umwandeln",
+        "description": "Statische SVG lokal als PNG rastern. Transparenz erhalten und Pixelmaße festlegen."
+      },
+      "webp-to-png": {
+        "title": "WebP in PNG umwandeln",
+        "description": "Statische WebP lokal mit Transparenz in PNG umwandeln. Bereits verlorene Bilddetails lassen sich nicht wiederherstellen."
       }
     }
   },
@@ -354,7 +452,13 @@
       "failed": "Error de conversión",
       "traceReduced": "Resolución reducida; se conservan las dimensiones de visualización SVG.",
       "rasterNote": "Procesamiento local. No se conservan metadatos ni animación. JPEG no admite transparencia; PNG no recupera detalles perdidos.",
-      "svgNote": "Trazados SVG editables, no mapas de bits incrustados. Ideal para logotipos e ilustraciones. Fotos y transparencia aproximadas. Las imágenes grandes se reducen a 1 MP."
+      "svgNote": "Trazados SVG editables, no mapas de bits incrustados. Ideal para logotipos e ilustraciones. Fotos y transparencia aproximadas. Las imágenes grandes se reducen a 1 MP.",
+      "width": "Ancho (px)",
+      "height": "Alto (px)",
+      "unsafeSvg": "Solo formas y texto estáticos; sin scripts, hojas de estilo ni recursos externos.",
+      "animated": "No se admite WebP animado. Elige un archivo estático.",
+      "staticSvgNote": "Solo formas y texto estáticos; sin scripts, hojas de estilo ni recursos externos. SVG ≤ 2 MiB. Ambas medidas son opcionales. Indica solo una para conservar la proporción.",
+      "staticWebpNote": "No se admite WebP animado. Elige un archivo estático. Ambas medidas son opcionales. Indica solo una para conservar la proporción."
     },
     "catalog": {
       "png-to-jpg": {
@@ -372,6 +476,14 @@
       "png-to-webp": {
         "title": "Convertir PNG a WebP",
         "description": "Convierte PNG a WebP con calidad ajustable y transparencia."
+      },
+      "svg-to-png": {
+        "title": "Convertir SVG a PNG",
+        "description": "Rasteriza un SVG estático a PNG en tu dispositivo con transparencia y dimensiones personalizadas."
+      },
+      "webp-to-png": {
+        "title": "Convertir WebP a PNG",
+        "description": "Convierte un WebP estático a PNG con transparencia. Los detalles perdidos por la compresión no se recuperan."
       }
     }
   },
@@ -401,7 +513,13 @@
       "failed": "Échec de la conversion",
       "traceReduced": "Résolution réduite ; dimensions d’affichage SVG conservées.",
       "rasterNote": "Traitement local. Métadonnées et animation non conservées. JPEG ne gère pas la transparence ; PNG ne restaure pas les détails perdus.",
-      "svgNote": "Tracés SVG modifiables, pas de bitmap intégré. Idéal pour logos et illustrations. Photos et transparence approximatives. Grandes images réduites à 1 MP."
+      "svgNote": "Tracés SVG modifiables, pas de bitmap intégré. Idéal pour logos et illustrations. Photos et transparence approximatives. Grandes images réduites à 1 MP.",
+      "width": "Largeur (px)",
+      "height": "Hauteur (px)",
+      "unsafeSvg": "Formes et texte statiques uniquement, sans scripts, feuilles de style ni ressources externes.",
+      "animated": "Le WebP animé n’est pas pris en charge. Choisissez une image fixe.",
+      "staticSvgNote": "Formes et texte statiques uniquement, sans scripts, feuilles de style ni ressources externes. SVG ≤ 2 MiB. Les deux dimensions sont facultatives. Indiquez-en une seule pour conserver les proportions.",
+      "staticWebpNote": "Le WebP animé n’est pas pris en charge. Choisissez une image fixe. Les deux dimensions sont facultatives. Indiquez-en une seule pour conserver les proportions."
     },
     "catalog": {
       "png-to-jpg": {
@@ -419,6 +537,14 @@
       "png-to-webp": {
         "title": "Convertir PNG en WebP",
         "description": "Convertissez PNG en WebP avec qualité réglable et transparence."
+      },
+      "svg-to-png": {
+        "title": "Convertir SVG en PNG",
+        "description": "Rastérisez un SVG statique en PNG sur votre appareil, avec transparence et dimensions au choix."
+      },
+      "webp-to-png": {
+        "title": "Convertir WebP en PNG",
+        "description": "Convertissez un WebP fixe en PNG avec sa transparence. Les détails déjà perdus par compression ne sont pas restaurés."
       }
     }
   },
@@ -448,7 +574,13 @@
       "failed": "Konversi gagal",
       "traceReduced": "Resolusi dikurangi; dimensi tampilan SVG asli dipertahankan.",
       "rasterNote": "Pemrosesan lokal. Metadata dan animasi tidak disimpan. JPEG tidak mendukung transparansi; PNG tidak memulihkan detail yang hilang.",
-      "svgNote": "Jalur SVG yang dapat diedit, bukan bitmap tertanam. Cocok untuk logo dan ilustrasi. Foto dan transparansi merupakan pendekatan. Gambar besar diperkecil ke 1 MP."
+      "svgNote": "Jalur SVG yang dapat diedit, bukan bitmap tertanam. Cocok untuk logo dan ilustrasi. Foto dan transparansi merupakan pendekatan. Gambar besar diperkecil ke 1 MP.",
+      "width": "Lebar (px)",
+      "height": "Tinggi (px)",
+      "unsafeSvg": "Hanya bentuk dan teks statis; tanpa skrip, lembar gaya, atau sumber eksternal.",
+      "animated": "WebP animasi tidak didukung. Pilih WebP statis.",
+      "staticSvgNote": "Hanya bentuk dan teks statis; tanpa skrip, lembar gaya, atau sumber eksternal. SVG ≤ 2 MiB. Kedua ukuran opsional. Isi satu ukuran untuk menjaga rasio aspek.",
+      "staticWebpNote": "WebP animasi tidak didukung. Pilih WebP statis. Kedua ukuran opsional. Isi satu ukuran untuk menjaga rasio aspek."
     },
     "catalog": {
       "png-to-jpg": {
@@ -466,6 +598,14 @@
       "png-to-webp": {
         "title": "PNG ke WebP",
         "description": "Konversi PNG ke WebP dengan kualitas yang dapat diatur dan transparansi."
+      },
+      "svg-to-png": {
+        "title": "SVG ke PNG",
+        "description": "Ubah SVG statis menjadi PNG di perangkat Anda dengan transparansi dan ukuran piksel pilihan."
+      },
+      "webp-to-png": {
+        "title": "WebP ke PNG",
+        "description": "Ubah WebP statis menjadi PNG dengan transparansi. Detail yang hilang akibat kompresi tidak dapat dipulihkan."
       }
     }
   },
@@ -495,7 +635,13 @@
       "failed": "Conversione non riuscita",
       "traceReduced": "Risoluzione ridotta; dimensioni di visualizzazione SVG conservate.",
       "rasterNote": "Elaborazione locale. Metadati e animazione non conservati. JPEG non supporta la trasparenza; PNG non recupera dettagli persi.",
-      "svgNote": "Tracciati SVG modificabili, non bitmap incorporate. Ideale per loghi e illustrazioni. Foto e trasparenza approssimate. Immagini grandi ridotte a 1 MP."
+      "svgNote": "Tracciati SVG modificabili, non bitmap incorporate. Ideale per loghi e illustrazioni. Foto e trasparenza approssimate. Immagini grandi ridotte a 1 MP.",
+      "width": "Larghezza (px)",
+      "height": "Altezza (px)",
+      "unsafeSvg": "Solo forme e testo statici; niente script, fogli di stile o risorse esterne.",
+      "animated": "Il WebP animato non è supportato. Scegli un’immagine statica.",
+      "staticSvgNote": "Solo forme e testo statici; niente script, fogli di stile o risorse esterne. SVG ≤ 2 MiB. Entrambe le misure sono facoltative. Impostane una per conservare le proporzioni.",
+      "staticWebpNote": "Il WebP animato non è supportato. Scegli un’immagine statica. Entrambe le misure sono facoltative. Impostane una per conservare le proporzioni."
     },
     "catalog": {
       "png-to-jpg": {
@@ -513,6 +659,14 @@
       "png-to-webp": {
         "title": "Converti PNG in WebP",
         "description": "Converti PNG in WebP con qualità regolabile e trasparenza."
+      },
+      "svg-to-png": {
+        "title": "Converti SVG in PNG",
+        "description": "Rasterizza un SVG statico in PNG sul dispositivo conservando la trasparenza e scegliendo le dimensioni."
+      },
+      "webp-to-png": {
+        "title": "Converti WebP in PNG",
+        "description": "Converti un WebP statico in PNG con trasparenza. I dettagli persi con la compressione non vengono recuperati."
       }
     }
   },
@@ -542,7 +696,13 @@
       "failed": "Conversie mislukt",
       "traceReduced": "Resolutie verlaagd; SVG behoudt de weergaveafmetingen.",
       "rasterNote": "Lokale verwerking. Metadata en animatie blijven niet behouden. JPEG ondersteunt geen transparantie; PNG herstelt geen verloren details.",
-      "svgNote": "Bewerkbare SVG-paden, geen ingesloten bitmap. Ideaal voor logo’s en illustraties. Foto’s en transparantie zijn benaderingen. Grote beelden verkleind tot 1 MP."
+      "svgNote": "Bewerkbare SVG-paden, geen ingesloten bitmap. Ideaal voor logo’s en illustraties. Foto’s en transparantie zijn benaderingen. Grote beelden verkleind tot 1 MP.",
+      "width": "Breedte (px)",
+      "height": "Hoogte (px)",
+      "unsafeSvg": "Alleen statische vormen en tekst, geen scripts, stylesheets of externe bronnen.",
+      "animated": "Geanimeerde WebP wordt niet ondersteund. Kies een stilstaand beeld.",
+      "staticSvgNote": "Alleen statische vormen en tekst, geen scripts, stylesheets of externe bronnen. SVG ≤ 2 MiB. Beide maten zijn optioneel. Vul één maat in om de verhouding te behouden.",
+      "staticWebpNote": "Geanimeerde WebP wordt niet ondersteund. Kies een stilstaand beeld. Beide maten zijn optioneel. Vul één maat in om de verhouding te behouden."
     },
     "catalog": {
       "png-to-jpg": {
@@ -560,6 +720,14 @@
       "png-to-webp": {
         "title": "PNG naar WebP",
         "description": "Converteer PNG naar WebP met instelbare kwaliteit en transparantie."
+      },
+      "svg-to-png": {
+        "title": "SVG naar PNG",
+        "description": "Zet een statische SVG lokaal om naar PNG met transparantie en zelfgekozen pixelafmetingen."
+      },
+      "webp-to-png": {
+        "title": "WebP naar PNG",
+        "description": "Zet een stilstaande WebP om naar PNG met transparantie. Eerder verloren details worden niet hersteld."
       }
     }
   },
@@ -589,7 +757,13 @@
       "failed": "Falha na conversão",
       "traceReduced": "Resolução reduzida; dimensões de exibição SVG mantidas.",
       "rasterNote": "Processamento local. Metadados e animação não mantidos. JPEG não aceita transparência; PNG não recupera detalhes perdidos.",
-      "svgNote": "Caminhos SVG editáveis, não bitmaps incorporados. Ideal para logotipos e ilustrações. Fotos e transparência aproximadas. Imagens grandes reduzidas a 1 MP."
+      "svgNote": "Caminhos SVG editáveis, não bitmaps incorporados. Ideal para logotipos e ilustrações. Fotos e transparência aproximadas. Imagens grandes reduzidas a 1 MP.",
+      "width": "Largura (px)",
+      "height": "Altura (px)",
+      "unsafeSvg": "Apenas formas e texto estáticos; sem scripts, folhas de estilo ou recursos externos.",
+      "animated": "WebP animado não é compatível. Escolha uma imagem estática.",
+      "staticSvgNote": "Apenas formas e texto estáticos; sem scripts, folhas de estilo ou recursos externos. SVG ≤ 2 MiB. As dimensões são opcionais. Informe apenas uma para manter a proporção.",
+      "staticWebpNote": "WebP animado não é compatível. Escolha uma imagem estática. As dimensões são opcionais. Informe apenas uma para manter a proporção."
     },
     "catalog": {
       "png-to-jpg": {
@@ -607,6 +781,14 @@
       "png-to-webp": {
         "title": "Converter PNG em WebP",
         "description": "Converta PNG em WebP com qualidade ajustável e transparência."
+      },
+      "svg-to-png": {
+        "title": "Converter SVG em PNG",
+        "description": "Rasterize um SVG estático em PNG no seu dispositivo, preservando a transparência e escolhendo as dimensões."
+      },
+      "webp-to-png": {
+        "title": "Converter WebP em PNG",
+        "description": "Converta um WebP estático em PNG com transparência. Detalhes perdidos na compressão não são recuperados."
       }
     }
   },
@@ -636,7 +818,13 @@
       "failed": "Dönüştürme başarısız",
       "traceReduced": "Çözünürlük azaltıldı; SVG görüntüleme boyutları korundu.",
       "rasterNote": "Yerel işleme. Meta veriler ve animasyon korunmaz. JPEG şeffaflığı desteklemez; PNG kayıp ayrıntıları geri getirmez.",
-      "svgNote": "Gömülü bitmap yerine düzenlenebilir SVG yolları. Logo ve çizimler için ideal. Fotoğraf ve şeffaflık yaklaşık sonuç verir. Büyük görüntüler 1 MP’ye küçültülür."
+      "svgNote": "Gömülü bitmap yerine düzenlenebilir SVG yolları. Logo ve çizimler için ideal. Fotoğraf ve şeffaflık yaklaşık sonuç verir. Büyük görüntüler 1 MP’ye küçültülür.",
+      "width": "Genişlik (px)",
+      "height": "Yükseklik (px)",
+      "unsafeSvg": "Yalnızca statik şekiller ve metin desteklenir; betikler, stil sayfaları ve dış kaynaklar desteklenmez.",
+      "animated": "Animasyonlu WebP desteklenmez. Statik bir görüntü seçin.",
+      "staticSvgNote": "Yalnızca statik şekiller ve metin desteklenir; betikler, stil sayfaları ve dış kaynaklar desteklenmez. SVG ≤ 2 MiB. İki alan da isteğe bağlıdır. Oranı korumak için tek bir boyut girin.",
+      "staticWebpNote": "Animasyonlu WebP desteklenmez. Statik bir görüntü seçin. İki alan da isteğe bağlıdır. Oranı korumak için tek bir boyut girin."
     },
     "catalog": {
       "png-to-jpg": {
@@ -654,6 +842,14 @@
       "png-to-webp": {
         "title": "PNG dosyasını WebP biçimine dönüştür",
         "description": "PNG dosyalarını ayarlanabilir kalite ve şeffaflıkla WebP biçimine dönüştürün."
+      },
+      "svg-to-png": {
+        "title": "SVG dosyasını PNG biçimine dönüştür",
+        "description": "Statik SVG dosyasını cihazınızda PNG olarak işleyin, saydamlığı koruyun ve piksel boyutlarını seçin."
+      },
+      "webp-to-png": {
+        "title": "WebP dosyasını PNG biçimine dönüştür",
+        "description": "Statik WebP dosyasını saydamlığı koruyarak PNG biçimine dönüştürün. Sıkıştırmada kaybolan ayrıntılar geri gelmez."
       }
     }
   },
@@ -683,7 +879,13 @@
       "failed": "Chuyển đổi thất bại",
       "traceReduced": "Độ phân giải giảm; SVG giữ kích thước hiển thị.",
       "rasterNote": "Xử lý cục bộ. Không giữ siêu dữ liệu và hoạt ảnh. JPEG không hỗ trợ độ trong suốt; PNG không khôi phục chi tiết đã mất.",
-      "svgNote": "Đường dẫn SVG chỉnh sửa được, không nhúng bitmap. Phù hợp logo và minh họa. Ảnh chụp và độ trong suốt là xấp xỉ. Ảnh lớn giảm xuống 1 MP."
+      "svgNote": "Đường dẫn SVG chỉnh sửa được, không nhúng bitmap. Phù hợp logo và minh họa. Ảnh chụp và độ trong suốt là xấp xỉ. Ảnh lớn giảm xuống 1 MP.",
+      "width": "Chiều rộng (px)",
+      "height": "Chiều cao (px)",
+      "unsafeSvg": "Chỉ hỗ trợ hình và chữ tĩnh, không dùng mã lệnh, biểu định kiểu hay tài nguyên bên ngoài.",
+      "animated": "Không hỗ trợ WebP động. Hãy chọn ảnh WebP tĩnh.",
+      "staticSvgNote": "Chỉ hỗ trợ hình và chữ tĩnh, không dùng mã lệnh, biểu định kiểu hay tài nguyên bên ngoài. SVG ≤ 2 MiB. Cả hai kích thước đều không bắt buộc. Nhập một kích thước để giữ tỷ lệ.",
+      "staticWebpNote": "Không hỗ trợ WebP động. Hãy chọn ảnh WebP tĩnh. Cả hai kích thước đều không bắt buộc. Nhập một kích thước để giữ tỷ lệ."
     },
     "catalog": {
       "png-to-jpg": {
@@ -701,6 +903,14 @@
       "png-to-webp": {
         "title": "Chuyển PNG sang WebP",
         "description": "Chuyển PNG sang WebP với chất lượng tùy chỉnh và độ trong suốt."
+      },
+      "svg-to-png": {
+        "title": "Chuyển SVG sang PNG",
+        "description": "Kết xuất SVG tĩnh thành PNG trên thiết bị, giữ độ trong suốt và chọn kích thước điểm ảnh."
+      },
+      "webp-to-png": {
+        "title": "Chuyển WebP sang PNG",
+        "description": "Đổi WebP tĩnh sang PNG, giữ độ trong suốt. Không thể phục hồi chi tiết đã mất khi nén."
       }
     }
   }

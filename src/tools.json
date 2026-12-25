@@ -1606,5 +1606,29 @@
     "convert",
     "multi",
     "png"
+  ],
+  [
+    "svg-to-png",
+    "SVG to PNG",
+    "SVG 转 PNG",
+    "SVG 轉 PNG",
+    "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions.",
+    "在本机将静态 SVG 渲染为 PNG，保留透明背景，可指定像素尺寸。",
+    "在裝置上將靜態 SVG 算繪成 PNG，保留透明背景並可指定像素尺寸。",
+    "convert",
+    "multi",
+    "svg"
+  ],
+  [
+    "webp-to-png",
+    "WebP to PNG",
+    "WebP 转 PNG",
+    "WebP 轉 PNG",
+    "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored.",
+    "在本机将静态 WebP 转为 PNG，保留透明度；无法还原有损 WebP 已丢失的细节。",
+    "在裝置上將靜態 WebP 轉成 PNG 並保留透明度；無法還原有損 WebP 已失去的細節。",
+    "convert",
+    "multi",
+    "webp"
   ]
 ]

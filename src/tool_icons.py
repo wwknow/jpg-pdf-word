@@ -32,7 +32,7 @@ GROUPS = {
 'color':'invert-colors pdf-to-greyscale adjust-colors posterize-pdf background-color text-color',
 'scan':'scanner-effect',
 'compare':'compare-pdfs',
-'image':'add-image-to-pdf png-to-jpg jpg-to-png png-to-svg png-to-webp',
+'image':'add-image-to-pdf png-to-jpg jpg-to-png png-to-svg png-to-webp svg-to-png webp-to-png',
 'check':'pdf-structure-check validate-pdfa validate-pdfua validate-facturx validate-signature-pdf',
 'redact':'redact-pdf sanitize-pdf',
 'archive':'pdf-to-zip',

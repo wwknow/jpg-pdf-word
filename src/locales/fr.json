@@ -1104,6 +1104,18 @@
       "description": "Convertissez PNG en WebP avec qualité réglable et transparence.",
       "source_title": "PNG to WebP",
       "source_description": "Convert PNG to WebP with adjustable quality and transparency."
+    },
+    "svg-to-png": {
+      "title": "Convertir SVG en PNG",
+      "description": "Rastérisez un SVG statique en PNG sur votre appareil, avec transparence et dimensions au choix.",
+      "source_title": "SVG to PNG",
+      "source_description": "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions."
+    },
+    "webp-to-png": {
+      "title": "Convertir WebP en PNG",
+      "description": "Convertissez un WebP fixe en PNG avec sa transparence. Les détails déjà perdus par compression ne sont pas restaurés.",
+      "source_title": "WebP to PNG",
+      "source_description": "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored."
     }
   }
 }

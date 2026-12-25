@@ -1980,6 +1980,18 @@
       "description": "Convert PNG to WebP with adjustable quality and transparency.",
       "zh_title": "PNG 转 WebP",
       "zh_description": "PNG 转 WebP，支持质量调节及透明度。"
+    },
+    "svg-to-png": {
+      "title": "SVG to PNG",
+      "description": "Rasterize a static SVG to PNG locally. Preserve transparency and choose pixel dimensions.",
+      "zh_title": "SVG 转 PNG",
+      "zh_description": "在本机将静态 SVG 渲染为 PNG，保留透明背景，可指定像素尺寸。"
+    },
+    "webp-to-png": {
+      "title": "WebP to PNG",
+      "description": "Convert a still WebP to PNG locally, keeping transparency. Lost detail from lossy WebP cannot be restored.",
+      "zh_title": "WebP 转 PNG",
+      "zh_description": "在本机将静态 WebP 转为 PNG，保留透明度；无法还原有损 WebP 已丢失的细节。"
     }
   },
   "status": "source_inventory_not_translation"

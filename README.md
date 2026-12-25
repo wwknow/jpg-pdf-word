@@ -7,13 +7,14 @@
 [![Docker Compose](https://img.shields.io/badge/Docker-Compose_v2-1769aa)](#run-with-docker)
 [![License](https://img.shields.io/badge/license-Apache--2.0-257456)](LICENSE)
 
-**WWKNOW PDF** brings 134 document and image tools into one self-hosted web app. [Try it online](https://pdf.controlcn.com/) or [run your own instance](#run-with-docker).
+**WWKNOW PDF** brings 136 document and image tools into one self-hosted web app. [Try it online](https://pdf.controlcn.com/) or [run your own instance](#run-with-docker).
 
 | What you want to do | Open a tool | Where files are processed |
 | --- | --- | --- |
 | Combine photos into a PDF | [JPG to PDF](https://pdf.controlcn.com/jpg-to-pdf) | Browser |
 | Edit a PDF in Word | [PDF to DOCX](https://pdf.controlcn.com/pdf-to-docx) | Browser |
 | Convert images in batches | [PNG to JPG](https://pdf.controlcn.com/png-to-jpg) · [JPG to PNG](https://pdf.controlcn.com/jpg-to-png) · [PNG to WebP](https://pdf.controlcn.com/png-to-webp) | Browser |
+| Export a vector or WebP as PNG | [SVG to PNG](https://pdf.controlcn.com/svg-to-png) · [WebP to PNG](https://pdf.controlcn.com/webp-to-png) | Browser |
 | Trace a logo into vector paths | [PNG to SVG](https://pdf.controlcn.com/png-to-svg) | Browser |
 
 **Try the demo above.** Choose a PNG, set the quality, select **Process files**, compare the previews and download the WebP. For multiple files, you can download a ZIP.
@@ -51,7 +52,7 @@ The 15 language versions include [English](https://pdf.controlcn.com/), [简体�
 
 **Beta** translations include Arabic, Belarusian, Danish, German, Spanish, French, Indonesian, Italian, Dutch, Portuguese, Turkish and Vietnamese. Native-language review is pending. Refer to a base language if wording is unclear.
 
-The four image tools above support previews and ZIP downloads. The browser must support the selected encoder. Metadata and animation are discarded. ImageTracerJS approximates photos and transparency when tracing SVG paths and limits tracing to 1 megapixel.
+These image conversion tools support previews and ZIP downloads. The browser must support the selected encoder. Metadata and animation are discarded. ImageTracerJS approximates photos and transparency when tracing SVG paths and limits tracing to 1 megapixel.
 
 Complex documents may lose formatting. Compare results against the original before relying on them. See the [research and benchmark dataset](https://github.com/wwknow/wwknow-pdf-benchmarks).
 
