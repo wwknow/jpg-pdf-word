@@ -10,3 +10,6 @@ dependencies/signature/pdf-lib.esm.min.js
 compose.qa.json
 qa-output
 audit
+# Commercial README screenshots and campaign media are not build inputs.
+docs/media/
+media/wwknow-pdf/

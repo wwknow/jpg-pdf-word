@@ -1,6 +1,6 @@
 # JPG to PDF, PDF to Word & Free PDF Tools
 
-[![PNG to WebP demo showing file selection, conversion, a side-by-side preview and download](docs/media/png-to-webp.gif)](https://pdf.controlcn.com/png-to-webp)
+[![PNG to WebP demo showing file selection, conversion, a side-by-side preview and download](https://controlcn.com/media/wwknow-pdf/png-to-webp.gif?v=92d672292cc8)](https://pdf.controlcn.com/png-to-webp)
 
 [![Live demo](https://img.shields.io/badge/Live_demo-Open_WWKNOW_PDF-1463df?style=for-the-badge)](https://pdf.controlcn.com/)
 [![Release](https://img.shields.io/github/v/release/wwknow/jpg-pdf-word)](https://github.com/wwknow/jpg-pdf-word/releases/latest)
@@ -21,7 +21,7 @@
 <details>
 <summary>View the homepage screenshot</summary>
 
-![WWKNOW PDF homepage with language and theme selectors](docs/media/home.png)
+![WWKNOW PDF homepage with language and theme selectors](https://controlcn.com/media/wwknow-pdf/home.png?v=0b3bfa1a6452)
 
 </details>
 
